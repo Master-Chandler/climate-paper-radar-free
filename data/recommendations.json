@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T08:15:22.923Z",
+  "generatedAt": "2026-11-29T07:48:52.161Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -11,6 +11,34 @@
     ]
   },
   "papers": [
+    {
+      "id": "W7240032494",
+      "title": "Machine learning-based air temperature mapping and urban heat island assessment in Greater Bangkok using Fengyun-4B land surface temperature",
+      "authors": [
+        "Nishit Aman",
+        "Sirima Panyametheekul",
+        "Kritanai Torsri",
+        "Di Xian",
+        "Ling Gao",
+        "Lin Tian",
+        "Ittipol Pawarmart",
+        "Sumridh Sudhibrabha"
+      ],
+      "journal": "Scientific Reports",
+      "publicationDate": "2026-11-26",
+      "doi": "https://doi.org/10.1038/s41598-026-82149-7",
+      "openAlexUrl": "https://openalex.org/W7240032494",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 81,
+      "matchedKeywords": [
+        "machine learning",
+        "shap",
+        "monsoon"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、shap、climate、atmospher、monsoon，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Accurate spatiotemporal air temperature estimation is essential for understanding urban climate dynamics and supporting climate-resilient urban planning. This study developed and evaluated four machine learning (ML) models, namely Random Forest (RF), Extreme Gradient Boosting (XGB), Light Gradient Boosting Machine (LGBM), and Categorical Boosting (CB), for air temperature mapping over Greater Bangkok (GBK) using satellite-derived land surface, vegetation, soil, and meteorological variables. During Group Fold cross-validation, the models achieved correlation coefficients (ρ) of 0.91–0.92, mean absolute errors (MAE) of 1.38–1.49 °C, and root mean square errors (RMSE) of 1.84–2.00 °C. Independent external validation using Pollution Control Department observations showed somewhat lower but consistent performance, with ρ of 0.81–0.83, MAE of 1.61–1.77 °C, and RMSE of 2.13–2.30 °C. Although positive systematic bias was observed for XGB, LGBM, and CB, the relatively consistent MAE and RMSE indicated that this primarily reflected a systematic temperature offset rather than substantial deterioration in predictive accuracy. SHAP analysis showed consistent feature contributions across models, with soil temperature (STL1) and surface radiation coupling (SRC) as the most influential predictors, while land surface temperature, vegetation, atmospheric moisture, soil moisture, radiation, and boundary-layer conditions also contributed substantially. Seasonal and diurnal SHAP analyses showed variations in their relative contributions, while STL1 and SRC remained consistently important. Spatiotemporal analysis revealed pronounced diurnal and seasonal variability, with higher temperatures during the pre-monsoon summer and lower temperatures during winter and the rainy season. Moran’s I indicated statistically significant positive spatial autocorrelation ( p < 0.05) at all hours, with stronger spatial coherence during summer and weaker clustering during the rainy season. UHII exhibited pronounced diurnal and seasonal variability, with higher nighttime than daytime values and maximum summer nighttime UHII of approximately 1.7–1.8 °C, compared with approximately 0.4–0.5 °C during the early afternoon in the rainy season. Overall, the results demonstrate that ML-based integration of satellite observations and environmental variables provides an effective framework for high-resolution air temperature mapping and UHI assessment in tropical urban environments, supporting improved understanding of urban thermal conditions and climate-resilient urban planning in Greater Bangkok."
+    },
     {
       "id": "W7239418435",
       "title": "Marine Heatwaves in Polar Regions",
@@ -29,7 +57,7 @@
       "openAlexUrl": "https://openalex.org/W7239418435",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 82,
+      "score": 81,
       "matchedKeywords": [
         "antarctic",
         "sea ice",
@@ -38,34 +66,6 @@
       ],
       "whyRelevantZh": "归入“极地气候”：标题或摘要命中 antarctic、sea ice、polar、arctic、ocean，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Marine heatwaves (MHWs) are increasingly reported in polar oceans, where sea ice, salinity-controlled stratification, and strong seasonality shape these extremes. This work synthesizes knowledge of Arctic and Antarctic MHWs, from existing literature and new analyses. Surface MHWs are more intense and regionally diverse in the Arctic than around Antarctica. Mooring records provide the first observational evidence that subsurface Arctic MHWs can be as intense as shallower events. Surface heat fluxes dominate MHW onset and decline at both poles, but their effect is modulated by sea ice, which insulates the ocean, constrains SST variability, and sustains events through a melt–stratification–SST feedback. With warm water in the subsurface, vertical processes also contribute more at both poles than at lower latitudes. Around Antarctica, vertical processes even rank second after surface heat flux, whereas in the Arctic, advection is the second-largest contribution. Arctic MHWs have intensified rapidly and are projected to increase more than anywhere else, whereas Antarctic trends remain weak. Ecosystem impacts are documented mainly in the Arctic, where MHWs also affect Indigenous communities. Finally, polar-specific challenges for MHW definitions, observations, and models are discussed."
-    },
-    {
-      "id": "W7235838233",
-      "title": "A lag-aware and interpretable two-stage framework for identifying dominant precipitation-related predictors in the data-scarce Mekong River Basin",
-      "authors": [
-        "Xi Weng",
-        "Tianshan Zeng",
-        "Yiqun Sun",
-        "Dongdong Gao",
-        "Qiongfang Li",
-        "Xiaogang Tian",
-        "Nengmin Zhu",
-        "Hongle Shi"
-      ],
-      "journal": "Journal of Hydrology Regional Studies",
-      "publicationDate": "2026-11-18",
-      "doi": "https://doi.org/10.1016/j.ejrh.2026.104207",
-      "openAlexUrl": "https://openalex.org/W7235838233",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 71,
-      "matchedKeywords": [
-        "machine learning",
-        "shap",
-        "precipitation"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、shap、atmospher、precipitation、hydrolog，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Study area The Mekong River Basin is a data-scarce transboundary basin where sparse, unevenly distributed, and temporally discontinuous gauge observations hinder reliable precipitation estimation, particularly under strong subregional hydroclimatic heterogeneity. Research focus This study developed a lag-aware and interpretable two-stage framework to identify dominant precipitation-related predictors across the basin. In the first stage, transfer entropy (TE) was used to preliminarily screen candidate predictors by assessing directional lagged dependence from each candidate variable to precipitation over 1–7-day lags. In the second stage, tree-based machine learning and SHapley Additive exPlanations (SHAP) were used to quantify predictor contributions within the fitted models and diagnose predictor structures across subregions and rainfall regimes. New hydrological insights The framework reduced a high-dimensional candidate predictor space to compact sets of 10–15 inputs. Under a common sample-based split, the compact models achieved a mean Nash–Sutcliffe efficiency of 0.232, compared with 0.275 for models using the complete preliminarily screened sets, and performed better overall than conventional feature-selection alternatives. Across subregions, cloud microphysical variables aloft and lower-atmospheric moisture variables were recurring contributors to modelled precipitation. Convective available potential energy (CAPE) and directional transport-related predictors also played important roles. In the heavy-precipitation subset (≥90 mm day−1), transport-, flux-, and energy-related predictors became more prominent in the fitted-model SHAP rankings. This rainfall-regime contrast provides a useful diagnostic of regional precipitation processes, although the heavy-precipitation results remain exploratory because of the limited number of gauge-day samples."
     },
     {
       "id": "W7238801023",
@@ -80,7 +80,7 @@
       "openAlexUrl": "https://openalex.org/W7238801023",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 69,
+      "score": 68,
       "matchedKeywords": [
         "machine learning",
         "deep learning"
@@ -101,7 +101,7 @@
       "openAlexUrl": "https://openalex.org/W7240062285",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 69,
+      "score": 68,
       "matchedKeywords": [
         "monsoon",
         "tibetan plateau",
@@ -126,7 +126,7 @@
       "openAlexUrl": "https://openalex.org/W4408673467",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 68,
+      "score": 67,
       "matchedKeywords": [
         "neural network"
       ],
@@ -152,7 +152,7 @@
       "openAlexUrl": "https://openalex.org/W4413079136",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 68,
+      "score": 67,
       "matchedKeywords": [
         "antarctic",
         "polar"
@@ -172,13 +172,82 @@
       "openAlexUrl": "https://openalex.org/W7134054875",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 67,
+      "score": 66,
       "matchedKeywords": [
         "explainable",
         "causal"
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 explainable、causal、climate、temperature、drought，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "The European Union (EU) exhibits spatial heterogeneity in economic structure and performance, reflecting historical development trajectories, sectoral composition, socio-economic conditions, and climatic variability. Among climatic stressors, drought challenges economic resilience, particularly in agriculture and manufacturing, which are sensitive to water availability, temperature extremes, and infrastructure constraints. In this study, we quantify the contributions of drought-related and socio-economic factors to regional gross value added (GVA) across NUTS3 regions in the EU. We integrate climatic indicators from the Copernicus European Drought Observatory with socio-economic data from Eurostat, and apply an eXtreme Gradient Boosting (XGBoost) model coupled with Shapley value–based interpretability methods to attribute sector-specific economic outcomes to individual features. Our analysis reveals spatial heterogeneity in the contributions of socio-economic and climatic factors to GVA. Variability in both agricultural and manufacturing GVA is predominantly explained by socio-economic factors. Agricultural GVA is influenced by the employment share in agriculture and regional area, reflecting the availability of labor and land resources, while manufacturing GVA is strongly associated with regional economic performance, as proxied by gross domestic product. Among climatic drivers, winter temperature—a factor for plant survival—explains the largest share of variability in agricultural GVA, with soil moisture and vegetation photosynthetic activity, used as proxies for productivity, also contributing. For manufacturing, median monthly maximum temperature emerges as the most influential climatic variable, with soil moisture and photosynthetic activity contributing as secondary predictors. However, these climatic associations likely reflect spatial covariation with regional characteristics rather than direct causal impacts of climate on production processes."
+    },
+    {
+      "id": "W7171766803",
+      "title": "Forecasting different types of avalanches based on snow depth and snowfall/snowmelt conditions on the southeastern Tibetan Plateau",
+      "authors": [
+        "Xiaoqian Fu",
+        "Jiansheng Hao",
+        "Peng Cui",
+        "Yan Wang",
+        "Guoqing Chen"
+      ],
+      "journal": "Natural hazards and earth system sciences",
+      "publicationDate": "2026-11-27",
+      "doi": "https://doi.org/10.5194/nhess-26-6219-2026",
+      "openAlexUrl": "https://openalex.org/W7171766803",
+      "topic": "tibetan-plateau",
+      "topicLabel": "青藏高原",
+      "score": 65,
+      "matchedKeywords": [
+        "tibetan plateau",
+        "plateau"
+      ],
+      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、snow，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Reliable avalanche forecasting is essential for protecting mountain communities and transportation corridors, but estimating avalanche occurrence from monitored meteorological and snowpack conditions remains difficult. Operational assessments often rely primarily on meteorological thresholds, although avalanche responses depend on both type-specific triggering processes and snowpack conditions. Using meteorological, pre-event snow depth, and avalanche observations collected during the 2024 and 2025 snow seasons, we analysed 37 recorded avalanche events, together with corresponding non-avalanche periods. Separate logistic-regression models were developed for dry- and wet-snow avalanches using the intensity and duration of the preceding snowfall or snowmelt process and pre-event snow depth. Their performance was compared with otherwise identical models excluding snow depth. Under leave-one-out cross-validation, including pre-event snow depth increased the area under the receiver operating characteristic curve from 0.72 to 0.83 for dry-snow avalanches and from 0.85 to 0.94 for wet-snow avalanches. For wet-snow avalanches, the true-positive rate increased from 0.79 to 0.92, while the false-positive rate decreased from 0.21 to 0.13. These results indicate that pre-event snow depth provides additional discriminatory information beyond meteorological forcing alone, particularly for wet-snow avalanches, and supports the development of locally adapted avalanche assessment methods."
+    },
+    {
+      "id": "W4416602466",
+      "title": "Three decades of in situ snow accumulation at Neumayer, coastal Antarctica: trends, variability, and recent extremes",
+      "authors": [
+        "Valerie Reppert",
+        "Olaf Eisen",
+        "Holger Schmithüsen",
+        "Stefanie Arndt",
+        "Guido Ascenso",
+        "Linda Martina Ort",
+        "Zsófia Jurányi"
+      ],
+      "journal": "The Cryosphere",
+      "publicationDate": "2026-11-27",
+      "doi": "https://doi.org/10.5194/tc-20-6991-2026",
+      "openAlexUrl": "https://openalex.org/W4416602466",
+      "topic": "polar",
+      "topicLabel": "极地气候",
+      "score": 64,
+      "matchedKeywords": [
+        "antarctic"
+      ],
+      "whyRelevantZh": "归入“极地气候”：标题或摘要命中 antarctic、climate、temperature、snow，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "This study investigates monthly snow accumulation derived from in situ measurements at Neumayer Station, coastal Dronning Maud Land, East Antarctica, over a 33-year period (1991–2024). Snow accumulation is the major component of the surface mass balance, which is among the most uncertain factors of Antarctica's contribution to global sea level rise. The analysis aims to (1) quantify seasonal contributions and detect climatological shifts, (2) compare annual accumulation rates across three measurement sites, and (3) investigate the magnitude and nature of interannual variability. Results reveal high intra- and interannual variability without a consistent seasonal cycle. Out of the four seasons, only the austral autumn season has shown a statistically significant increase in accumulation over the past 30 years. Although no robust long-term trend was detected in annual accumulation rates, the years 2021 and 2023 stand out as statistically rare positive extremes observed across the measurement sites. Spectral analyses reveal pronounced interannual to decadal variability, which hinders the detection of potential trends and raises the question of whether these extremes reflect constructive interference of natural variability modes or indicate the onset of a regime shift in accumulation driven by global climate warming. Supplementary analysis of monthly average meteorological parameters (temperature, relative humidity, and wind fields) revealed no consistent link to accumulation on monthly scales, suggesting a decoupling between local meteorology and snow accumulation at these time scales. This highlights the need for further research into short-term processes and event-scale accumulation drivers. The datasets presented here provide a long-term base for validating regional climate models and for ground-truthing remote sensing products related to Antarctic snow accumulation and surface mass balance."
+    },
+    {
+      "id": "W7239417639",
+      "title": "Geospatial foundation models and deep learning for climate resilience: a review of transfer, uncertainty and decision readiness",
+      "authors": [
+        "Parastoo Farajpoor",
+        "Mohammadreza Narimani"
+      ],
+      "journal": "arXiv",
+      "publicationDate": "2026-11-23",
+      "doi": "https://doi.org/10.48550/arxiv.2611.30198",
+      "openAlexUrl": "https://openalex.org/W7239417639",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 61,
+      "matchedKeywords": [
+        "deep learning"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、climate、atmospher、drought、cryosphere，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Geospatial foundation models can reuse information learned from large Earth-observation archives, but their value for climate resilience depends on whether that information transfers to unfamiliar events, regions and observing conditions. This review connects advances in deep learning with the evidence needed for hazard monitoring and early warning. A descriptive audit of 137 full-text hazard-application studies is interpreted alongside a separate corpus of 37 model and benchmark records. Ninety-eight application studies reported an out-of-distribution experiment, whereas headline evaluations included held-out events in 31 studies, regions in 25 and sensors in only two. None of the ten studies coded for geospatial foundation-model fine-tuning used sensor holdout as a headline test. Uncertainty-related methods were recorded in 16 studies, including two with explicitly calibrated probabilistic output. These overlapping counts describe evaluation practice within the coded corpus, not a ranking of model families. We distinguish Earth-observation representation learning from atmospheric forecasting and examine how labels, observability, forecast lead time and decision requirements constrain their contribution across flood, wildfire, drought, heat, cryosphere and cascading-hazard applications. We then develop a decision-backward evaluation framework: define the action and information available when it must be taken, reproduce the relevant shift, retain a matched task-specific baseline, and report misses, false alarms, reliability and end-to-end latency. The framework turns transferability from a broad model claim into a testable requirement for climate adaptation and risk management."
     },
     {
       "id": "W7236599381",
@@ -198,7 +267,7 @@
       "openAlexUrl": "https://openalex.org/W7236599381",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 62,
+      "score": 61,
       "matchedKeywords": [
         "tibetan plateau",
         "plateau"
@@ -218,75 +287,12 @@
       "openAlexUrl": "https://openalex.org/W7240030727",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 59,
+      "score": 58,
       "matchedKeywords": [
         "machine learning"
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、atmospher，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Missing data in surface meteorological records remain a persistent challenge in atmospheric sciences, limiting the reliability of long-term analyses, model validation, and downstream applications. Wind speed is particularly affected because of its high temporal variability and the heterogeneous structure of observational networks. This study presents a physically constrained machine-learning framework for gap-filling hourly surface wind speed and direction records from 961 INMET stations across Brazil (1980–2024). Four imputation methods are compared: a leakage-safe local temporal baseline (TEMP), inverse-distance-weighted spatial interpolation (IDW), a machine-learning model without explicit PDI predictors (ML-NF), and a physically guided machine-learning model that adds the Pressure Difference Index (PDI) to the same modelling structure (ML-PHYS). The PDI is constructed from final reference-pressure differences between target and neighbouring stations after pressure quality control, altimetric correction, and temporal-spatial pressure reconstruction, and is interpreted as an operational proxy for horizontal pressure-gradient variability. Paired station-level validation shows that ML-PHYS improves on ML-NF in MAE, RMSE, and correlation at about 81% of stations, with Wilcoxon signed-rank p-values below 10⁻¹¹⁰ and bootstrap confidence intervals entirely above zero. The gains are spatially widespread but quantitatively modest, with a mean paired MAE gain of 0.0078 m s⁻¹. The PDI contribution is strongest where more filtered pressure neighbours are available (Spearman rho = 0.54, p < 10⁻⁷⁰). However, holdout-based climatological diagnostics show systematic underestimation of monthly wind-speed climatology and the upper tail. ML-PHYS is therefore best interpreted as a statistically robust and physically interpretable refinement for sensor-level wind gaps for which pressure information remains available, rather than as a complete solution for climatological or extreme-wind reconstruction."
-    },
-    {
-      "id": "W7238870174",
-      "title": "Determinants of freshwater breeding site selection by Anopheles mosquitoes: ecological drivers and implications for vector control",
-      "authors": [
-        "Bireshwar Bera"
-      ],
-      "journal": "Frontiers in Malaria",
-      "publicationDate": "2026-11-23",
-      "doi": "https://doi.org/10.3389/fmala.2026.1989677",
-      "openAlexUrl": "https://openalex.org/W7238870174",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 58,
-      "matchedKeywords": [
-        "machine learning"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、temperature、rainfall，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Background Anopheles mosquitoes are the principal biological carriers of Plasmodium parasites, and malaria claimed an estimated 608,000 lives worldwide in 2022. When gravid females select freshwater sites for egg laying, they integrate a complex array of cues spanning physicochemical, biological, anthropogenic and climatic factors. Understanding these drivers is essential for evidence-based larval source management (LSM) and integrated vector management (IVM). However, no recent synthesis has integrated evidence across all four determinant domains and major malaria-endemic regions to guide context-specific LSM, leaving programme managers without a consolidated ecological framework for targeting interventions. Methods We conducted a systematic review with narrative synthesis of peer-reviewed literature published between January 2000 and August 2025, drawing on PubMed/MEDLINE, Scopus, Web of Science and World Health Organization (WHO) databases. Eligible studies comprised field surveys, controlled trials, remote sensing analyses and genomic investigations of Anopheles breeding site ecology in sub-Saharan Africa, South and Southeast Asia and Latin America. We extracted data on physicochemical parameters, biological community composition, landscape-level drivers, climatic influences and vector control outcomes. Results In total, 156 studies met the inclusion criteria. Water temperature (optimum 25–30 °C) and pH (6.5–8.5) were consistently associated with Anopheles breeding site selection, although preferences varied considerably among species, and associations with turbidity were inconsistent. Biological determinants, including aquatic vegetation structure, predator kairomones and microbial community composition, exerted strong top-down and bottom-up regulatory effects. Human modification of landscapes, particularly irrigated agriculture, urbanisation and water resource development, created novel breeding habitats while altering natural ones. Climatic drivers, including rainfall variability, temperature regimes and El Niño–Southern Oscillation (ENSO) events, governed breeding site formation and persistence at seasonal and interannual scales. Recent genomic evidence confirmed that chromosomal inversions (e.g., 2La in Anopheles gambiae) underpin local ecological adaptation. The invasive Anopheles stephensi has established urban breeding populations across the Horn of Africa, posing an emerging threat to malaria control. Conclusion Breeding site selection in Anopheles is governed by interacting multifactorial determinants that vary across species, geographies and seasons. Effective LSM requires ecologically informed, context-specific interventions targeting “few, fixed and findable” habitats, as defined in WHO larval source management guidance (WHO, 2013). The integration of remote sensing, machine learning and genomic surveillance offers unprecedented opportunities for precision vector control. As the global malaria community pursues elimination, mastering breeding ecology remains central to sustainable intervention design."
-    },
-    {
-      "id": "W7239730393",
-      "title": "Source‐Sink Structures Shape Global Drought Propagation",
-      "authors": [
-        "Jiayuan Liu",
-        "Xianfeng Liu",
-        "David Makowski",
-        "Amir AghaKouchak",
-        "Shuangshuang Li",
-        "Jialan Hu"
-      ],
-      "journal": "Earth s Future",
-      "publicationDate": "2026-11-25",
-      "doi": "https://doi.org/10.1029/2026ef008514",
-      "openAlexUrl": "https://openalex.org/W7239730393",
-      "topic": "east-asia",
-      "topicLabel": "东亚气候",
-      "score": 57,
-      "matchedKeywords": [
-        "yangtze",
-        "plateau"
-      ],
-      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 yangtze、drought，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "The spatial propagation of drought plays a critical role in shaping synchronized global drought occurrences. As hubs (sources and sinks) for drought propagation, the global role of sources and sinks has not been thoroughly assessed. Identifying key propagation hotspots and tracing their global pathways is essential for understanding how droughts evolve over time and space. Here, five paired drought source (location that droughts move from)‐sink (region where droughts are more likely to propagate to) systems at the continental scale are identified: western Congo Basin‐eastern Congo Basin, Sahel and savanna regions‐Sahara Desert, Labrador Peninsula‐Great Plains, Amazon Plain‐Brazilian Plateau, Tarim Basin and Tianshan Mountain‐Central Siberian Plateau, Stanovoy Range, Yangtze River Basin, Middle East. Analyzing water vapor budget between sources and sinks reveals a pattern of drought propagation from sources to sinks, contrasting with water vapor moving in the opposite path. This exacerbates drought severity in drought sinks, a trend likely to intensify under future scenarios with increased radiative forcing. This study identifies a drought source‐sink structure, providing a new perspective on large‐scale drought spatial propagation. These offer critical insights for drought early warning and mitigation strategies across regions."
-    },
-    {
-      "id": "W7237330531",
-      "title": "Landscape Heterogeneity Changes and Their Implications for Agriculture in Europe",
-      "authors": [
-        "Marco Ferro"
-      ],
-      "journal": "bonndoc (University of Bonn)",
-      "publicationDate": "2026-11-19",
-      "doi": null,
-      "openAlexUrl": "https://openalex.org/W7237330531",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 56,
-      "matchedKeywords": [
-        "causal"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 causal、climate、heatwave、drought，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "This dissertation examines the extent and implications of historical changes in landscape heterogeneity in Europe. Landscape heterogeneity is conceptualized as the combination of two complementary dimensions: landscape composition, referring to the relative abundance of different land use and land cover types, and landscape configuration, i.e. their spatial arrangement. Both dimensions can critically influence biophysical processes such as energy and water cycles, which underpin ecosystem functions and affect agricultural production. The dissertation is organized around three themes: (1) the extent and climate relevance of historical changes in landscape heterogeneity, (2) the underlying biophysical processes associated with these changes, and (3) their implications for agricultural systems. The first theme quantifies recent, widespread trajectories of change in landscape composition and configuration across Europe and assesses their potential influence on bioclimatic variables. The second theme focuses specifically on changes in landscape configuration and examines the biophysical processes through which forest fragmentation affects local temperatures. The third theme applies an agricultural economics perspective to a case study in Germany, investigating the causal effects of historical variations in landscape heterogeneity on grassland ecosystems during a severe compound drought and heatwave event. Overall, this dissertation contributes with novel evidence on the importance of accounting for both landscape composition and configuration in climate adaptation and mitigation strategies. It identifies deforestation trajectories as the primary compositional factor and forest fragmentation as the primary configurational factor affecting the ecosystem's climate-regulation functioning. Conversely, higher landscape heterogeneity in agricultural landscapes emerges as a potentially effective mitigation strategy against extreme hydrometeorological events."
     }
   ]
 }

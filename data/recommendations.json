@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:48:52.161Z",
+  "generatedAt": "2026-11-30T08:49:30.929Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -30,7 +30,7 @@
       "openAlexUrl": "https://openalex.org/W7240032494",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 81,
+      "score": 80,
       "matchedKeywords": [
         "machine learning",
         "shap",
@@ -57,7 +57,7 @@
       "openAlexUrl": "https://openalex.org/W7239418435",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 81,
+      "score": 80,
       "matchedKeywords": [
         "antarctic",
         "sea ice",
@@ -66,6 +66,76 @@
       ],
       "whyRelevantZh": "归入“极地气候”：标题或摘要命中 antarctic、sea ice、polar、arctic、ocean，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Marine heatwaves (MHWs) are increasingly reported in polar oceans, where sea ice, salinity-controlled stratification, and strong seasonality shape these extremes. This work synthesizes knowledge of Arctic and Antarctic MHWs, from existing literature and new analyses. Surface MHWs are more intense and regionally diverse in the Arctic than around Antarctica. Mooring records provide the first observational evidence that subsurface Arctic MHWs can be as intense as shallower events. Surface heat fluxes dominate MHW onset and decline at both poles, but their effect is modulated by sea ice, which insulates the ocean, constrains SST variability, and sustains events through a melt–stratification–SST feedback. With warm water in the subsurface, vertical processes also contribute more at both poles than at lower latitudes. Around Antarctica, vertical processes even rank second after surface heat flux, whereas in the Arctic, advection is the second-largest contribution. Arctic MHWs have intensified rapidly and are projected to increase more than anywhere else, whereas Antarctic trends remain weak. Ecosystem impacts are documented mainly in the Arctic, where MHWs also affect Indigenous communities. Finally, polar-specific challenges for MHW definitions, observations, and models are discussed."
+    },
+    {
+      "id": "W7240531704",
+      "title": "Machine learning-SHAP attribution of PM2.5 variability and population exposure burden in Dhaka city",
+      "authors": [
+        "Marir Rahman",
+        "Md. Shamim Reza Saimun",
+        "A. Z. M. Manzoor Rashid"
+      ],
+      "journal": "EarthArXiv (California Digital Library)",
+      "publicationDate": "2026-11-28",
+      "doi": "https://doi.org/10.31223/x5vj8q",
+      "openAlexUrl": "https://openalex.org/W7240531704",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 74,
+      "matchedKeywords": [
+        "machine learning",
+        "shap"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、shap、temperature、weather，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Fine particulate matter (PM2.5) concentration in Dhaka ranks among the highest recorded for any megacity, yet whether concentrations are improving or which populations are most affected remain unanswered. We propose an integrated framework that combines meteorological normalization with tree ensembles and SHapley Additive exPlanations (SHAP) to differentiate emission-driven change from weather-driven variability, paired with a test of whether current gridded products can resolve intra-urban exposure contrasts. We apply this to nine years of PM2.5 observations (2016–2024) from three reference monitors, ground meteorology, Sentinel-5P TROPOMI NO2 and CO, MODIS MAIAC aerosol optical depth (AOD), Landsat NDVI and land-surface temperature, and a 0.01° gridded PM2.5 surface. We estimate a significant emission-driven increase (+1.92 µg m-3 yr-1; p = 0.017) after meteorological normalization, whereas the observed annual series showed no significant trend (+3.30 µg m-3 yr-1; p = 0.076), with approximately 22% of interannual variability attributable to weather. Tree-ensemble models trained under nested LOYO (leave-one-year-out) cross-validation (R2 = 0.868) attributed month-to-month variability to meteorology, with mean air temperature three times the attribution of other predictors, and column AOD ranking 9th of 12 (eighth under quality screening). We find that exposure burden reproduced population distribution to within 0.43%, as no intra-urban concentration gradient was resolvable across 41 administrative units and an apparent urban greenness-PM2.5 association (r = -0.674) did not survive seasonal control. Our findings support city-wide emission control instead of spatial targeting as the intervention scale and suggest monitoring density as a prerequisite for differential exposure assessment in data-sparse regions like Dhaka."
+    },
+    {
+      "id": "W7240267568",
+      "title": "Depth-specific water temperature in a stratified reservoir: an interpretable AutoML feature-selection analysis using LIME and long short-term memory models",
+      "authors": [
+        "sungjin kim",
+        "Yeojeong Yun",
+        "Se‐Woong Chung"
+      ],
+      "journal": "Journal of Hydroinformatics",
+      "publicationDate": "2026-11-27",
+      "doi": "https://doi.org/10.2166/hydro.2026.235",
+      "openAlexUrl": "https://openalex.org/W7240267568",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 69,
+      "matchedKeywords": [
+        "machine learning",
+        "deep learning"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、deep learning、temperature，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "CE-QUAL-W2 fills gaps in observations, and LIME explains predictor importance across three depth layers. Plots compare observed water temperature profiles with predictions from tuned LSTM models. Predicting depth-specific reservoir temperatures supports management. This study developed an interpretable long short-term memory (LSTM) framework for Soyang Reservoir, South Korea, to identify informative meteorological predictors and configurations by depth, not deliver operational profile predictions. Approximately 24% of the 45,291 temperature records were missing; these gaps were filled using outputs from a calibrated two-dimensional hydrodynamic model. Automated machine learning (AutoML) optimized hyperparameters; Local Interpretable Model-Agnostic Explanations (LIME) quantified depth-specific input contributions. Under the model representation, LIME identified ground temperature and cloud cover as the most statistically informative predictors in the epilimnion, whereas small-pan evaporation was more informative in the metalimnion and hypolimnion. Bayesian optimization with the top 11–13 LIME-ranked variables matched the full 15-variable configuration's skill, with epilimnetic Nash–Sutcliffe efficiency up to 0.88. Paired tests confirmed that performance differences remained within run-to-run variability. These results identified a parsimonious, depth-informative feature subset rather than an operationally superior model. However, independently trained layer-wise models produced physically inconsistent vertical temperature profiles with discontinuous thermal gradients, indicating that process-guided deep learning constraints are needed. This study provides an automated and interpretable feature-selection and diagnostic workflow that identifies depth-specific meteorological predictors and reveals where physics-guided constraints are required for vertically coherent prediction."
+    },
+    {
+      "id": "W7240232918",
+      "title": "Foundation models in weather forecasting and the emerging role of LLM-based decision support: a critical review",
+      "authors": [
+        "Abdellah Ben Yahia",
+        "Iman Kadir",
+        "El Fadil El Harrak",
+        "Sharon Chisembe",
+        "Abdelaziz Abdallaoui",
+        "Abdellah El-Hmaidi",
+        "Ali Dehbi"
+      ],
+      "journal": "npj Climate and Atmospheric Science",
+      "publicationDate": "2026-11-27",
+      "doi": "https://doi.org/10.1038/s41612-026-01595-2",
+      "openAlexUrl": "https://openalex.org/W7240232918",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 66,
+      "matchedKeywords": [
+        "artificial intelligence",
+        "precipitation"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 artificial intelligence、precipitation、weather，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Artificial intelligence is reshaping weather prediction, but numerical forecasting systems and large language models (LLMs) serve distinct functions and require different evaluation frameworks. This critical review synthesizes evidence on weather foundation models, LLMs systems, and their integration with numerical weather prediction (NWP). Four databases were searched for studies published from January 2020 to May 2026, with dual independent screening and evidence grading based on peer review, benchmark identifiability, independent evaluation, code availability, and baseline adequacy. Across four architectural paradigms and five task classes, data-driven models match or exceed IFS-HRES for several upper-air variables at 3–7-day leads and outperform operational ensembles on CRPS for many variables and lead times. However, their advantages are conditional: physics-based NWP retains advantages for record-breaking and out-of-distribution extremes, medium-range precipitation, and data assimilation. Generative models show strong performance in precipitation nowcasting, whereas LLM systems contribute primarily to forecast interpretation and hazard communication, with no established forecast skill on standard meteorological metrics. Reported gains remain subject to limited independent verification, reanalysis-anchored evaluation, and metric sensitivity. These findings support rigorous standards for forecast interpretation, hazard communication, data assimilation, and reproducible evaluation of artificial intelligence in global weather forecasting."
     },
     {
       "id": "W7238801023",
@@ -80,7 +150,7 @@
       "openAlexUrl": "https://openalex.org/W7238801023",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 68,
+      "score": 66,
       "matchedKeywords": [
         "machine learning",
         "deep learning"
@@ -101,7 +171,7 @@
       "openAlexUrl": "https://openalex.org/W7240062285",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 68,
+      "score": 66,
       "matchedKeywords": [
         "monsoon",
         "tibetan plateau",
@@ -109,29 +179,6 @@
       ],
       "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 monsoon、climate、atmospher、temperature，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Tree-ring stable isotopes (δ13C, δ18O and δD) have relatively well-understood fractionation mechanisms, require only small numbers of replicates, and can preserve low-frequency climate signals, making them important proxies for research on past climate change and forest ecology in China. Taking indicator succession and regional expansion as the thread, this paper reviews the development of tree-ring stable isotope research in China since the late 1980s. Early work focused on δ13C and reconstructed temperature, relative humidity and atmospheric CO2 concentration at sites such as Mt. Tianmu, Mt. Helan, the Qinling Mountains and western Sichuan; after 2000, δ18O rapidly became the dominant indicator, and annually resolved series and regional networks were established on the Tibetan Plateau, in the arid Northwest and in the eastern monsoon region, with reconstruction intervals extending from centennial scales to millennia and even to the late Holocene; meanwhile, δD measurement, joint interpretation of carbon and oxygen isotopes, intra-annual high-resolution analysis, and studies of water-use efficiency and isotope process models were gradually developed. This paper summarizes the main findings at three levels—fractionation mechanisms and chronology construction, regional progress by indicator, and applications to ecological processes—identifies constraints such as insufficient mechanistic understanding, uneven spatial coverage, non-stationary signals and inadequate data sharing, and proposes directions including stronger multi-isotope coupling and high-resolution measurement, the development of isotope process models, and the establishment of a unified data platform."
-    },
-    {
-      "id": "W4408673467",
-      "title": "ISEFlow: a flow-based neural network emulator for improved sea level projections and uncertainty quantification",
-      "authors": [
-        "Peter Van Katwyk",
-        "Baylor Fox‐Kemper",
-        "Sophie Nowicki",
-        "Helene L. Seroussi",
-        "Karianne J. Bergen"
-      ],
-      "journal": "The Cryosphere",
-      "publicationDate": "2026-11-25",
-      "doi": "https://doi.org/10.5194/tc-20-6937-2026",
-      "openAlexUrl": "https://openalex.org/W4408673467",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 67,
-      "matchedKeywords": [
-        "neural network"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 neural network、climate、ice sheet，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Ice sheets are the primary contributors to global sea level rise, yet projecting their future contributions remains challenging due to the complex, nonlinear processes governing their dynamics and uncertainties in future climate scenarios. This study introduces ISEFlow, a neural network-based emulator of the ISMIP6 ice sheet model ensemble designed to accurately and efficiently emulate sea level contributions from both ice sheets while quantifying the sources of projection uncertainty. By integrating a normalizing flow architecture to capture data coverage uncertainty and a deep ensemble of recurrent neural network models to assess emulator uncertainty, ISEFlow separates uncertainties arising from training data from those inherent to the emulator. Compared to existing emulators such as a Gaussian Process-based emulator modeled after emulandice and LARMIP, ISEFlow achieves substantially lower mean squared error and improved distribution approximation while maintaining faster prediction times. This study investigates the drivers of increased emulation accuracy and emission scenario distinction and finds that the inclusion of all available climate forcings, ice sheet model characteristics, and higher spatial resolution significantly enhances emulation accuracy and the ability to capture the effects of varying emissions scenarios compared to other emulators. We include a detailed analysis of the importance of input variables using Shapley Additive Explanations, and highlight which climate forcings and model characteristics have the largest impact on sea level projections. ISEFlow offers an additional tool for efficient, accurate exploration of future sea level projections."
     },
     {
       "id": "W4413079136",
@@ -152,7 +199,7 @@
       "openAlexUrl": "https://openalex.org/W4413079136",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 67,
+      "score": 66,
       "matchedKeywords": [
         "antarctic",
         "polar"
@@ -161,24 +208,27 @@
       "abstractEn": "Polar ice cores provide valuable archives of past climate variability, but interpreting these records in coastal East Antarctica remains challenging because multiple meteorological processes can influence the signals preserved in ice cores. Here we investigate climate-related signals in the GV7-C ice core from East Antarctica (1782–2013 CE) using annual records of water isotopes (δ 18 O and d-excess) and snow accumulation by comparing them with large-scale climate indices and reanalysis-based climate data. Snow accumulation shows strong interannual variability, suggesting multiple and potentially competing controls, and is weakly linked to sea-surface temperature variability over the Indian Ocean sector (1957–2013 CE). δ 18 O exhibits weak but detectable relationships with Pacific-sector variability for 1957–2013 CE, whereas d-excess shows clearer relationships with sea-surface temperature variability in the Indian Ocean sector. Over the longer period (1872–2013 CE), δ 18 O correlations generally weaken, implying time-varying controls, while d-excess retains persistent relationships, highlighting its utility for tracking moisture-source conditions. Overall, the GV7-C record suggests potential teleconnections between Antarctic coastal climate and tropical ocean variability."
     },
     {
-      "id": "W7134054875",
-      "title": "The relative importance of drought-related and structural economic factors in explaining regional economic performance across Europe: an explainable machine-learning approach",
+      "id": "W4408673467",
+      "title": "ISEFlow: a flow-based neural network emulator for improved sea level projections and uncertainty quantification",
       "authors": [
-        "Kevin Bulthuis"
+        "Peter Van Katwyk",
+        "Baylor Fox‐Kemper",
+        "Sophie Nowicki",
+        "Helene L. Seroussi",
+        "Karianne J. Bergen"
       ],
-      "journal": "Environmental Data Science",
-      "publicationDate": "2026-11-19",
-      "doi": "https://doi.org/10.1017/eds.2026.10070",
-      "openAlexUrl": "https://openalex.org/W7134054875",
+      "journal": "The Cryosphere",
+      "publicationDate": "2026-11-25",
+      "doi": "https://doi.org/10.5194/tc-20-6937-2026",
+      "openAlexUrl": "https://openalex.org/W4408673467",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 66,
+      "score": 65,
       "matchedKeywords": [
-        "explainable",
-        "causal"
+        "neural network"
       ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 explainable、causal、climate、temperature、drought，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "The European Union (EU) exhibits spatial heterogeneity in economic structure and performance, reflecting historical development trajectories, sectoral composition, socio-economic conditions, and climatic variability. Among climatic stressors, drought challenges economic resilience, particularly in agriculture and manufacturing, which are sensitive to water availability, temperature extremes, and infrastructure constraints. In this study, we quantify the contributions of drought-related and socio-economic factors to regional gross value added (GVA) across NUTS3 regions in the EU. We integrate climatic indicators from the Copernicus European Drought Observatory with socio-economic data from Eurostat, and apply an eXtreme Gradient Boosting (XGBoost) model coupled with Shapley value–based interpretability methods to attribute sector-specific economic outcomes to individual features. Our analysis reveals spatial heterogeneity in the contributions of socio-economic and climatic factors to GVA. Variability in both agricultural and manufacturing GVA is predominantly explained by socio-economic factors. Agricultural GVA is influenced by the employment share in agriculture and regional area, reflecting the availability of labor and land resources, while manufacturing GVA is strongly associated with regional economic performance, as proxied by gross domestic product. Among climatic drivers, winter temperature—a factor for plant survival—explains the largest share of variability in agricultural GVA, with soil moisture and vegetation photosynthetic activity, used as proxies for productivity, also contributing. For manufacturing, median monthly maximum temperature emerges as the most influential climatic variable, with soil moisture and photosynthetic activity contributing as secondary predictors. However, these climatic associations likely reflect spatial covariation with regional characteristics rather than direct causal impacts of climate on production processes."
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 neural network、climate、ice sheet，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Ice sheets are the primary contributors to global sea level rise, yet projecting their future contributions remains challenging due to the complex, nonlinear processes governing their dynamics and uncertainties in future climate scenarios. This study introduces ISEFlow, a neural network-based emulator of the ISMIP6 ice sheet model ensemble designed to accurately and efficiently emulate sea level contributions from both ice sheets while quantifying the sources of projection uncertainty. By integrating a normalizing flow architecture to capture data coverage uncertainty and a deep ensemble of recurrent neural network models to assess emulator uncertainty, ISEFlow separates uncertainties arising from training data from those inherent to the emulator. Compared to existing emulators such as a Gaussian Process-based emulator modeled after emulandice and LARMIP, ISEFlow achieves substantially lower mean squared error and improved distribution approximation while maintaining faster prediction times. This study investigates the drivers of increased emulation accuracy and emission scenario distinction and finds that the inclusion of all available climate forcings, ice sheet model characteristics, and higher spatial resolution significantly enhances emulation accuracy and the ability to capture the effects of varying emissions scenarios compared to other emulators. We include a detailed analysis of the importance of input variables using Shapley Additive Explanations, and highlight which climate forcings and model characteristics have the largest impact on sea level projections. ISEFlow offers an additional tool for efficient, accurate exploration of future sea level projections."
     },
     {
       "id": "W7171766803",
@@ -196,7 +246,7 @@
       "openAlexUrl": "https://openalex.org/W7171766803",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 65,
+      "score": 63,
       "matchedKeywords": [
         "tibetan plateau",
         "plateau"
@@ -222,7 +272,7 @@
       "openAlexUrl": "https://openalex.org/W4416602466",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 64,
+      "score": 63,
       "matchedKeywords": [
         "antarctic"
       ],
@@ -242,57 +292,12 @@
       "openAlexUrl": "https://openalex.org/W7239417639",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 61,
+      "score": 59,
       "matchedKeywords": [
         "deep learning"
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、climate、atmospher、drought、cryosphere，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Geospatial foundation models can reuse information learned from large Earth-observation archives, but their value for climate resilience depends on whether that information transfers to unfamiliar events, regions and observing conditions. This review connects advances in deep learning with the evidence needed for hazard monitoring and early warning. A descriptive audit of 137 full-text hazard-application studies is interpreted alongside a separate corpus of 37 model and benchmark records. Ninety-eight application studies reported an out-of-distribution experiment, whereas headline evaluations included held-out events in 31 studies, regions in 25 and sensors in only two. None of the ten studies coded for geospatial foundation-model fine-tuning used sensor holdout as a headline test. Uncertainty-related methods were recorded in 16 studies, including two with explicitly calibrated probabilistic output. These overlapping counts describe evaluation practice within the coded corpus, not a ranking of model families. We distinguish Earth-observation representation learning from atmospheric forecasting and examine how labels, observability, forecast lead time and decision requirements constrain their contribution across flood, wildfire, drought, heat, cryosphere and cascading-hazard applications. We then develop a decision-backward evaluation framework: define the action and information available when it must be taken, reproduce the relevant shift, retain a matched task-specific baseline, and report misses, false alarms, reliability and end-to-end latency. The framework turns transferability from a broad model claim into a testable requirement for climate adaptation and risk management."
-    },
-    {
-      "id": "W7236599381",
-      "title": "Convergent coupling of latent heat with canopy greenness and divergent sensible heat baselines across alpine grassland types on the Tibetan Plateau",
-      "authors": [
-        "Fawei Zhang",
-        "Zhu Jing-Bin",
-        "Hong-Qin Li",
-        "Jing Li",
-        "Lin Li",
-        "Yikang Li",
-        "Hua-Kun Zhou"
-      ],
-      "journal": "Journal of Plant Ecology",
-      "publicationDate": "2026-11-19",
-      "doi": "https://doi.org/10.1093/jpe/rtag275",
-      "openAlexUrl": "https://openalex.org/W7236599381",
-      "topic": "tibetan-plateau",
-      "topicLabel": "青藏高原",
-      "score": 61,
-      "matchedKeywords": [
-        "tibetan plateau",
-        "plateau"
-      ],
-      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、atmospher、temperature、radiation，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Rapid warming on the Tibetan Plateau is altering vegetation greenness and grassland composition, yet how these changes jointly modulate surface energy partitioning remains poorly understood. By synthesizing 158 site-years of eddy-covariance measurements from six alpine grassland types, we show that latent heat flux (LE; evaporative cooling) is closely associated with canopy greenness (NDVI), with a consistent slope across grassland types. This association persists after accounting for major climatic drivers and operates at spatial and seasonal scales, but is negligible at the interannual scale. Conversely, sensible heat flux (H; atmospheric heating) is decoupled from NDVI; instead, its baseline value, predicted at the mean values of vapor pressure deficit, downwelling shortwave radiation, and air temperature, diverges markedly among types, with shrubland exhibiting the highest baseline. This H baseline divergence among grassland types is spatially driven at both monthly and annual scales. This dual-control framework, comprising a convergent association of greenness with LE and a divergent ecological constraint of grassland type on H, implies that while future greening predictably strengthens evaporative cooling, shrub encroachment, by elevating the baseline atmospheric heating, may partially counteract this cooling. These findings provide empirically grounded, scale-aware constraints for parameterizing the biophysical feedbacks of high-altitude grasslands in land-surface models."
-    },
-    {
-      "id": "W7240030727",
-      "title": "A physically-constrained machine learning framework for surface wind imputation using pressure-derived features",
-      "authors": [
-        "Fabrício Polifke da Silva"
-      ],
-      "journal": "Stochastic Environmental Research and Risk Assessment",
-      "publicationDate": "2026-11-26",
-      "doi": "https://doi.org/10.1007/s00477-026-03397-7",
-      "openAlexUrl": "https://openalex.org/W7240030727",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 58,
-      "matchedKeywords": [
-        "machine learning"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、atmospher，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Missing data in surface meteorological records remain a persistent challenge in atmospheric sciences, limiting the reliability of long-term analyses, model validation, and downstream applications. Wind speed is particularly affected because of its high temporal variability and the heterogeneous structure of observational networks. This study presents a physically constrained machine-learning framework for gap-filling hourly surface wind speed and direction records from 961 INMET stations across Brazil (1980–2024). Four imputation methods are compared: a leakage-safe local temporal baseline (TEMP), inverse-distance-weighted spatial interpolation (IDW), a machine-learning model without explicit PDI predictors (ML-NF), and a physically guided machine-learning model that adds the Pressure Difference Index (PDI) to the same modelling structure (ML-PHYS). The PDI is constructed from final reference-pressure differences between target and neighbouring stations after pressure quality control, altimetric correction, and temporal-spatial pressure reconstruction, and is interpreted as an operational proxy for horizontal pressure-gradient variability. Paired station-level validation shows that ML-PHYS improves on ML-NF in MAE, RMSE, and correlation at about 81% of stations, with Wilcoxon signed-rank p-values below 10⁻¹¹⁰ and bootstrap confidence intervals entirely above zero. The gains are spatially widespread but quantitatively modest, with a mean paired MAE gain of 0.0078 m s⁻¹. The PDI contribution is strongest where more filtered pressure neighbours are available (Spearman rho = 0.54, p < 10⁻⁷⁰). However, holdout-based climatological diagnostics show systematic underestimation of monthly wind-speed climatology and the upper tail. ML-PHYS is therefore best interpreted as a statistically robust and physically interpretable refinement for sensor-level wind gaps for which pressure information remains available, rather than as a complete solution for climatological or extreme-wind reconstruction."
     }
   ]
 }

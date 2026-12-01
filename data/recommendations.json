@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:49:30.929Z",
+  "generatedAt": "2026-12-01T16:24:30.378Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -30,7 +30,7 @@
       "openAlexUrl": "https://openalex.org/W7240032494",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 80,
+      "score": 78,
       "matchedKeywords": [
         "machine learning",
         "shap",
@@ -57,7 +57,7 @@
       "openAlexUrl": "https://openalex.org/W7239418435",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 80,
+      "score": 78,
       "matchedKeywords": [
         "antarctic",
         "sea ice",
@@ -81,7 +81,7 @@
       "openAlexUrl": "https://openalex.org/W7240531704",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 74,
+      "score": 72,
       "matchedKeywords": [
         "machine learning",
         "shap"
@@ -103,7 +103,7 @@
       "openAlexUrl": "https://openalex.org/W7240267568",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 69,
+      "score": 67,
       "matchedKeywords": [
         "machine learning",
         "deep learning"
@@ -129,7 +129,7 @@
       "openAlexUrl": "https://openalex.org/W7240232918",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 66,
+      "score": 64,
       "matchedKeywords": [
         "artificial intelligence",
         "precipitation"
@@ -150,7 +150,7 @@
       "openAlexUrl": "https://openalex.org/W7238801023",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 66,
+      "score": 64,
       "matchedKeywords": [
         "machine learning",
         "deep learning"
@@ -171,7 +171,7 @@
       "openAlexUrl": "https://openalex.org/W7240062285",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 66,
+      "score": 64,
       "matchedKeywords": [
         "monsoon",
         "tibetan plateau",
@@ -199,7 +199,7 @@
       "openAlexUrl": "https://openalex.org/W4413079136",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 66,
+      "score": 64,
       "matchedKeywords": [
         "antarctic",
         "polar"
@@ -223,7 +223,7 @@
       "openAlexUrl": "https://openalex.org/W4408673467",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 65,
+      "score": 63,
       "matchedKeywords": [
         "neural network"
       ],
@@ -246,7 +246,7 @@
       "openAlexUrl": "https://openalex.org/W7171766803",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 63,
+      "score": 61,
       "matchedKeywords": [
         "tibetan plateau",
         "plateau"
@@ -272,7 +272,7 @@
       "openAlexUrl": "https://openalex.org/W4416602466",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 63,
+      "score": 61,
       "matchedKeywords": [
         "antarctic"
       ],
@@ -292,7 +292,7 @@
       "openAlexUrl": "https://openalex.org/W7239417639",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 59,
+      "score": 57,
       "matchedKeywords": [
         "deep learning"
       ],

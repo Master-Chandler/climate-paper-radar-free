@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T21:51:01.237Z",
+  "generatedAt": "2026-12-04T01:19:21.661Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -11,6 +11,28 @@
     ]
   },
   "papers": [
+    {
+      "id": "W7241957675",
+      "title": "AI-Driven Multi-Process Modeling of Lake–River Interactions for Monthly Lake-Level Change Estimation",
+      "authors": [
+        "Vahdettin Demir",
+        "Bedir Tekinerdoğan"
+      ],
+      "journal": "Water",
+      "publicationDate": "2026-12-01",
+      "doi": "https://doi.org/10.3390/w18233022",
+      "openAlexUrl": "https://openalex.org/W7241957675",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 84,
+      "matchedKeywords": [
+        "shap",
+        "causal",
+        "artificial intelligence"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 shap、causal、artificial intelligence、climate、hydrolog，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Lake-level dynamics reflect nonlinear interactions among climate forcing, river inflows and outflows, and antecedent hydrological conditions. This study developed an artificial intelligence-driven multi-process framework for contemporaneous monthly lake-level change estimation (ΔH) in Lake Beyşehir, Türkiye, by integrating climate forcing, river connectivity, lake memory, and seasonality. As current-month meteorological and river observations were used, the task represents contemporaneous diagnostic estimation rather than one-month-ahead forecasting. Thirteen machine-learning, boosting, and deep-learning models were evaluated under five predictor representations, comprising each process group separately and the integrated Total-107 configuration (16 lake-memory, 42 climate-forcing, 46 river-connectivity, and 3 seasonality predictors). The Gaussian Process Regression (GPR) model achieved the strongest mean performance, with Pearson R2 = 0.927, NSE = 0.912, RMSE = 0.050 m, and MAE = 0.040 m. For the pooled post-development observations, the corresponding values were Pearson R2 = 0.917, NSE = 0.915, RMSE = 0.051 m, and MAE = 0.040 m. The leave-one-process-out ablation analysis identified river connectivity as the strongest incremental contributor to model performance: its removal reduced Pearson R2 from 0.927 to 0.831 and NSE from 0.912 to 0.781, while increasing RMSE from 0.050 to 0.079 m. SHAP analysis showed that model reliance was dominated by climate forcing (54.10%) and river connectivity (40.48%), whereas lake memory and seasonality contributed only minor shares. Additional complexity through causal target decomposition or repeated metaheuristic kernel tuning did not further improve post-development generalization. The results show that process integration contributed more to predictive performance than additional model complexity."
+    },
     {
       "id": "W7241585566",
       "title": "Report on the role of the ocean mesoscale on emerging changes in polar regions",
@@ -29,7 +51,7 @@
       "openAlexUrl": "https://openalex.org/W7241585566",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 84,
+      "score": 83,
       "matchedKeywords": [
         "antarctic",
         "sea ice",
@@ -38,6 +60,34 @@
       ],
       "whyRelevantZh": "归入“极地气候”：标题或摘要命中 antarctic、sea ice、polar、arctic、climate，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "EERIE has produced the first coordinated ensemble of century-long, kilometre-scale coupled climate simulations. This deliverable assesses what that resolution delivers in the polar regions: whether explicitly resolving the ocean mesoscale changes the simulated variability and near-term response of the Arctic and the Antarctic. The answer differs between the ocean and the sea ice, and that contrast is the central message of this report."
+    },
+    {
+      "id": "W7242266743",
+      "title": "Best practices in deep learning for oceanography",
+      "authors": [
+        "Aïda Alvera Azcarate",
+        "Ali Aydoğdu",
+        "Alexander Barth",
+        "Julien Brajard",
+        "Anass El Aouni",
+        "Rachel Furner",
+        "Michael Gray",
+        "Ruoying He"
+      ],
+      "journal": "Preprint / Unknown source",
+      "publicationDate": "2026-12-02",
+      "doi": "https://doi.org/10.5194/egusphere-2026-7469",
+      "openAlexUrl": "https://openalex.org/W7242266743",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 82,
+      "matchedKeywords": [
+        "deep learning",
+        "explainable",
+        "artificial intelligence"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、explainable、artificial intelligence、ocean，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Deep learning is evolving rapidly, with new oceanographic applications constantly emerging. Specific challenges faced in oceanography, including multiscale dynamics, intricate processes, complex bathymetry and coastlines, sparse observations, especially at depth, data heterogeneity, sensor limitations, incomplete process knowledge, and model uncertainties, create opportunities for advancing ocean understanding, prediction, and management using deep learning. These oceanographic challenges must be addressed in the development of deep learning methods and their applications. Here, we propose a series of recommendations and best practices for developing, evaluating, and applying deep learning in oceanography. We provide guidance on selecting, preprocessing, and partitioning data into training, validation, and test sets, with attention to spatiotemporal dependencies, nonstationarity, extreme events, and the mitigation of data leakage and overfitting. We examine the suitability, advantages, and limitations of in situ and satellite observations, numerical simulations, and reanalyses, including their uncertainties and missing data. We also discuss learning paradigms, hyperparameter optimization, training variability, and the roles and limitations of deterministic and generative models, explainable artificial intelligence, and physics-informed neural networks. We emphasize comprehensive evaluation using independent data and complementary statistical, spectral, probabilistic, and dynamical metrics and diagnostics to assess performance across spatial and temporal scales, periods, regions, processes, and events. Comparisons with strong existing baselines, assessment of physical consistency over time and space, and reporting of computational costs are integral to this evaluation. Finally, we highlight the critical role of benchmarks in driving robust progress in deep learning for oceanography, outlining recommendations for reproducible benchmark design and use, and identifying remaining gaps. This work can serve as a practical guide for newcomers seeking to develop robust methods, build reliable applications, and avoid common pitfalls, while also encouraging experienced researchers to critically assess and refine their workflows."
     },
     {
       "id": "W4414969289",
@@ -57,7 +107,7 @@
       "openAlexUrl": "https://openalex.org/W4414969289",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 78,
+      "score": 77,
       "matchedKeywords": [
         "deep learning",
         "neural network"
@@ -78,7 +128,7 @@
       "openAlexUrl": "https://openalex.org/W7165139831",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 77,
+      "score": 75,
       "matchedKeywords": [
         "precipitation",
         "tibetan plateau",
@@ -86,6 +136,34 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、atmospher、precipitation，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Accurate precipitation data for the Tibetan Plateau (TP) is critical for understanding regional water resources and global climate dynamics. However, existing datasets struggle with observational bottlenecks due to complex terrain and high precipitation variability. Here, we introduce the CRISP (Conformal Regression and Integrated Stacking for Precipitation) dataset, providing a continuous, 27-year (1998–2024) daily precipitation record at a 0.1° spatial resolution for the TP. Unlike conventional statistical datasets, CRISP integrates physical atmospheric conditions and terrain features into a machine-learning framework. The CRISP dataset effectively identifies false drizzle signals commonly seen in reanalysis data without missing most real rainfall events. Furthermore, CRISP can provide reliable 90 % uncertainty intervals that adaptively adjust to the intensity of rainfall compared to other datasets, and it explicitly classifies precipitation into rain, snow, and mixed phases to directly support cryospheric research. The multi-source evaluation indicates that CRISP may reduce inconsistencies associated with the “Third Pole precipitation paradox” (Miao et al., 2024). By providing consistent precipitation estimates together with uncertainty information and phase classification, CRISP offers a valuable basis for hydroclimatic research over the Third Pole and its downstream regions. The CRISP dataset is openly available at https://doi.org/10.11888/Atmos.tpdc.303469 (Yong and Lyu, 2026)."
+    },
+    {
+      "id": "W7239418435",
+      "title": "Marine Heatwaves in Polar Regions",
+      "authors": [
+        "Marylou Athanase",
+        "Neil C Malan",
+        "Thomas G. Schmaltz",
+        "Ruijian Gou",
+        "Benjamin Richaud",
+        "Eric C. J. Oliver",
+        "Alex Sen Gupta"
+      ],
+      "journal": "ESS Open Archive",
+      "publicationDate": "2026-11-24",
+      "doi": "https://doi.org/10.22541/essoar.15012717/v1",
+      "openAlexUrl": "https://openalex.org/W7239418435",
+      "topic": "polar",
+      "topicLabel": "极地气候",
+      "score": 75,
+      "matchedKeywords": [
+        "antarctic",
+        "sea ice",
+        "polar",
+        "arctic"
+      ],
+      "whyRelevantZh": "归入“极地气候”：标题或摘要命中 antarctic、sea ice、polar、arctic、ocean，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Marine heatwaves (MHWs) are increasingly reported in polar oceans, where sea ice, salinity-controlled stratification, and strong seasonality shape these extremes. This work synthesizes knowledge of Arctic and Antarctic MHWs, from existing literature and new analyses. Surface MHWs are more intense and regionally diverse in the Arctic than around Antarctica. Mooring records provide the first observational evidence that subsurface Arctic MHWs can be as intense as shallower events. Surface heat fluxes dominate MHW onset and decline at both poles, but their effect is modulated by sea ice, which insulates the ocean, constrains SST variability, and sustains events through a melt–stratification–SST feedback. With warm water in the subsurface, vertical processes also contribute more at both poles than at lower latitudes. Around Antarctica, vertical processes even rank second after surface heat flux, whereas in the Arctic, advection is the second-largest contribution. Arctic MHWs have intensified rapidly and are projected to increase more than anywhere else, whereas Antarctic trends remain weak. Ecosystem impacts are documented mainly in the Arctic, where MHWs also affect Indigenous communities. Finally, polar-specific challenges for MHW definitions, observations, and models are discussed."
     },
     {
       "id": "W7240032494",
@@ -106,7 +184,7 @@
       "openAlexUrl": "https://openalex.org/W7240032494",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 76,
+      "score": 74,
       "matchedKeywords": [
         "machine learning",
         "shap",
@@ -114,34 +192,6 @@
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、shap、climate、atmospher、monsoon，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Accurate spatiotemporal air temperature estimation is essential for understanding urban climate dynamics and supporting climate-resilient urban planning. This study developed and evaluated four machine learning (ML) models, namely Random Forest (RF), Extreme Gradient Boosting (XGB), Light Gradient Boosting Machine (LGBM), and Categorical Boosting (CB), for air temperature mapping over Greater Bangkok (GBK) using satellite-derived land surface, vegetation, soil, and meteorological variables. During Group Fold cross-validation, the models achieved correlation coefficients (ρ) of 0.91–0.92, mean absolute errors (MAE) of 1.38–1.49 °C, and root mean square errors (RMSE) of 1.84–2.00 °C. Independent external validation using Pollution Control Department observations showed somewhat lower but consistent performance, with ρ of 0.81–0.83, MAE of 1.61–1.77 °C, and RMSE of 2.13–2.30 °C. Although positive systematic bias was observed for XGB, LGBM, and CB, the relatively consistent MAE and RMSE indicated that this primarily reflected a systematic temperature offset rather than substantial deterioration in predictive accuracy. SHAP analysis showed consistent feature contributions across models, with soil temperature (STL1) and surface radiation coupling (SRC) as the most influential predictors, while land surface temperature, vegetation, atmospheric moisture, soil moisture, radiation, and boundary-layer conditions also contributed substantially. Seasonal and diurnal SHAP analyses showed variations in their relative contributions, while STL1 and SRC remained consistently important. Spatiotemporal analysis revealed pronounced diurnal and seasonal variability, with higher temperatures during the pre-monsoon summer and lower temperatures during winter and the rainy season. Moran’s I indicated statistically significant positive spatial autocorrelation ( p < 0.05) at all hours, with stronger spatial coherence during summer and weaker clustering during the rainy season. UHII exhibited pronounced diurnal and seasonal variability, with higher nighttime than daytime values and maximum summer nighttime UHII of approximately 1.7–1.8 °C, compared with approximately 0.4–0.5 °C during the early afternoon in the rainy season. Overall, the results demonstrate that ML-based integration of satellite observations and environmental variables provides an effective framework for high-resolution air temperature mapping and UHI assessment in tropical urban environments, supporting improved understanding of urban thermal conditions and climate-resilient urban planning in Greater Bangkok."
-    },
-    {
-      "id": "W7239418435",
-      "title": "Marine Heatwaves in Polar Regions",
-      "authors": [
-        "Marylou Athanase",
-        "Neil C Malan",
-        "Thomas G. Schmaltz",
-        "Ruijian Gou",
-        "Benjamin Richaud",
-        "Eric C. J. Oliver",
-        "Alex Sen Gupta"
-      ],
-      "journal": "ESS Open Archive",
-      "publicationDate": "2026-11-24",
-      "doi": "https://doi.org/10.22541/essoar.15012717/v1",
-      "openAlexUrl": "https://openalex.org/W7239418435",
-      "topic": "polar",
-      "topicLabel": "极地气候",
-      "score": 76,
-      "matchedKeywords": [
-        "antarctic",
-        "sea ice",
-        "polar",
-        "arctic"
-      ],
-      "whyRelevantZh": "归入“极地气候”：标题或摘要命中 antarctic、sea ice、polar、arctic、ocean，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Marine heatwaves (MHWs) are increasingly reported in polar oceans, where sea ice, salinity-controlled stratification, and strong seasonality shape these extremes. This work synthesizes knowledge of Arctic and Antarctic MHWs, from existing literature and new analyses. Surface MHWs are more intense and regionally diverse in the Arctic than around Antarctica. Mooring records provide the first observational evidence that subsurface Arctic MHWs can be as intense as shallower events. Surface heat fluxes dominate MHW onset and decline at both poles, but their effect is modulated by sea ice, which insulates the ocean, constrains SST variability, and sustains events through a melt–stratification–SST feedback. With warm water in the subsurface, vertical processes also contribute more at both poles than at lower latitudes. Around Antarctica, vertical processes even rank second after surface heat flux, whereas in the Arctic, advection is the second-largest contribution. Arctic MHWs have intensified rapidly and are projected to increase more than anywhere else, whereas Antarctic trends remain weak. Ecosystem impacts are documented mainly in the Arctic, where MHWs also affect Indigenous communities. Finally, polar-specific challenges for MHW definitions, observations, and models are discussed."
     },
     {
       "id": "W7241603596",
@@ -160,7 +210,7 @@
       "openAlexUrl": "https://openalex.org/W7241603596",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 74,
+      "score": 73,
       "matchedKeywords": [
         "explainable",
         "shap",
@@ -183,7 +233,7 @@
       "openAlexUrl": "https://openalex.org/W7240531704",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 70,
+      "score": 68,
       "matchedKeywords": [
         "machine learning",
         "shap"
@@ -205,7 +255,7 @@
       "openAlexUrl": "https://openalex.org/W7240267568",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 65,
+      "score": 63,
       "matchedKeywords": [
         "machine learning",
         "deep learning"
@@ -214,47 +264,27 @@
       "abstractEn": "CE-QUAL-W2 fills gaps in observations, and LIME explains predictor importance across three depth layers. Plots compare observed water temperature profiles with predictions from tuned LSTM models. Predicting depth-specific reservoir temperatures supports management. This study developed an interpretable long short-term memory (LSTM) framework for Soyang Reservoir, South Korea, to identify informative meteorological predictors and configurations by depth, not deliver operational profile predictions. Approximately 24% of the 45,291 temperature records were missing; these gaps were filled using outputs from a calibrated two-dimensional hydrodynamic model. Automated machine learning (AutoML) optimized hyperparameters; Local Interpretable Model-Agnostic Explanations (LIME) quantified depth-specific input contributions. Under the model representation, LIME identified ground temperature and cloud cover as the most statistically informative predictors in the epilimnion, whereas small-pan evaporation was more informative in the metalimnion and hypolimnion. Bayesian optimization with the top 11–13 LIME-ranked variables matched the full 15-variable configuration's skill, with epilimnetic Nash–Sutcliffe efficiency up to 0.88. Paired tests confirmed that performance differences remained within run-to-run variability. These results identified a parsimonious, depth-informative feature subset rather than an operationally superior model. However, independently trained layer-wise models produced physically inconsistent vertical temperature profiles with discontinuous thermal gradients, indicating that process-guided deep learning constraints are needed. This study provides an automated and interpretable feature-selection and diagnostic workflow that identifies depth-specific meteorological predictors and reveals where physics-guided constraints are required for vertically coherent prediction."
     },
     {
-      "id": "W7238801023",
-      "title": "The emerging science of environmental drought",
+      "id": "W7242131891",
+      "title": "Taxonomy, phylogeny and ecology of Lithocarpus jingyunii (Fagaceae), a new species restricted to the Yuanjiang dry-hot valley, southwestern China",
       "authors": [
-        "Aman Srivastava",
-        "Rajib Maity"
+        "Qiu-Ping Wang",
+        "Shi-Gang Li",
+        "Feng Yang",
+        "Wang Heng-ying",
+        "Huan-Chong Wang"
       ],
-      "journal": "Discover Geoscience",
-      "publicationDate": "2026-11-23",
-      "doi": "https://doi.org/10.1007/s44288-026-00850-6",
-      "openAlexUrl": "https://openalex.org/W7238801023",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 63,
-      "matchedKeywords": [
-        "machine learning",
-        "deep learning"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、deep learning、hydrolog、drought，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Drought is increasingly recognized as a disruption of coupled water-ecosystem systems; still, conventional drought metrics remain principally oriented towards climatic, hydrological, or human water deficits and commonly provide limited representation of environmental water requirements and ecological responses. The rapid emergence of environmental-drought concepts and metrics has begun to address this gap, but the field remains fragmented across definitions, variables, mathematical formulations, ecological representation, validation, and transferability. Here, we synthesize evidence from a fixed corpus of 119 studies using an integrative evidence-synthesis framework that systematically codes and compares environmental-drought metrics, monitoring technologies, computational approaches, and governance pathways. We show that the field is moving from single-dimensional drought characterization towards a more explicit representation of environmental water demand, vegetation condition, water quality, and compound drought processes. Remote sensing has greatly expanded the spatial and temporal observability of environmental stress, while machine learning and deep learning are extending estimation, classification, and prediction across heterogeneous environmental datasets. However, these advances do not necessarily translate into stronger ecological inference: observation is not diagnosis, greater dimensionality does not guarantee ecological relevance, and predictive performance does not establish transferability. Governance remains the least developed link, with emerging frameworks connecting drought diagnosis to institutional responses, yet limited evidence of validated thresholds, routine early-warning systems, or widespread index-triggered management. We therefore identify a central operational challenge: connecting environmental-drought observation and diagnosis to ecological validation, uncertainty assessment, transferable thresholds, and accountable institutional action. In conclusion, environmental drought is increasingly measurable and potentially implementable, but remains neither standardized nor consistently transferable."
-    },
-    {
-      "id": "W7240062285",
-      "title": "Progress in Tree-Ring Stable Isotope Research in China",
-      "authors": [
-        "Yunlong Jiu",
-        "Yiming Chen"
-      ],
-      "journal": "Academic Journal of Applied Sciences",
-      "publicationDate": "2026-11-25",
-      "doi": "https://doi.org/10.54097/xd2wq580",
-      "openAlexUrl": "https://openalex.org/W7240062285",
+      "journal": "Frontiers in Plant Science",
+      "publicationDate": "2026-12-02",
+      "doi": "https://doi.org/10.3389/fpls.2026.2012832",
+      "openAlexUrl": "https://openalex.org/W7242131891",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 63,
+      "score": 62,
       "matchedKeywords": [
-        "monsoon",
-        "tibetan plateau",
-        "plateau"
+        "precipitation"
       ],
-      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 monsoon、climate、atmospher、temperature，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Tree-ring stable isotopes (δ13C, δ18O and δD) have relatively well-understood fractionation mechanisms, require only small numbers of replicates, and can preserve low-frequency climate signals, making them important proxies for research on past climate change and forest ecology in China. Taking indicator succession and regional expansion as the thread, this paper reviews the development of tree-ring stable isotope research in China since the late 1980s. Early work focused on δ13C and reconstructed temperature, relative humidity and atmospheric CO2 concentration at sites such as Mt. Tianmu, Mt. Helan, the Qinling Mountains and western Sichuan; after 2000, δ18O rapidly became the dominant indicator, and annually resolved series and regional networks were established on the Tibetan Plateau, in the arid Northwest and in the eastern monsoon region, with reconstruction intervals extending from centennial scales to millennia and even to the late Holocene; meanwhile, δD measurement, joint interpretation of carbon and oxygen isotopes, intra-annual high-resolution analysis, and studies of water-use efficiency and isotope process models were gradually developed. This paper summarizes the main findings at three levels—fractionation mechanisms and chronology construction, regional progress by indicator, and applications to ecological processes—identifies constraints such as insufficient mechanistic understanding, uneven spatial coverage, non-stationary signals and inadequate data sharing, and proposes directions including stronger multi-isotope coupling and high-resolution measurement, the development of isotope process models, and the establishment of a unified data platform."
+      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 precipitation、climate、drought，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Introduction The dry-hot valleys of southwestern China experience high temperatures, pronounced seasonal drought, and intense evaporation. The diversity and ecology of Lithocarpus in these valleys remain poorly understood. This study describes Lithocarpus jingyunii Huan C. Wang, Q. P. Wang & S. G. Li, a previously misidentified species from the Yuanjiang dry-hot valley, and evaluates its habitat associations and potential distribution. Methods Field observations, morphological comparisons, and plastome phylogenomic analyses were used to assess the taxonomic status of L. jingyunii. Ecological niche modeling with MaxEnt was used to identify environmental predictors of habitat suitability and project its potential distribution under future climate scenarios. Results Morphological and phylogenomic evidence supported the recognition of L. jingyunii as a distinct species. It differs morphologically from L. grandifolius and L. megalophyllus and is known from the Yuanjiang dry-hot valley in Yunnan Province at elevations of 600–1,380 m. Precipitation-related variables were the strongest predictors of habitat suitability. The total area of suitable habitat varied among future periods and emission scenarios, with suitable habitat remaining concentrated in the Yuanjiang–Red River basin. The projected area of highly suitable habitat ranged from 0.14 to 0.17 × 10 4 km 2, exceeding the current estimate of 0.13 × 10 4 km 2 in all projected periods. Discussion These results identify a distinctive habitat association and provide a basis for targeted fifield surveys. Patchy habitats, observations of few seedlings and saplings, and potential anthropogenic disturbance warrant targeted conservation surveys; regen eration status and protected-area coverage remain to be quantifified."
     },
     {
       "id": "W7240232918",
@@ -274,36 +304,13 @@
       "openAlexUrl": "https://openalex.org/W7240232918",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 62,
+      "score": 61,
       "matchedKeywords": [
         "artificial intelligence",
         "precipitation"
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 artificial intelligence、precipitation、weather，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Artificial intelligence is reshaping weather prediction, but numerical forecasting systems and large language models (LLMs) serve distinct functions and require different evaluation frameworks. This critical review synthesizes evidence on weather foundation models, LLMs systems, and their integration with numerical weather prediction (NWP). Four databases were searched for studies published from January 2020 to May 2026, with dual independent screening and evidence grading based on peer review, benchmark identifiability, independent evaluation, code availability, and baseline adequacy. Across four architectural paradigms and five task classes, data-driven models match or exceed IFS-HRES for several upper-air variables at 3–7-day leads and outperform operational ensembles on CRPS for many variables and lead times. However, their advantages are conditional: physics-based NWP retains advantages for record-breaking and out-of-distribution extremes, medium-range precipitation, and data assimilation. Generative models show strong performance in precipitation nowcasting, whereas LLM systems contribute primarily to forecast interpretation and hazard communication, with no established forecast skill on standard meteorological metrics. Reported gains remain subject to limited independent verification, reanalysis-anchored evaluation, and metric sensitivity. These findings support rigorous standards for forecast interpretation, hazard communication, data assimilation, and reproducible evaluation of artificial intelligence in global weather forecasting."
-    },
-    {
-      "id": "W4408673467",
-      "title": "ISEFlow: a flow-based neural network emulator for improved sea level projections and uncertainty quantification",
-      "authors": [
-        "Peter Van Katwyk",
-        "Baylor Fox‐Kemper",
-        "Sophie Nowicki",
-        "Helene L. Seroussi",
-        "Karianne J. Bergen"
-      ],
-      "journal": "The Cryosphere",
-      "publicationDate": "2026-11-25",
-      "doi": "https://doi.org/10.5194/tc-20-6937-2026",
-      "openAlexUrl": "https://openalex.org/W4408673467",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 62,
-      "matchedKeywords": [
-        "neural network"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 neural network、climate、ice sheet，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Ice sheets are the primary contributors to global sea level rise, yet projecting their future contributions remains challenging due to the complex, nonlinear processes governing their dynamics and uncertainties in future climate scenarios. This study introduces ISEFlow, a neural network-based emulator of the ISMIP6 ice sheet model ensemble designed to accurately and efficiently emulate sea level contributions from both ice sheets while quantifying the sources of projection uncertainty. By integrating a normalizing flow architecture to capture data coverage uncertainty and a deep ensemble of recurrent neural network models to assess emulator uncertainty, ISEFlow separates uncertainties arising from training data from those inherent to the emulator. Compared to existing emulators such as a Gaussian Process-based emulator modeled after emulandice and LARMIP, ISEFlow achieves substantially lower mean squared error and improved distribution approximation while maintaining faster prediction times. This study investigates the drivers of increased emulation accuracy and emission scenario distinction and finds that the inclusion of all available climate forcings, ice sheet model characteristics, and higher spatial resolution significantly enhances emulation accuracy and the ability to capture the effects of varying emissions scenarios compared to other emulators. We include a detailed analysis of the importance of input variables using Shapley Additive Explanations, and highlight which climate forcings and model characteristics have the largest impact on sea level projections. ISEFlow offers an additional tool for efficient, accurate exploration of future sea level projections."
     }
   ]
 }

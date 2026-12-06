@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:12:53.477Z",
+  "generatedAt": "2026-12-06T07:58:01.999Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -11,6 +11,86 @@
     ]
   },
   "papers": [
+    {
+      "id": "W7242500498",
+      "title": "Explainable machine learning for photovoltaic power estimation across temporal scales",
+      "authors": [
+        "Veysi Kartal",
+        "Saliha Özarslan",
+        "Fatih Bayrak"
+      ],
+      "journal": "Scientific Reports",
+      "publicationDate": "2026-12-03",
+      "doi": "https://doi.org/10.1038/s41598-026-80827-0",
+      "openAlexUrl": "https://openalex.org/W7242500498",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 91,
+      "matchedKeywords": [
+        "machine learning",
+        "explainable",
+        "shap",
+        "neural network"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、explainable、shap、neural network、radiation，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Reliable photovoltaic (PV) estimates support grid integration, but how temporal scale, information timing and site transfer affect machine-learning estimates remains unclear. We evaluated explainable machine learning for hourly PV-power and daily same-day PV-energy estimation in Central Anatolia, Türkiye. Four tree ensembles and a deep neural network (DNN) related ERA5-Land and ERA5 predictors to Photovoltaic Geographical Information System (PVGIS-SARAH3) output of a standardized 1 kWp system (2005–2023), with 0–4 h lags, reference methods, leave-one-site-out validation, statistical tests and SHapley Additive exPlanations (SHAP). At lag 0 h, the tree ensembles performed similarly (R 2 = 0.913–0.914; root-mean-square error (RMSE) = 78.1–78.6 W) and outperformed linear regression by 18–19% in RMSE, whereas a 4 h lag increased RMSE by 9–10%. For daily energy, CatBoost was most accurate (RMSE = 0.713 kWh d −1 ; R 2 = 0.804); the DNN (five-seed mean) was least accurate at both scales. Models trained on PVGIS output based on ERA5 radiation reached hourly R 2 = 0.996–0.997, suggesting that much of the remaining error reflects disagreement between radiation sources. Global horizontal irradiance dominated hourly attributions; radiation and cloud–moisture predictors shared daily attributions. Ahead-of-time forecasting was not evaluated; in this retrospective setting, information timing affected accuracy more than the choice among tree ensembles."
+    },
+    {
+      "id": "W7242602019",
+      "title": "Data-driven modeling of refrigerant solubility in ionic liquids: Explainable machine learning and structure–solubility insights",
+      "authors": [
+        "Reza Nakhaei-Kohani",
+        "Mohammad Ebrahimi",
+        "Mostafa Haghighi",
+        "Fahimeh Hadavimoghaddam",
+        "Dragutin Nedeljković",
+        "Abdolhossein Hemmati‐Sarapardeh",
+        "Ahmad Mohaddespour",
+        "Saeid Atashrouz"
+      ],
+      "journal": "Results in Engineering",
+      "publicationDate": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.rineng.2026.114565",
+      "openAlexUrl": "https://openalex.org/W7242602019",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 88,
+      "matchedKeywords": [
+        "machine learning",
+        "explainable",
+        "shap",
+        "neural network"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、explainable、shap、neural network、temperature，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Predicting refrigerant solubility in ionic liquids (ILs) is crucial for designing efficient absorption refrigeration systems and gas-separation processes. In this study, a curated database of 4,772 experimental data points covering 55 distinct ILs and 26 refrigerants, corresponding to 175 refrigerant–IL pairs, was compiled. Categorical Boosting (CatBoost), a GBDT2NN-based Deep Gradient Boosting Machine (DeepGBM), Gaussian Process Regression (GPR), and Tabular Neural Network (TabNet) were developed and compared to predict solubility based on the chemical structures of both refrigerants and ILs. Given the strong dependence of predictive performance on data partitioning, the models were assessed using random splitting and six-fold cross-validation, with entire refrigerant–IL pairs or ILs excluded from the training sets. For ILs not included in the training data, CatBoost and DeepGBM achieved mean test R² values of 0.727 ± 0.218 and 0.711 ± 0.212, respectively, compared with 0.9894 for DeepGBM under a random 80:20 split, showing that random splitting substantially overstates performance for unseen systems. SHapley Additive exPlanations (SHAP) analysis revealed that pressure and temperature were the primary factors governing solubility, in agreement with the physical absorption mechanism, followed by the molecular weights and structural groups of the refrigerant and IL. These results offer a valuable preliminary screening tool for prioritizing promising IL–refrigerant combinations and reducing the extent of costly and time-consuming experimental measurements, particularly for ILs structurally similar to those represented in the database."
+    },
+    {
+      "id": "W7242585854",
+      "title": "Ocean boundary forecasts enhance hybrid dynamical-AI seasonal prediction",
+      "authors": [
+        "Yanbo Nie",
+        "Agniv Sengupta",
+        "Duncan Watson-Parris",
+        "Michael J. DeFlorio",
+        "Luca Delle Monache"
+      ],
+      "journal": "arXiv",
+      "publicationDate": "2026-12-03",
+      "doi": "https://doi.org/10.48550/arxiv.2612.06156",
+      "openAlexUrl": "https://openalex.org/W7242585854",
+      "topic": "tibetan-plateau",
+      "topicLabel": "青藏高原",
+      "score": 84,
+      "matchedKeywords": [
+        "artificial intelligence",
+        "precipitation",
+        "tibetan plateau",
+        "plateau",
+        "sea ice"
+      ],
+      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、atmospher、ocean，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Seasonal precipitation prediction is essential for climate-risk preparedness but remains challenging, motivating the exploration of the potential of hybrid dynamical-artificial intelligence (AI) atmospheric models with forecast-evolving boundary conditions. We drive NeuralGCM with forecasted sea surface temperature and sea ice anomalies superimposed on climatology from reanalysis, and evaluate its hindcasts against a simplified forcing configuration with persistence and a dynamical prediction system, SEAS5, that provides the boundary conditions. Evolving forcing improves circulation and precipitation skill relative to persistence. Although performing broadly comparably in accuracy and better in uncertainty calibration, comparisons with SEAS5 vary across regions. NeuralGCM shows locally higher precipitation skill than SEAS5 over the western United States in winter and the Tibetan Plateau region in summer. Exploratory diagnostics associate these gains with jet-related variability, background-flow biases, and barotropic energy conversion. These findings highlight forecast-evolving boundaries and realistic atmospheric circulation responses as complementary key factors for hybrid seasonal prediction."
+    },
     {
       "id": "W7241957675",
       "title": "AI-Driven Multi-Process Modeling of Lake–River Interactions for Monthly Lake-Level Change Estimation",
@@ -24,7 +104,7 @@
       "openAlexUrl": "https://openalex.org/W7241957675",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 82,
+      "score": 81,
       "matchedKeywords": [
         "shap",
         "causal",
@@ -34,12 +114,37 @@
       "abstractEn": "Lake-level dynamics reflect nonlinear interactions among climate forcing, river inflows and outflows, and antecedent hydrological conditions. This study developed an artificial intelligence-driven multi-process framework for contemporaneous monthly lake-level change estimation (ΔH) in Lake Beyşehir, Türkiye, by integrating climate forcing, river connectivity, lake memory, and seasonality. As current-month meteorological and river observations were used, the task represents contemporaneous diagnostic estimation rather than one-month-ahead forecasting. Thirteen machine-learning, boosting, and deep-learning models were evaluated under five predictor representations, comprising each process group separately and the integrated Total-107 configuration (16 lake-memory, 42 climate-forcing, 46 river-connectivity, and 3 seasonality predictors). The Gaussian Process Regression (GPR) model achieved the strongest mean performance, with Pearson R2 = 0.927, NSE = 0.912, RMSE = 0.050 m, and MAE = 0.040 m. For the pooled post-development observations, the corresponding values were Pearson R2 = 0.917, NSE = 0.915, RMSE = 0.051 m, and MAE = 0.040 m. The leave-one-process-out ablation analysis identified river connectivity as the strongest incremental contributor to model performance: its removal reduced Pearson R2 from 0.927 to 0.831 and NSE from 0.912 to 0.781, while increasing RMSE from 0.050 to 0.079 m. SHAP analysis showed that model reliance was dominated by climate forcing (54.10%) and river connectivity (40.48%), whereas lake memory and seasonality contributed only minor shares. Additional complexity through causal target decomposition or repeated metaheuristic kernel tuning did not further improve post-development generalization. The results show that process integration contributed more to predictive performance than additional model complexity."
     },
     {
+      "id": "W7242619420",
+      "title": "Spatiotemporal Variations and Climatic Influencing Factors of Ephemeral Snow in China",
+      "authors": [
+        "Yunbing Bao",
+        "Lingli Fu",
+        "Yajie Li",
+        "Heng Lü"
+      ],
+      "journal": "Authorea",
+      "publicationDate": "2026-12-04",
+      "doi": "https://doi.org/10.22541/authorea.15013322/v1",
+      "openAlexUrl": "https://openalex.org/W7242619420",
+      "topic": "tibetan-plateau",
+      "topicLabel": "青藏高原",
+      "score": 81,
+      "matchedKeywords": [
+        "shap",
+        "precipitation",
+        "tibetan plateau",
+        "plateau"
+      ],
+      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、precipitation、temperature，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Ephemeral snow (ES) is characterized by short duration, frequent accumulation–ablation cycles, and high sensitivity to climate change, yet its regional-scale variations and meteorological controls remain poorly understood. Based on meteorological observations across China from 1961 to 2024, we classified ES into entirely ephemeral snow (EES), ephemeral snow before stable snow-cover formation (Pre-SS ES), and ephemeral snow after stable snow-cover melt (Post-SS ES), and examined their spatiotemporal variations and meteorological drivers using RF-SHAP. EES occurred at 73.1% of stations. The Tibetan Plateau (TP) had a longer Snow Cover Period (SCP) and more intermittent snow cover, whereas the Subtropical Humid Region (SH) had a shorter SCP but a higher Snow Cover Frequency (SCF). For Pre-SS ES, the Temperate Humid and Subhumid Region (TSH) showed a shorter SCP and higher SCF, whereas the Temperate Grassland Region (TG) and the Temperate and Warm-Temperate Desert Region (TD) showed the reverse. For Post-SS ES, the Warm-Temperate Humid and Subhumid Region (WTH) and TG had longer SCPs and lower SCF, whereas TSH and TD showed the reverse. Temporally, EES was characterized by an earlier Last Snow Cover Day (LSD) and a decrease in Snow Cover Number (SCN). In TSH, Pre-SS ES showed a delayed First Snow Cover Day (FSD) and a shortened SCP, whereas Post-SS ES had an earlier LSD, a decrease in SCN, and a shorter SCP. Mean Air Temperature (MAT) was the dominant factor for most snow indices, whereas Precipitation Frequency (PF) contributed most to EES in TD. PF was also an important driver of Snow Cover Days (SCD), SCN, and SCF for Pre-SS ES and of SCF for Post-SS ES, whereas Precipitation (P) was an important driver of SCP for Post-SS ES. These findings improve understanding of snow accumulation–ablation processes under climate change and support regional water resource assessments and climate-response studies."
+    },
+    {
       "id": "W7241585566",
       "title": "Report on the role of the ocean mesoscale on emerging changes in polar regions",
       "authors": [
         "Rohit Ghosh",
         "Cécile Davrinche",
-        "Stephy Ann Libera",
+        "Stephy Libera",
         "Armelle Reca Remedio",
         "Vasco Müller",
         "Hugues Goosse",
@@ -51,7 +156,7 @@
       "openAlexUrl": "https://openalex.org/W7241585566",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 81,
+      "score": 80,
       "matchedKeywords": [
         "antarctic",
         "sea ice",
@@ -80,7 +185,7 @@
       "openAlexUrl": "https://openalex.org/W7242266743",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 80,
+      "score": 79,
       "matchedKeywords": [
         "deep learning",
         "explainable",
@@ -88,6 +193,34 @@
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、explainable、artificial intelligence、ocean，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Deep learning is evolving rapidly, with new oceanographic applications constantly emerging. Specific challenges faced in oceanography, including multiscale dynamics, intricate processes, complex bathymetry and coastlines, sparse observations, especially at depth, data heterogeneity, sensor limitations, incomplete process knowledge, and model uncertainties, create opportunities for advancing ocean understanding, prediction, and management using deep learning. These oceanographic challenges must be addressed in the development of deep learning methods and their applications. Here, we propose a series of recommendations and best practices for developing, evaluating, and applying deep learning in oceanography. We provide guidance on selecting, preprocessing, and partitioning data into training, validation, and test sets, with attention to spatiotemporal dependencies, nonstationarity, extreme events, and the mitigation of data leakage and overfitting. We examine the suitability, advantages, and limitations of in situ and satellite observations, numerical simulations, and reanalyses, including their uncertainties and missing data. We also discuss learning paradigms, hyperparameter optimization, training variability, and the roles and limitations of deterministic and generative models, explainable artificial intelligence, and physics-informed neural networks. We emphasize comprehensive evaluation using independent data and complementary statistical, spectral, probabilistic, and dynamical metrics and diagnostics to assess performance across spatial and temporal scales, periods, regions, processes, and events. Comparisons with strong existing baselines, assessment of physical consistency over time and space, and reporting of computational costs are integral to this evaluation. Finally, we highlight the critical role of benchmarks in driving robust progress in deep learning for oceanography, outlining recommendations for reproducible benchmark design and use, and identifying remaining gaps. This work can serve as a practical guide for newcomers seeking to develop robust methods, build reliable applications, and avoid common pitfalls, while also encouraging experienced researchers to critically assess and refine their workflows."
+    },
+    {
+      "id": "W7242638658",
+      "title": "Machine learning links Western Pacific Warm Pool expansion to compound heat–ozone risk in China",
+      "authors": [
+        "Wei Dong",
+        "XiaoJing Jia",
+        "Ruowen Yang",
+        "Hua Wang",
+        "Meng Gao",
+        "Dabo Guan",
+        "Shupeng Zhu"
+      ],
+      "journal": "npj Clean Air",
+      "publicationDate": "2026-12-04",
+      "doi": "https://doi.org/10.1038/s44407-026-00115-z",
+      "openAlexUrl": "https://openalex.org/W7242638658",
+      "topic": "east-asia",
+      "topicLabel": "东亚气候",
+      "score": 75,
+      "matchedKeywords": [
+        "machine learning",
+        "causal",
+        "eastern china",
+        "teleconnection"
+      ],
+      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 eastern china、climate、circulation、teleconnection、heatwave，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Compound heatwave–high-ozone pollution events (CHOPs) are an emerging climate–air-quality hazard, yet their large-scale drivers, seasonal predictability, and societal consequences remain poorly understood. Here, we integrate high-resolution meteorological reanalysis, surface ozone, demographic and mortality data, causal inference, and four machine learning models to investigate summer CHOPs across North and East China during 2000–2022. CHOP frequency increased 3.67-fold in 2013–2022 relative to 2000–2012, substantially faster than isolated heatwaves (1.85-fold) or high-ozone events (2.66-fold). Mortality risk increased across all age groups and was greatest among adults older than 74 years, while mortality-related economic losses averaged CNY 15.61 billion per year during 2013–2022 and peaked at CNY 57.02 billion in 2022. Across four model frameworks, springtime expansion of the Western Pacific Warm Pool emerged as a robust precursor of summer CHOPs. Causal inference and circulation diagnostics link this expansion to strengthened tropical–midlatitude coupling and a persistent barotropic ridge over eastern China, favouring surface warming, weak ventilation and ozone accumulation. These findings provide a physical basis for teleconnection-informed seasonal early-warning systems to protect populations vulnerable to compound heat and ozone pollution."
     },
     {
       "id": "W4414969289",
@@ -107,7 +240,7 @@
       "openAlexUrl": "https://openalex.org/W4414969289",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 75,
+      "score": 73,
       "matchedKeywords": [
         "deep learning",
         "neural network"
@@ -128,7 +261,7 @@
       "openAlexUrl": "https://openalex.org/W7165139831",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 73,
+      "score": 72,
       "matchedKeywords": [
         "precipitation",
         "tibetan plateau",
@@ -136,34 +269,6 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、atmospher、precipitation，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Accurate precipitation data for the Tibetan Plateau (TP) is critical for understanding regional water resources and global climate dynamics. However, existing datasets struggle with observational bottlenecks due to complex terrain and high precipitation variability. Here, we introduce the CRISP (Conformal Regression and Integrated Stacking for Precipitation) dataset, providing a continuous, 27-year (1998–2024) daily precipitation record at a 0.1° spatial resolution for the TP. Unlike conventional statistical datasets, CRISP integrates physical atmospheric conditions and terrain features into a machine-learning framework. The CRISP dataset effectively identifies false drizzle signals commonly seen in reanalysis data without missing most real rainfall events. Furthermore, CRISP can provide reliable 90 % uncertainty intervals that adaptively adjust to the intensity of rainfall compared to other datasets, and it explicitly classifies precipitation into rain, snow, and mixed phases to directly support cryospheric research. The multi-source evaluation indicates that CRISP may reduce inconsistencies associated with the “Third Pole precipitation paradox” (Miao et al., 2024). By providing consistent precipitation estimates together with uncertainty information and phase classification, CRISP offers a valuable basis for hydroclimatic research over the Third Pole and its downstream regions. The CRISP dataset is openly available at https://doi.org/10.11888/Atmos.tpdc.303469 (Yong and Lyu, 2026)."
-    },
-    {
-      "id": "W7240032494",
-      "title": "Machine learning-based air temperature mapping and urban heat island assessment in Greater Bangkok using Fengyun-4B land surface temperature",
-      "authors": [
-        "Nishit Aman",
-        "Sirima Panyametheekul",
-        "Kritanai Torsri",
-        "Di Xian",
-        "Ling Gao",
-        "Lin Tian",
-        "Ittipol Pawarmart",
-        "Sumridh Sudhibrabha"
-      ],
-      "journal": "Scientific Reports",
-      "publicationDate": "2026-11-26",
-      "doi": "https://doi.org/10.1038/s41598-026-82149-7",
-      "openAlexUrl": "https://openalex.org/W7240032494",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 72,
-      "matchedKeywords": [
-        "machine learning",
-        "shap",
-        "monsoon"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、shap、climate、atmospher、monsoon，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Accurate spatiotemporal air temperature estimation is essential for understanding urban climate dynamics and supporting climate-resilient urban planning. This study developed and evaluated four machine learning (ML) models, namely Random Forest (RF), Extreme Gradient Boosting (XGB), Light Gradient Boosting Machine (LGBM), and Categorical Boosting (CB), for air temperature mapping over Greater Bangkok (GBK) using satellite-derived land surface, vegetation, soil, and meteorological variables. During Group Fold cross-validation, the models achieved correlation coefficients (ρ) of 0.91–0.92, mean absolute errors (MAE) of 1.38–1.49 °C, and root mean square errors (RMSE) of 1.84–2.00 °C. Independent external validation using Pollution Control Department observations showed somewhat lower but consistent performance, with ρ of 0.81–0.83, MAE of 1.61–1.77 °C, and RMSE of 2.13–2.30 °C. Although positive systematic bias was observed for XGB, LGBM, and CB, the relatively consistent MAE and RMSE indicated that this primarily reflected a systematic temperature offset rather than substantial deterioration in predictive accuracy. SHAP analysis showed consistent feature contributions across models, with soil temperature (STL1) and surface radiation coupling (SRC) as the most influential predictors, while land surface temperature, vegetation, atmospheric moisture, soil moisture, radiation, and boundary-layer conditions also contributed substantially. Seasonal and diurnal SHAP analyses showed variations in their relative contributions, while STL1 and SRC remained consistently important. Spatiotemporal analysis revealed pronounced diurnal and seasonal variability, with higher temperatures during the pre-monsoon summer and lower temperatures during winter and the rainy season. Moran’s I indicated statistically significant positive spatial autocorrelation ( p < 0.05) at all hours, with stronger spatial coherence during summer and weaker clustering during the rainy season. UHII exhibited pronounced diurnal and seasonal variability, with higher nighttime than daytime values and maximum summer nighttime UHII of approximately 1.7–1.8 °C, compared with approximately 0.4–0.5 °C during the early afternoon in the rainy season. Overall, the results demonstrate that ML-based integration of satellite observations and environmental variables provides an effective framework for high-resolution air temperature mapping and UHI assessment in tropical urban environments, supporting improved understanding of urban thermal conditions and climate-resilient urban planning in Greater Bangkok."
     },
     {
       "id": "W7241603596",
@@ -182,7 +287,7 @@
       "openAlexUrl": "https://openalex.org/W7241603596",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 71,
+      "score": 69,
       "matchedKeywords": [
         "explainable",
         "shap",
@@ -192,119 +297,31 @@
       "abstractEn": "Low-cost microsensor networks provide spatial coverage for air pollution monitoring, but measurement bias and environmental sensitivity limit their use in regulatory and exposure research. This study develops a microsensor–Geo-AI platform to map PM₂.₅ across western Taiwan. More than 10,000 microsensor observations were calibrated against AS-LUNG-O reference monitors using a Random Forest model with spatiotemporal covariates, achieving strong agreement with reference measurements (training R² = 0.98; testing R² = 0.95) and increasing mean concentrations by 73% after correcting underestimation. A Geo-AI ensemble framework combined SHAP-based variable selection with stacking of five tree-based algorithms to estimate PM₂.₅ across northern, central, southern, and combined sensor-supported domains using season-specific models, with mapped concentration estimates restricted to the sensor-supported western Taiwan domain. Although performance varied slightly across domains and metrics, the ensemble model consistently outperformed individual models in the vast majority of cases. The mapped estimates showed regional gradients and spatial heterogeneity within the sensor-supported domain. The resulting daily and seasonal surfaces on a 50 m prediction grid revealed persistent hotspots in central and southern Taiwan and monsoon-driven increases in winter and spring. Meteorological and aerosol indicators served as core predictors, while land-use and emission variables showed region-specific relevance. This microsensor–Geo-AI system offers a scalable pathway for detailed exposure assessment, supporting pollution mitigation, environmental justice, health risk modeling, and policy development."
     },
     {
-      "id": "W7239894232",
-      "title": "Combined Effects of ENSO, SAM, and Antarctic Sea Ice, on Cold Front Frequencies in South America and the Adjacent Atlantic Ocean",
+      "id": "W7242571810",
+      "title": "Artificial intelligence-driven root-zone soil moisture prediction for drought monitoring and agricultural water management",
       "authors": [
-        "Catharine Freire de Caldas",
-        "Fernanda Cerqueira Vasconcellos",
-        "Iracema F. A. Cavalcanti",
-        "Claudine Pereira Dereczynski",
-        "Juan Neres de Souza",
-        "Natasha De Oliveira Carvalho",
-        "Italo dos Reis Lopes"
+        "Yogeshwar Singh",
+        "Rahul Kumar",
+        "Manoj Kumar",
+        "Shiv Vendra Singh",
+        "Pavan Kumar",
+        "Manish Kumar Srivastav",
+        "AK Singh",
+        "Benson Turyasingura"
       ],
-      "journal": "Anuário do Instituto de Geociências",
-      "publicationDate": "2026-11-25",
-      "doi": "https://doi.org/10.11137/1982-3908_2026_49_75161",
-      "openAlexUrl": "https://openalex.org/W7239894232",
-      "topic": "polar",
-      "topicLabel": "极地气候",
-      "score": 68,
-      "matchedKeywords": [
-        "antarctic",
-        "sea ice",
-        "southern annular mode"
-      ],
-      "whyRelevantZh": "归入“极地气候”：标题或摘要命中 antarctic、sea ice、southern annular mode、climate、atmospher，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Antarctic sea ice plays a significant role in influencing global atmospheric circulation. Variability patterns, such as the Southern Annular Mode (SAM) and the El Niño Southern Oscillation (ENSO), impact both Antarctic sea ice and the climate of South America. These patterns can also impact transient variability, like cold fronts. This study aims to enhance our understanding of how the interactions between SAM and ENSO patterns, along with Antarctic sea ice extent, combine to influence the cold fronts frequency over South America in September. Furthermore, this study seeks to investigate the physical mechanisms that lead to conditions resulting in peak cold front frequencies. The highest cold fronts frequencies were observed during negative SAM and El Niño conditions, combined with negative (or positive) ice extent anomalies for the Bellingshausen-Amundsen Sea and the Weddell Sea. In these cases, a wave-3 pattern in the extratropical latitudes and a Pacific-South America (PSA) type wave train affected the South Atlantic Subtropical Anticyclone and the overall circulation over the continent. Additionally, barotropic and primarily baroclinic conversions were noted in relation to these fronts."
-    },
-    {
-      "id": "W7240531704",
-      "title": "Machine learning-SHAP attribution of PM2.5 variability and population exposure burden in Dhaka city",
-      "authors": [
-        "Marir Rahman",
-        "Md. Shamim Reza Saimun",
-        "A. Z. M. Manzoor Rashid"
-      ],
-      "journal": "EarthArXiv (California Digital Library)",
-      "publicationDate": "2026-11-28",
-      "doi": "https://doi.org/10.31223/x5vj8q",
-      "openAlexUrl": "https://openalex.org/W7240531704",
+      "journal": "Geocarto International",
+      "publicationDate": "2026-12-03",
+      "doi": "https://doi.org/10.1080/10106049.2026.2765616",
+      "openAlexUrl": "https://openalex.org/W7242571810",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
       "score": 66,
       "matchedKeywords": [
-        "machine learning",
-        "shap"
+        "artificial intelligence",
+        "monsoon"
       ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、shap、temperature、weather，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Fine particulate matter (PM2.5) concentration in Dhaka ranks among the highest recorded for any megacity, yet whether concentrations are improving or which populations are most affected remain unanswered. We propose an integrated framework that combines meteorological normalization with tree ensembles and SHapley Additive exPlanations (SHAP) to differentiate emission-driven change from weather-driven variability, paired with a test of whether current gridded products can resolve intra-urban exposure contrasts. We apply this to nine years of PM2.5 observations (2016–2024) from three reference monitors, ground meteorology, Sentinel-5P TROPOMI NO2 and CO, MODIS MAIAC aerosol optical depth (AOD), Landsat NDVI and land-surface temperature, and a 0.01° gridded PM2.5 surface. We estimate a significant emission-driven increase (+1.92 µg m-3 yr-1; p = 0.017) after meteorological normalization, whereas the observed annual series showed no significant trend (+3.30 µg m-3 yr-1; p = 0.076), with approximately 22% of interannual variability attributable to weather. Tree-ensemble models trained under nested LOYO (leave-one-year-out) cross-validation (R2 = 0.868) attributed month-to-month variability to meteorology, with mean air temperature three times the attribution of other predictors, and column AOD ranking 9th of 12 (eighth under quality screening). We find that exposure burden reproduced population distribution to within 0.43%, as no intra-urban concentration gradient was resolvable across 41 administrative units and an apparent urban greenness-PM2.5 association (r = -0.674) did not survive seasonal control. Our findings support city-wide emission control instead of spatial targeting as the intervention scale and suggest monitoring density as a prerequisite for differential exposure assessment in data-sparse regions like Dhaka."
-    },
-    {
-      "id": "W7240267568",
-      "title": "Depth-specific water temperature in a stratified reservoir: an interpretable AutoML feature-selection analysis using LIME and long short-term memory models",
-      "authors": [
-        "sungjin kim",
-        "Yeojeong Yun",
-        "Se‐Woong Chung"
-      ],
-      "journal": "Journal of Hydroinformatics",
-      "publicationDate": "2026-11-27",
-      "doi": "https://doi.org/10.2166/hydro.2026.235",
-      "openAlexUrl": "https://openalex.org/W7240267568",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 61,
-      "matchedKeywords": [
-        "machine learning",
-        "deep learning"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、deep learning、temperature，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "CE-QUAL-W2 fills gaps in observations, and LIME explains predictor importance across three depth layers. Plots compare observed water temperature profiles with predictions from tuned LSTM models. Predicting depth-specific reservoir temperatures supports management. This study developed an interpretable long short-term memory (LSTM) framework for Soyang Reservoir, South Korea, to identify informative meteorological predictors and configurations by depth, not deliver operational profile predictions. Approximately 24% of the 45,291 temperature records were missing; these gaps were filled using outputs from a calibrated two-dimensional hydrodynamic model. Automated machine learning (AutoML) optimized hyperparameters; Local Interpretable Model-Agnostic Explanations (LIME) quantified depth-specific input contributions. Under the model representation, LIME identified ground temperature and cloud cover as the most statistically informative predictors in the epilimnion, whereas small-pan evaporation was more informative in the metalimnion and hypolimnion. Bayesian optimization with the top 11–13 LIME-ranked variables matched the full 15-variable configuration's skill, with epilimnetic Nash–Sutcliffe efficiency up to 0.88. Paired tests confirmed that performance differences remained within run-to-run variability. These results identified a parsimonious, depth-informative feature subset rather than an operationally superior model. However, independently trained layer-wise models produced physically inconsistent vertical temperature profiles with discontinuous thermal gradients, indicating that process-guided deep learning constraints are needed. This study provides an automated and interpretable feature-selection and diagnostic workflow that identifies depth-specific meteorological predictors and reveals where physics-guided constraints are required for vertically coherent prediction."
-    },
-    {
-      "id": "W7242274686",
-      "title": "Interpretable Genetic Programming for Flood Hydrograph Simulation and River Water-Level Prediction: A Comparative Machine Learning Study",
-      "authors": [
-        "Mohsen Dehghani Darmian",
-        "Qais Alftyani",
-        "Britta Schmalz"
-      ],
-      "journal": "Hydrology research",
-      "publicationDate": "2026-12-01",
-      "doi": "https://doi.org/10.1016/j.hydrch.2026.100063",
-      "openAlexUrl": "https://openalex.org/W7242274686",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 60,
-      "matchedKeywords": [
-        "machine learning"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、hydrolog、rainfall，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Reliable river water-level prediction is important for flood preparedness, particularly in rapidly responding catchments. This study evaluated genetic programming (GP)-based symbolic regression for 24-hour-ahead water-level prediction and flood hydrograph simulation in Germany’s Fischbach catchment using observed 5-minute rainfall and water-level data. Normal-condition, threshold-based, and event-based training frameworks were compared, alongside random and chronological data partitioning and alternative mathematical operator sets. Normal-condition models remained comparatively stable, whereas threshold-based models increasingly emphasized flood peaks. Event-based GP models trained using random sample-level partitioning provided the most balanced reproduction of flood hydrographs across seasons, with NSE values up to 0.975. Random partitioning generally yielded higher testing accuracy than chronological partitioning, whereas restricting operators did not consistently improve accuracy or reduce expression complexity. Separately, GP models with four (GP-4) and seven (GP-7) operators were benchmarked against random forest, ANFIS, and XGBoost using six-fold leave-one-event-out (LOEO) cross-validation. In pooled LOEO testing, GP-7 achieved the highest accuracy (NSE = 0.879), followed by GP-4 (NSE = 0.847), outperforming the three benchmark methods; performance varied between events. Sensitivity analyses showed that antecedent water levels dominated under normal conditions, while rainfall accumulation gained importance during flood conditions. The best-performing event-based model excluded the additional 5-minute rainfall predictor, indicating that finer temporal resolution does not necessarily improve simulation. Overall, the findings highlight the potential of mathematically transparent GP models for river water-level prediction and flood hydrograph simulation across varying hydrological conditions."
-    },
-    {
-      "id": "W7242131891",
-      "title": "Taxonomy, phylogeny and ecology of Lithocarpus jingyunii (Fagaceae), a new species restricted to the Yuanjiang dry-hot valley, southwestern China",
-      "authors": [
-        "Qiu-Ping Wang",
-        "Shi-Gang Li",
-        "Feng Yang",
-        "Wang Heng-ying",
-        "Huan-Chong Wang"
-      ],
-      "journal": "Frontiers in Plant Science",
-      "publicationDate": "2026-12-02",
-      "doi": "https://doi.org/10.3389/fpls.2026.2012832",
-      "openAlexUrl": "https://openalex.org/W7242131891",
-      "topic": "east-asia",
-      "topicLabel": "东亚气候",
-      "score": 60,
-      "matchedKeywords": [
-        "precipitation"
-      ],
-      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 precipitation、climate、drought，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Introduction The dry-hot valleys of southwestern China experience high temperatures, pronounced seasonal drought, and intense evaporation. The diversity and ecology of Lithocarpus in these valleys remain poorly understood. This study describes Lithocarpus jingyunii Huan C. Wang, Q. P. Wang & S. G. Li, a previously misidentified species from the Yuanjiang dry-hot valley, and evaluates its habitat associations and potential distribution. Methods Field observations, morphological comparisons, and plastome phylogenomic analyses were used to assess the taxonomic status of L. jingyunii. Ecological niche modeling with MaxEnt was used to identify environmental predictors of habitat suitability and project its potential distribution under future climate scenarios. Results Morphological and phylogenomic evidence supported the recognition of L. jingyunii as a distinct species. It differs morphologically from L. grandifolius and L. megalophyllus and is known from the Yuanjiang dry-hot valley in Yunnan Province at elevations of 600–1,380 m. Precipitation-related variables were the strongest predictors of habitat suitability. The total area of suitable habitat varied among future periods and emission scenarios, with suitable habitat remaining concentrated in the Yuanjiang–Red River basin. The projected area of highly suitable habitat ranged from 0.14 to 0.17 × 10 4 km 2, exceeding the current estimate of 0.13 × 10 4 km 2 in all projected periods. Discussion These results identify a distinctive habitat association and provide a basis for targeted fifield surveys. Patchy habitats, observations of few seedlings and saplings, and potential anthropogenic disturbance warrant targeted conservation surveys; regen eration status and protected-area coverage remain to be quantifified."
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 artificial intelligence、monsoon、drought，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Meteorological variability and root-zone soil moisture (RZSM) are critical for drought assessment in semi-arid, monsoon-dependent regions. This study developed a machine-learning framework for monthly RZSM estimation and integrated it with meteorological drought information to investigate seasonal moisture variability across Bundelkhand, India, during 2000–2023. Five algorithms, including XGBoost, Random Forest, LightGBM, Support Vector Regression, and Multiple Linear Regression, were evaluated using climatic, vegetation, thermal, and geographical predictors. XGBoost demonstrated superior performance (R2 = 0.915, RMSE = 0.026 m3/m3, MAE = 0.019 m3/m3). Estimated RZSM was compared with SPI-3 using seasonal and lagged correlations. Strongest correlations occurred during post-monsoon (ERA5: r = 0.624; GLDAS: r = 0.701), followed by monsoon. Correlations declined with increasing temporal lag. Block-specific seasonal percentile thresholds identified spatial variations in moisture conditions and recurrent low-moisture areas. The integrated framework supports spatially explicit soil-moisture assessment, drought monitoring, and agricultural water-management planning in data-limited semi-arid regions."
     }
   ]
 }

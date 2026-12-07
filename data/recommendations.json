@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:58:01.999Z",
+  "generatedAt": "2026-12-07T08:45:00.910Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -25,7 +25,7 @@
       "openAlexUrl": "https://openalex.org/W7242500498",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 91,
+      "score": 90,
       "matchedKeywords": [
         "machine learning",
         "explainable",
@@ -54,7 +54,7 @@
       "openAlexUrl": "https://openalex.org/W7242602019",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 88,
+      "score": 87,
       "matchedKeywords": [
         "machine learning",
         "explainable",
@@ -80,7 +80,7 @@
       "openAlexUrl": "https://openalex.org/W7242585854",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 84,
+      "score": 83,
       "matchedKeywords": [
         "artificial intelligence",
         "precipitation",
@@ -104,7 +104,7 @@
       "openAlexUrl": "https://openalex.org/W7241957675",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 81,
+      "score": 79,
       "matchedKeywords": [
         "shap",
         "causal",
@@ -128,7 +128,7 @@
       "openAlexUrl": "https://openalex.org/W7242619420",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 81,
+      "score": 79,
       "matchedKeywords": [
         "shap",
         "precipitation",
@@ -156,7 +156,7 @@
       "openAlexUrl": "https://openalex.org/W7241585566",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 80,
+      "score": 78,
       "matchedKeywords": [
         "antarctic",
         "sea ice",
@@ -185,7 +185,7 @@
       "openAlexUrl": "https://openalex.org/W7242266743",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 79,
+      "score": 77,
       "matchedKeywords": [
         "deep learning",
         "explainable",
@@ -193,6 +193,31 @@
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、explainable、artificial intelligence、ocean，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Deep learning is evolving rapidly, with new oceanographic applications constantly emerging. Specific challenges faced in oceanography, including multiscale dynamics, intricate processes, complex bathymetry and coastlines, sparse observations, especially at depth, data heterogeneity, sensor limitations, incomplete process knowledge, and model uncertainties, create opportunities for advancing ocean understanding, prediction, and management using deep learning. These oceanographic challenges must be addressed in the development of deep learning methods and their applications. Here, we propose a series of recommendations and best practices for developing, evaluating, and applying deep learning in oceanography. We provide guidance on selecting, preprocessing, and partitioning data into training, validation, and test sets, with attention to spatiotemporal dependencies, nonstationarity, extreme events, and the mitigation of data leakage and overfitting. We examine the suitability, advantages, and limitations of in situ and satellite observations, numerical simulations, and reanalyses, including their uncertainties and missing data. We also discuss learning paradigms, hyperparameter optimization, training variability, and the roles and limitations of deterministic and generative models, explainable artificial intelligence, and physics-informed neural networks. We emphasize comprehensive evaluation using independent data and complementary statistical, spectral, probabilistic, and dynamical metrics and diagnostics to assess performance across spatial and temporal scales, periods, regions, processes, and events. Comparisons with strong existing baselines, assessment of physical consistency over time and space, and reporting of computational costs are integral to this evaluation. Finally, we highlight the critical role of benchmarks in driving robust progress in deep learning for oceanography, outlining recommendations for reproducible benchmark design and use, and identifying remaining gaps. This work can serve as a practical guide for newcomers seeking to develop robust methods, build reliable applications, and avoid common pitfalls, while also encouraging experienced researchers to critically assess and refine their workflows."
+    },
+    {
+      "id": "W7244838190",
+      "title": "Characterizing Non‐linear Land Surface Temperature Changes and Physical Mechanisms Across the Tibetan Plateau Based on Satellite Observations",
+      "authors": [
+        "Yuting Qi",
+        "Lei Zhong",
+        "Yaoming Ma",
+        "Zixin Wang",
+        "Jie Liu"
+      ],
+      "journal": "Journal of Geophysical Research Atmospheres",
+      "publicationDate": "2026-12-05",
+      "doi": "https://doi.org/10.1029/2026jd047210",
+      "openAlexUrl": "https://openalex.org/W7244838190",
+      "topic": "tibetan-plateau",
+      "topicLabel": "青藏高原",
+      "score": 76,
+      "matchedKeywords": [
+        "monsoon",
+        "tibetan plateau",
+        "plateau"
+      ],
+      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、monsoon、temperature、snow，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Long‐term land surface temperature (LST) changes over the Tibetan Plateau (TP) are spatially heterogeneous, but the temporal structure of these changes has been less systematically examined. In this study, we investigated LST dynamics across the TP using MODIS LST records and the BEAST (Bayesian Estimator of Abrupt change, Seasonal change, and Trend) algorithm. The results show that linear warming was the dominant mode, covering 87.5% of the plateau, mainly in the monsoon‐dominated central and eastern regions, with a mean warming rate of +0.40 K/decade. By contrast, non‐linear LST regimes covered 12.2% of the TP and were concentrated in the Western Himalayas, the Qiangtang Plateau, and the Qaidam Basin. These regimes involved breakpoint‐related trend transitions, including warming acceleration, warming slowdown, and trend reversal. Their concentration in cryospheric, frozen‐ground, and hyper‐arid environments suggests that LST trajectories may be modulated by distinct land‐surface buffering and amplification processes. In the Western Himalayas, snow–ice phase changes and latent heat consumption partly buffer surface warming. Over the Qiangtang Plateau, freeze–thaw processes and permafrost‐related soil moisture changes may enhance latent heat flux and contribute to localized warming slowdowns. In the hyper‐arid Qaidam Basin, accelerated warming is consistent with limited evaporative buffering and stronger sensible heat dominance. These findings suggest that localized non‐linear LST trajectories may provide observational evidence of weakening land‐surface buffering capacity, with implications for future surface warming in cryospheric and frozen‐ground regions."
     },
     {
       "id": "W7242638658",
@@ -212,7 +237,7 @@
       "openAlexUrl": "https://openalex.org/W7242638658",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 75,
+      "score": 74,
       "matchedKeywords": [
         "machine learning",
         "causal",
@@ -240,7 +265,7 @@
       "openAlexUrl": "https://openalex.org/W4414969289",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 73,
+      "score": 72,
       "matchedKeywords": [
         "deep learning",
         "neural network"
@@ -261,7 +286,7 @@
       "openAlexUrl": "https://openalex.org/W7165139831",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 72,
+      "score": 71,
       "matchedKeywords": [
         "precipitation",
         "tibetan plateau",
@@ -287,7 +312,7 @@
       "openAlexUrl": "https://openalex.org/W7241603596",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 69,
+      "score": 68,
       "matchedKeywords": [
         "explainable",
         "shap",
@@ -295,33 +320,6 @@
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 explainable、shap、monsoon，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Low-cost microsensor networks provide spatial coverage for air pollution monitoring, but measurement bias and environmental sensitivity limit their use in regulatory and exposure research. This study develops a microsensor–Geo-AI platform to map PM₂.₅ across western Taiwan. More than 10,000 microsensor observations were calibrated against AS-LUNG-O reference monitors using a Random Forest model with spatiotemporal covariates, achieving strong agreement with reference measurements (training R² = 0.98; testing R² = 0.95) and increasing mean concentrations by 73% after correcting underestimation. A Geo-AI ensemble framework combined SHAP-based variable selection with stacking of five tree-based algorithms to estimate PM₂.₅ across northern, central, southern, and combined sensor-supported domains using season-specific models, with mapped concentration estimates restricted to the sensor-supported western Taiwan domain. Although performance varied slightly across domains and metrics, the ensemble model consistently outperformed individual models in the vast majority of cases. The mapped estimates showed regional gradients and spatial heterogeneity within the sensor-supported domain. The resulting daily and seasonal surfaces on a 50 m prediction grid revealed persistent hotspots in central and southern Taiwan and monsoon-driven increases in winter and spring. Meteorological and aerosol indicators served as core predictors, while land-use and emission variables showed region-specific relevance. This microsensor–Geo-AI system offers a scalable pathway for detailed exposure assessment, supporting pollution mitigation, environmental justice, health risk modeling, and policy development."
-    },
-    {
-      "id": "W7242571810",
-      "title": "Artificial intelligence-driven root-zone soil moisture prediction for drought monitoring and agricultural water management",
-      "authors": [
-        "Yogeshwar Singh",
-        "Rahul Kumar",
-        "Manoj Kumar",
-        "Shiv Vendra Singh",
-        "Pavan Kumar",
-        "Manish Kumar Srivastav",
-        "AK Singh",
-        "Benson Turyasingura"
-      ],
-      "journal": "Geocarto International",
-      "publicationDate": "2026-12-03",
-      "doi": "https://doi.org/10.1080/10106049.2026.2765616",
-      "openAlexUrl": "https://openalex.org/W7242571810",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 66,
-      "matchedKeywords": [
-        "artificial intelligence",
-        "monsoon"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 artificial intelligence、monsoon、drought，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Meteorological variability and root-zone soil moisture (RZSM) are critical for drought assessment in semi-arid, monsoon-dependent regions. This study developed a machine-learning framework for monthly RZSM estimation and integrated it with meteorological drought information to investigate seasonal moisture variability across Bundelkhand, India, during 2000–2023. Five algorithms, including XGBoost, Random Forest, LightGBM, Support Vector Regression, and Multiple Linear Regression, were evaluated using climatic, vegetation, thermal, and geographical predictors. XGBoost demonstrated superior performance (R2 = 0.915, RMSE = 0.026 m3/m3, MAE = 0.019 m3/m3). Estimated RZSM was compared with SPI-3 using seasonal and lagged correlations. Strongest correlations occurred during post-monsoon (ERA5: r = 0.624; GLDAS: r = 0.701), followed by monsoon. Correlations declined with increasing temporal lag. Block-specific seasonal percentile thresholds identified spatial variations in moisture conditions and recurrent low-moisture areas. The integrated framework supports spatially explicit soil-moisture assessment, drought monitoring, and agricultural water-management planning in data-limited semi-arid regions."
     }
   ]
 }

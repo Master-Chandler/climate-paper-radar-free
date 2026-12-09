@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:06:56.751Z",
+  "generatedAt": "2026-12-09T11:49:39.329Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -11,6 +11,28 @@
     ]
   },
   "papers": [
+    {
+      "id": "W7247564484",
+      "title": "From ENSO Signals to Regional Climate Resilience: An Explainable AI Framework for Rainfall Risk Assessment",
+      "authors": [
+        "Swetha Kamala Balyapelly"
+      ],
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publicationDate": "2026-12-07",
+      "doi": "https://doi.org/10.5281/zenodo.24938841",
+      "openAlexUrl": "https://openalex.org/W7247564484",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 88,
+      "matchedKeywords": [
+        "machine learning",
+        "explainable",
+        "monsoon",
+        "precipitation"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、explainable、climate、monsoon、precipitation，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "The El Niño–Southern Oscillation (ENSO) is a primary driver of global interannual climate variability, yet its precipitation impacts vary substantially across regions, seasons, and individual events. Relying on broad, basin-wide ENSO phase labels limits the utility of seasonal climate outlooks for local risk governance. This Perspective introduces a four-layer global-to-regional climate information framework—encompassing transparent ENSO characterisation (integrating the Relative Oceanic Niño Index alongside traditional indices), multi-dataset observed precipitation diagnostics, statistical sensitivity attribution, and validated explainable machine learning—to support climate-resilience decisions. Using India’s June–September southwest monsoon as a benchmark case study, the framework establishes rigorous methodological safeguards against temporal leakage, index non-stationarity, and over-interpretation of feature attribution."
+    },
     {
       "id": "W7242500498",
       "title": "Explainable machine learning for photovoltaic power estimation across temporal scales",
@@ -25,7 +47,7 @@
       "openAlexUrl": "https://openalex.org/W7242500498",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 88,
+      "score": 87,
       "matchedKeywords": [
         "machine learning",
         "explainable",
@@ -36,33 +58,25 @@
       "abstractEn": "Reliable photovoltaic (PV) estimates support grid integration, but how temporal scale, information timing and site transfer affect machine-learning estimates remains unclear. We evaluated explainable machine learning for hourly PV-power and daily same-day PV-energy estimation in Central Anatolia, Türkiye. Four tree ensembles and a deep neural network (DNN) related ERA5-Land and ERA5 predictors to Photovoltaic Geographical Information System (PVGIS-SARAH3) output of a standardized 1 kWp system (2005–2023), with 0–4 h lags, reference methods, leave-one-site-out validation, statistical tests and SHapley Additive exPlanations (SHAP). At lag 0 h, the tree ensembles performed similarly (R 2 = 0.913–0.914; root-mean-square error (RMSE) = 78.1–78.6 W) and outperformed linear regression by 18–19% in RMSE, whereas a 4 h lag increased RMSE by 9–10%. For daily energy, CatBoost was most accurate (RMSE = 0.713 kWh d −1 ; R 2 = 0.804); the DNN (five-seed mean) was least accurate at both scales. Models trained on PVGIS output based on ERA5 radiation reached hourly R 2 = 0.996–0.997, suggesting that much of the remaining error reflects disagreement between radiation sources. Global horizontal irradiance dominated hourly attributions; radiation and cloud–moisture predictors shared daily attributions. Ahead-of-time forecasting was not evaluated; in this retrospective setting, information timing affected accuracy more than the choice among tree ensembles."
     },
     {
-      "id": "W7242602019",
-      "title": "Data-driven modeling of refrigerant solubility in ionic liquids: Explainable machine learning and structure–solubility insights",
+      "id": "W7246520441",
+      "title": "Biophysical Spiking Neural Networks for Multi-Domain Global Event Dynamics and Information-Theoretic Causal Reconstruction",
       "authors": [
-        "Reza Nakhaei-Kohani",
-        "Mohammad Ebrahimi",
-        "Mostafa Haghighi",
-        "Fahimeh Hadavimoghaddam",
-        "Dragutin Nedeljković",
-        "Abdolhossein Hemmati‐Sarapardeh",
-        "Ahmad Mohaddespour",
-        "Saeid Atashrouz"
+        "Wanhong HUANG"
       ],
-      "journal": "Results in Engineering",
-      "publicationDate": "2026-12-01",
-      "doi": "https://doi.org/10.1016/j.rineng.2026.114565",
-      "openAlexUrl": "https://openalex.org/W7242602019",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publicationDate": "2026-12-06",
+      "doi": "https://doi.org/10.17613/27v47-01e92",
+      "openAlexUrl": "https://openalex.org/W7246520441",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 85,
+      "score": 81,
       "matchedKeywords": [
-        "machine learning",
-        "explainable",
-        "shap",
-        "neural network"
+        "causal",
+        "neural network",
+        "precipitation"
       ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、explainable、shap、neural network、temperature，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Predicting refrigerant solubility in ionic liquids (ILs) is crucial for designing efficient absorption refrigeration systems and gas-separation processes. In this study, a curated database of 4,772 experimental data points covering 55 distinct ILs and 26 refrigerants, corresponding to 175 refrigerant–IL pairs, was compiled. Categorical Boosting (CatBoost), a GBDT2NN-based Deep Gradient Boosting Machine (DeepGBM), Gaussian Process Regression (GPR), and Tabular Neural Network (TabNet) were developed and compared to predict solubility based on the chemical structures of both refrigerants and ILs. Given the strong dependence of predictive performance on data partitioning, the models were assessed using random splitting and six-fold cross-validation, with entire refrigerant–IL pairs or ILs excluded from the training sets. For ILs not included in the training data, CatBoost and DeepGBM achieved mean test R² values of 0.727 ± 0.218 and 0.711 ± 0.212, respectively, compared with 0.9894 for DeepGBM under a random 80:20 split, showing that random splitting substantially overstates performance for unseen systems. SHapley Additive exPlanations (SHAP) analysis revealed that pressure and temperature were the primary factors governing solubility, in agreement with the physical absorption mechanism, followed by the molecular weights and structural groups of the refrigerant and IL. These results offer a valuable preliminary screening tool for prioritizing promising IL–refrigerant combinations and reducing the extent of costly and time-consuming experimental measurements, particularly for ILs structurally similar to those represented in the database."
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 causal、neural network、climate、precipitation、temperature，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Planetary socio-political, geophysical, climatic, and economic systems evolve through irregular, heavy-tailed cascades of discrete occurrences that couple across continental distances with distinct transmission delays, nonlinear excitability thresholds, and recovery half-lives. Clock-driven linear time-series models average impulse volleys into synchronous grids, obscuring activation barriers, refractory fatigue, and asymmetric causal lags while passing shared low-frequency seasonal cycles into spurious zero-lag correlations. This treatise establishes a principled biophysical spiking neural network (SNN) framework for modeling multi-domain global event streams and reconstructing directed event causality, higher-order information decomposition, intercontinental teleconnections, avalanche criticality, counterfactual systemic resilience, and decision-theoretic policy value directly from network spiking dynamics. Grounding event representation in a process-oriented hybrid ontology and in the bifurcation geometry of Class I saddle-node integrators and Class II Andronov–Hopf resonators, we calibrate eight classical biophysical neuron families in consistent physical units and cross them systematically with seven event-to-spike encoding schemes across a fifty-six-cell controlled delayed causal benchmark contaminated by shared seasonal confounding, augmented by a seventy-eight-cell five-seed sensitivity atlas over confounder strength, observation noise, panel duration, and synaptic window width. We prove formally that causal multiscale Haar wavelet-surprise encoding attenuates smooth seasonal confounders by $\\Omega(\\omega_0^{-2})$ in signal-to-interference ratio (verified empirically at $-15.78\\text{ dB}$ on tropical cyclones and $-5.13\\text{ dB}$ on global temperatures), lifting benchmark causal AUROC to $0.658$ under FitzHugh–Nagumo and $0.650$ under Hodgkin–Huxley (directionality up to $73.1\\%$, lag MAE $0.78\\text{ bins}$) while cutting spike expenditure by $75.3\\%$. Embedding asymmetric Gütig-STDP, circular-shift surrogate-corrected Spike Transfer Entropy, Hawkes directional cross-correlograms, and Takens Convergent Cross Mapping inside a leak-free two-pass architecture, we deploy the calibrated framework across $9.43\\text{ million}$ curated real-world global event records spanning seven planetary archives: GDELT 2024 daily global and conflict streams ($45$-day burst and full $66$-day panel across $24$ macro-hubs), NOAA IBTrACS tropical cyclones ($1980\\text{--}2024$), USGS global seismicity ($1950\\text{--}2025$), ERA5 dual temperature-and-precipitation reanalysis ($1950\\text{--}2022$), CEPII historical trade shocks ($1960\\text{--}2021$), and high-resolution OECD BIMTS bilateral merchandise trade ($2010\\text{--}2024$, $459,414$ rows). Without geographic coordinates, the framework achieves external directed validation AUROC $= 0.616$ ($\\rho = +0.260, p = 5.74 \\times 10^{-10}$) on $66$-day GDELT and AUROC $= 0.922$ ($\\rho = +0.800$) on OECD BIMTS trade, establishes that diplomatic hostility ($-\\text{Goldstein}$) precedes conflict across $17/24$ macro-hubs ($p = 0.0249$, hysteresis area $\\mathcal{A} = +6.891$), recovers eastward three-week Madden–Julian cyclone transfers alongside surging forty-five-year inter-basin synchronization ($\\text{SI} \\to \\text{SP}$ $\\rho = +0.893$; $\\text{WP} \\to \\text{NA}$ $\\rho = +0.848$), proves unidirectional local thermodynamic temperature-to-precipitation forcing across $17/20$ full-signal wavelet hubs ($p = 1.68 \\times 10^{-4}$) and $18/20$ deseasonalized hubs ($p = 1.34 \\times 10^{-5}$), characterizes finite-size subcritical crackling-noise scaling across all corpora ($R^2 = 0.898\\text{--}0.993$), and proves across exhaustive closed-loop perturbations of all $106$ real hubs that reconstructed causal out-degree predicts counterfactual cascade reach ($\\rho = +0.626, p = 7.23 \\times 10^{-13}$). Extending pairwise causality to higher-order event-set information theory and Bayesian cost-loss decision analysis, we prove Williams–Beer Partial Information Decomposition, Rosas O-information synergy dominance, and strict Value-of-Information (VoI) convexity, revealing pervasive multi-region compound synergy in USGS seismicity ($62.1\\%$ PID synergy; $100\\%$ of $4$-node cliques with $\\Omega < 0$), OECD BIMTS trade ($53.4\\%$ synergy; $82.9\\%$ of $3$-node cliques with $\\Omega < 0$), and ERA5 climate ($41.9\\%$ synergy; $87.1\\%$ of $4$-node cliques with $\\Omega < 0$), pointwise local Transfer Entropy coinciding with $80.4\\%\\text{--}85.8\\%$ of realized extreme shocks, and held-out expected policy loss reductions of $+17.9\\%$ to $+37.3\\%$ across $27,390$ preparedness decisions over climatology, local persistence, and single-source alerts."
     },
     {
       "id": "W7242585854",
@@ -80,7 +94,7 @@
       "openAlexUrl": "https://openalex.org/W7242585854",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 81,
+      "score": 80,
       "matchedKeywords": [
         "artificial intelligence",
         "precipitation",
@@ -90,28 +104,6 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、atmospher、ocean，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Seasonal precipitation prediction is essential for climate-risk preparedness but remains challenging, motivating the exploration of the potential of hybrid dynamical-artificial intelligence (AI) atmospheric models with forecast-evolving boundary conditions. We drive NeuralGCM with forecasted sea surface temperature and sea ice anomalies superimposed on climatology from reanalysis, and evaluate its hindcasts against a simplified forcing configuration with persistence and a dynamical prediction system, SEAS5, that provides the boundary conditions. Evolving forcing improves circulation and precipitation skill relative to persistence. Although performing broadly comparably in accuracy and better in uncertainty calibration, comparisons with SEAS5 vary across regions. NeuralGCM shows locally higher precipitation skill than SEAS5 over the western United States in winter and the Tibetan Plateau region in summer. Exploratory diagnostics associate these gains with jet-related variability, background-flow biases, and barotropic energy conversion. These findings highlight forecast-evolving boundaries and realistic atmospheric circulation responses as complementary key factors for hybrid seasonal prediction."
-    },
-    {
-      "id": "W7241957675",
-      "title": "AI-Driven Multi-Process Modeling of Lake–River Interactions for Monthly Lake-Level Change Estimation",
-      "authors": [
-        "Vahdettin Demir",
-        "Bedir Tekinerdoğan"
-      ],
-      "journal": "Water",
-      "publicationDate": "2026-12-01",
-      "doi": "https://doi.org/10.3390/w18233022",
-      "openAlexUrl": "https://openalex.org/W7241957675",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 78,
-      "matchedKeywords": [
-        "shap",
-        "causal",
-        "artificial intelligence"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 shap、causal、artificial intelligence、climate、hydrolog，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Lake-level dynamics reflect nonlinear interactions among climate forcing, river inflows and outflows, and antecedent hydrological conditions. This study developed an artificial intelligence-driven multi-process framework for contemporaneous monthly lake-level change estimation (ΔH) in Lake Beyşehir, Türkiye, by integrating climate forcing, river connectivity, lake memory, and seasonality. As current-month meteorological and river observations were used, the task represents contemporaneous diagnostic estimation rather than one-month-ahead forecasting. Thirteen machine-learning, boosting, and deep-learning models were evaluated under five predictor representations, comprising each process group separately and the integrated Total-107 configuration (16 lake-memory, 42 climate-forcing, 46 river-connectivity, and 3 seasonality predictors). The Gaussian Process Regression (GPR) model achieved the strongest mean performance, with Pearson R2 = 0.927, NSE = 0.912, RMSE = 0.050 m, and MAE = 0.040 m. For the pooled post-development observations, the corresponding values were Pearson R2 = 0.917, NSE = 0.915, RMSE = 0.051 m, and MAE = 0.040 m. The leave-one-process-out ablation analysis identified river connectivity as the strongest incremental contributor to model performance: its removal reduced Pearson R2 from 0.927 to 0.831 and NSE from 0.912 to 0.781, while increasing RMSE from 0.050 to 0.079 m. SHAP analysis showed that model reliance was dominated by climate forcing (54.10%) and river connectivity (40.48%), whereas lake memory and seasonality contributed only minor shares. Additional complexity through causal target decomposition or repeated metaheuristic kernel tuning did not further improve post-development generalization. The results show that process integration contributed more to predictive performance than additional model complexity."
     },
     {
       "id": "W7242619420",
@@ -128,7 +120,7 @@
       "openAlexUrl": "https://openalex.org/W7242619420",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 78,
+      "score": 76,
       "matchedKeywords": [
         "shap",
         "precipitation",
@@ -156,7 +148,7 @@
       "openAlexUrl": "https://openalex.org/W7241585566",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 77,
+      "score": 75,
       "matchedKeywords": [
         "antarctic",
         "sea ice",
@@ -185,7 +177,7 @@
       "openAlexUrl": "https://openalex.org/W7242266743",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 75,
+      "score": 74,
       "matchedKeywords": [
         "deep learning",
         "explainable",
@@ -210,7 +202,7 @@
       "openAlexUrl": "https://openalex.org/W7244838190",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 75,
+      "score": 73,
       "matchedKeywords": [
         "monsoon",
         "tibetan plateau",
@@ -237,7 +229,7 @@
       "openAlexUrl": "https://openalex.org/W7242638658",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 72,
+      "score": 71,
       "matchedKeywords": [
         "machine learning",
         "causal",
@@ -246,6 +238,33 @@
       ],
       "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 eastern china、climate、circulation、teleconnection、heatwave，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Compound heatwave–high-ozone pollution events (CHOPs) are an emerging climate–air-quality hazard, yet their large-scale drivers, seasonal predictability, and societal consequences remain poorly understood. Here, we integrate high-resolution meteorological reanalysis, surface ozone, demographic and mortality data, causal inference, and four machine learning models to investigate summer CHOPs across North and East China during 2000–2022. CHOP frequency increased 3.67-fold in 2013–2022 relative to 2000–2012, substantially faster than isolated heatwaves (1.85-fold) or high-ozone events (2.66-fold). Mortality risk increased across all age groups and was greatest among adults older than 74 years, while mortality-related economic losses averaged CNY 15.61 billion per year during 2013–2022 and peaked at CNY 57.02 billion in 2022. Across four model frameworks, springtime expansion of the Western Pacific Warm Pool emerged as a robust precursor of summer CHOPs. Causal inference and circulation diagnostics link this expansion to strengthened tropical–midlatitude coupling and a persistent barotropic ridge over eastern China, favouring surface warming, weak ventilation and ozone accumulation. These findings provide a physical basis for teleconnection-informed seasonal early-warning systems to protect populations vulnerable to compound heat and ozone pollution."
+    },
+    {
+      "id": "W7246919961",
+      "title": "A feature selection framework for cross-region adaptation in soybean yield classification using agrometeorological data",
+      "authors": [
+        "André Oliveira Françani",
+        "Jianglong Yan",
+        "João de Deus Ferreira e Silva",
+        "Jose Luis Juarez Ruelas",
+        "Alexandre Cláudio Botazzo Delbem",
+        "Rodrigo Yoiti Tsukahara",
+        "Juscelino Izidoro De Oliveira",
+        "António Mauro Saraiva"
+      ],
+      "journal": "Computers and Electronics in Agriculture",
+      "publicationDate": "2026-12-06",
+      "doi": "https://doi.org/10.1016/j.compag.2026.112759",
+      "openAlexUrl": "https://openalex.org/W7246919961",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 69,
+      "matchedKeywords": [
+        "machine learning",
+        "deep learning"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、deep learning、weather，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Soybean yield classification is challenging because productivity depends on interactions among weather, environmental conditions, management factors, and regional variability. This study proposes a feature-selection methodology and cross-region adaptation analysis for soybean crop-yield classification using numeric agrometeorological and environmental variables from the Fundação ABC dataset, Brazil. The task is retrospective classification using sowing-to-harvest descriptors from the 2023/2024 crop season. The protocol assigns different roles to four regions: Regions 0 and 1 are used for feature selection, Region 2 as a benchmark region, and Region 3 as the target region for adaptation. The method combines one-vs-rest task decomposition, tree-based and explainability-based importance estimation, importance fusion, threshold-based subset selection, and stability analysis. Classical machine learning and deep learning models were evaluated using complete and selected feature sets. The original 176-variable space was reduced to 12 features for the three-class (low/medium/high) task and five features for the high-vs-rest task, corresponding to reductions of approximately 93% and 97%, respectively. Under record-level evaluation, the 12-feature subset increased mean macro- F 1 for Random Forest and Tabular ResNet in Region 2. In Region 3, training with local labels improved mean F 1 relative to source-only prediction. XGBoost trained on Region 3 with 12 features reached mean macro- F 1 of 0.5600 and macro-AUROC of 0.7561. For high-vs-rest classification, Random Forest with five features reached mean F 1 of 0.7679 and AUROC of 0.7478 after pooled retraining. These results support compact, agronomically interpretable subsets with competitive predictive performance in the evaluated regional setting."
     },
     {
       "id": "W4414969289",
@@ -265,7 +284,7 @@
       "openAlexUrl": "https://openalex.org/W4414969289",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 70,
+      "score": 69,
       "matchedKeywords": [
         "deep learning",
         "neural network"
@@ -286,7 +305,7 @@
       "openAlexUrl": "https://openalex.org/W7165139831",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 69,
+      "score": 68,
       "matchedKeywords": [
         "precipitation",
         "tibetan plateau",
@@ -294,33 +313,6 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、atmospher、precipitation，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Accurate precipitation data for the Tibetan Plateau (TP) is critical for understanding regional water resources and global climate dynamics. However, existing datasets struggle with observational bottlenecks due to complex terrain and high precipitation variability. Here, we introduce the CRISP (Conformal Regression and Integrated Stacking for Precipitation) dataset, providing a continuous, 27-year (1998–2024) daily precipitation record at a 0.1° spatial resolution for the TP. Unlike conventional statistical datasets, CRISP integrates physical atmospheric conditions and terrain features into a machine-learning framework. The CRISP dataset effectively identifies false drizzle signals commonly seen in reanalysis data without missing most real rainfall events. Furthermore, CRISP can provide reliable 90 % uncertainty intervals that adaptively adjust to the intensity of rainfall compared to other datasets, and it explicitly classifies precipitation into rain, snow, and mixed phases to directly support cryospheric research. The multi-source evaluation indicates that CRISP may reduce inconsistencies associated with the “Third Pole precipitation paradox” (Miao et al., 2024). By providing consistent precipitation estimates together with uncertainty information and phase classification, CRISP offers a valuable basis for hydroclimatic research over the Third Pole and its downstream regions. The CRISP dataset is openly available at https://doi.org/10.11888/Atmos.tpdc.303469 (Yong and Lyu, 2026)."
-    },
-    {
-      "id": "W7242571810",
-      "title": "Artificial intelligence-driven root-zone soil moisture prediction for drought monitoring and agricultural water management",
-      "authors": [
-        "Yogeshwar Singh",
-        "Rahul Kumar",
-        "Manoj Kumar",
-        "Shiv Vendra Singh",
-        "Pavan Kumar",
-        "Manish Kumar Srivastav",
-        "AK Singh",
-        "Benson Turyasingura"
-      ],
-      "journal": "Geocarto International",
-      "publicationDate": "2026-12-03",
-      "doi": "https://doi.org/10.1080/10106049.2026.2765616",
-      "openAlexUrl": "https://openalex.org/W7242571810",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 63,
-      "matchedKeywords": [
-        "artificial intelligence",
-        "monsoon"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 artificial intelligence、monsoon、drought，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Meteorological variability and root-zone soil moisture (RZSM) are critical for drought assessment in semi-arid, monsoon-dependent regions. This study developed a machine-learning framework for monthly RZSM estimation and integrated it with meteorological drought information to investigate seasonal moisture variability across Bundelkhand, India, during 2000–2023. Five algorithms, including XGBoost, Random Forest, LightGBM, Support Vector Regression, and Multiple Linear Regression, were evaluated using climatic, vegetation, thermal, and geographical predictors. XGBoost demonstrated superior performance (R2 = 0.915, RMSE = 0.026 m3/m3, MAE = 0.019 m3/m3). Estimated RZSM was compared with SPI-3 using seasonal and lagged correlations. Strongest correlations occurred during post-monsoon (ERA5: r = 0.624; GLDAS: r = 0.701), followed by monsoon. Correlations declined with increasing temporal lag. Block-specific seasonal percentile thresholds identified spatial variations in moisture conditions and recurrent low-moisture areas. The integrated framework supports spatially explicit soil-moisture assessment, drought monitoring, and agricultural water-management planning in data-limited semi-arid regions."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:49:39.329Z",
+  "generatedAt": "2026-12-10T14:42:29.644Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -23,7 +23,7 @@
       "openAlexUrl": "https://openalex.org/W7247564484",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 88,
+      "score": 86,
       "matchedKeywords": [
         "machine learning",
         "explainable",
@@ -47,7 +47,7 @@
       "openAlexUrl": "https://openalex.org/W7242500498",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 87,
+      "score": 85,
       "matchedKeywords": [
         "machine learning",
         "explainable",
@@ -69,7 +69,7 @@
       "openAlexUrl": "https://openalex.org/W7246520441",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 81,
+      "score": 79,
       "matchedKeywords": [
         "causal",
         "neural network",
@@ -94,7 +94,7 @@
       "openAlexUrl": "https://openalex.org/W7242585854",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 80,
+      "score": 78,
       "matchedKeywords": [
         "artificial intelligence",
         "precipitation",
@@ -120,7 +120,7 @@
       "openAlexUrl": "https://openalex.org/W7242619420",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 76,
+      "score": 75,
       "matchedKeywords": [
         "shap",
         "precipitation",
@@ -148,7 +148,7 @@
       "openAlexUrl": "https://openalex.org/W7241585566",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 75,
+      "score": 74,
       "matchedKeywords": [
         "antarctic",
         "sea ice",
@@ -157,6 +157,28 @@
       ],
       "whyRelevantZh": "归入“极地气候”：标题或摘要命中 antarctic、sea ice、polar、arctic、climate，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "EERIE has produced the first coordinated ensemble of century-long, kilometre-scale coupled climate simulations. This deliverable assesses what that resolution delivers in the polar regions: whether explicitly resolving the ocean mesoscale changes the simulated variability and near-term response of the Arctic and the Antarctic. The answer differs between the ocean and the sea ice, and that contrast is the central message of this report."
+    },
+    {
+      "id": "W7250141242",
+      "title": "Forecasting of Standardized Precipitation Index (SPI-12) Drought in Africa with Satellite and Reanalysis Data using Deep Learning Models",
+      "authors": [
+        "Yashon O. Ouma",
+        "Nyaladzani Nkhwanana",
+        "Kao Pelaelo"
+      ],
+      "journal": "Research Square",
+      "publicationDate": "2026-12-09",
+      "doi": "https://doi.org/10.21203/rs.3.rs-11883731/v1",
+      "openAlexUrl": "https://openalex.org/W7250141242",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 73,
+      "matchedKeywords": [
+        "deep learning",
+        "precipitation"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、climate、precipitation、temperature、drought，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "This study evaluated precipitation products for the analysis of historical (1983–2024) rainfall variability in Northern, Western, Eastern and Southern Africa regions and for the derivation of the corresponding historical Standardized Precipitation Index computed for 12 months (SPI-12). Satellite and reanalysis precipitation datasets (CHIRPS, TAMSAT, ERA5, AgERA5 and MERRA-2) were evaluated against gauge measured rainfall from Global Historical Climatology Network-Monthly (GHCNM), with CHIRPS providing the highest overall agreement with gauge measurements at regional scales. Using the Mann-Kendall test, the historical trends in the SPI-12 drought characteristics were evaluated with the results revealing weak long-term trends, however depicting significant seasonal and regional variability. Southern Africa was determined as the most drought-prone region with the highest probability of drought (18.46%) and severe drought events (6.69%); followed by Eastern Africa (14.20% and 3.04%), Northern Africa (13.39% and 1.42%) and Western Africa (16.23% and 2.84%). For the bi-decadal (2025–2045) forecasting of SPI-12, deep learning models, including Temporal Convolutional Networks (TCN), Temporal Fusion Transformer (TFT), and Neural Basis Expansion Analysis for Time Series Forecasting (N-BEATS), were developed using large-scale climate oscillation indices (Dipole Mode Index, North Atlantic Oscillation, and Niño 3.4), meteorological variables (humidity, temperature, wind speed, soil moisture, and surface pressure), and vegetation dynamics (NDVI), with XGBoost serving as the baseline model. For all the African regions, N-BEATS outperformed the other models in representing the seasonal rainfall patterns, rainfall extremes and the interannual SPI drought dynamics. The 2025–2045 SPI forecasts with future climate (precipitation, near-surface wind speed, relative humidity, and mean near-surface air temperature) projections from CMIP6-SSP245 as forecasting exogenous conditioning variables reveal that region-specific drought episodes are projected to persist, with Northern Africa experiencing occasional short-lived moderate droughts during the late 2020s and around 2040, Western Africa exhibiting intermittent drought episodes around the early 2030s and early 2040s, and Southern Africa remaining the most drought-vulnerable region with recurrent moderate drought episodes centred on the early 2030s and early 2040s. In contrast, Eastern Africa is projected to remain predominantly near normal, with only minor SPI fluctuations that rarely reach the moderate drought threshold. These findings demonstrate that future African droughts are expected to remain predominantly regional rather than continental in extent and provide a basis for improving drought early-warning systems, climate adaptation strategies, and sustainable water-resource management across the continent."
     },
     {
       "id": "W7242266743",
@@ -177,7 +199,7 @@
       "openAlexUrl": "https://openalex.org/W7242266743",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 74,
+      "score": 72,
       "matchedKeywords": [
         "deep learning",
         "explainable",
@@ -202,7 +224,7 @@
       "openAlexUrl": "https://openalex.org/W7244838190",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 73,
+      "score": 72,
       "matchedKeywords": [
         "monsoon",
         "tibetan plateau",
@@ -229,7 +251,7 @@
       "openAlexUrl": "https://openalex.org/W7242638658",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 71,
+      "score": 69,
       "matchedKeywords": [
         "machine learning",
         "causal",
@@ -258,39 +280,13 @@
       "openAlexUrl": "https://openalex.org/W7246919961",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 69,
+      "score": 67,
       "matchedKeywords": [
         "machine learning",
         "deep learning"
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、deep learning、weather，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Soybean yield classification is challenging because productivity depends on interactions among weather, environmental conditions, management factors, and regional variability. This study proposes a feature-selection methodology and cross-region adaptation analysis for soybean crop-yield classification using numeric agrometeorological and environmental variables from the Fundação ABC dataset, Brazil. The task is retrospective classification using sowing-to-harvest descriptors from the 2023/2024 crop season. The protocol assigns different roles to four regions: Regions 0 and 1 are used for feature selection, Region 2 as a benchmark region, and Region 3 as the target region for adaptation. The method combines one-vs-rest task decomposition, tree-based and explainability-based importance estimation, importance fusion, threshold-based subset selection, and stability analysis. Classical machine learning and deep learning models were evaluated using complete and selected feature sets. The original 176-variable space was reduced to 12 features for the three-class (low/medium/high) task and five features for the high-vs-rest task, corresponding to reductions of approximately 93% and 97%, respectively. Under record-level evaluation, the 12-feature subset increased mean macro- F 1 for Random Forest and Tabular ResNet in Region 2. In Region 3, training with local labels improved mean F 1 relative to source-only prediction. XGBoost trained on Region 3 with 12 features reached mean macro- F 1 of 0.5600 and macro-AUROC of 0.7561. For high-vs-rest classification, Random Forest with five features reached mean F 1 of 0.7679 and AUROC of 0.7478 after pooled retraining. These results support compact, agronomically interpretable subsets with competitive predictive performance in the evaluated regional setting."
-    },
-    {
-      "id": "W4414969289",
-      "title": "Deep learning the sources of MJO predictability: A spectral view of learned features",
-      "authors": [
-        "Lin Yao",
-        "Da Yang",
-        "James Duncan",
-        "Ashesh Chattopadhyay",
-        "Pedram Hassanzadeh",
-        "W. Bhimji",
-        "Bin Yu"
-      ],
-      "journal": "PNAS Nexus",
-      "publicationDate": "2026-12-01",
-      "doi": "https://doi.org/10.1093/pnasnexus/pgag401",
-      "openAlexUrl": "https://openalex.org/W4414969289",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 69,
-      "matchedKeywords": [
-        "deep learning",
-        "neural network"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、neural network、climate、weather、rainfall，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "The Madden-Julian oscillation (MJO) is a planetary-scale, intraseasonal tropical rainfall phenomenon crucial to global weather and climate; however, its dynamics and predictability remain poorly understood. Here, we leverage deep learning (DL) to investigate the sources of MJO predictability, motivated by a central difference in MJO theories: which spatial scales are essential for driving the MJO? We first develop a deep convolutional neural network (DCNN) to forecast the MJO indices (RMM and ROMI). Our model predicts RMM and ROMI up to 25 and 33 days, respectively, achieving skills comparable to leading subseasonal-to-seasonal models such as NCEP CFSv2. To identify the spatial scales most relevant for MJO forecasting, we conduct spectral analysis of the latent feature space and find that large-scale patterns dominate the learned signals. Additional experiments show that models using only large-scale signals as the input have nearly the same skills as those using all the scales, consistent with the large-scale view of the MJO. However, small-scale signals are also informative: surprisingly, models using only small-scale input still produce skillful forecasts 12–22 days ahead. We show that the DCNN achieves this by reconstructing the large-scale envelope of small-scale activities, consistent with the multi-scale view of the MJO."
     },
     {
       "id": "W7165139831",
@@ -305,7 +301,7 @@
       "openAlexUrl": "https://openalex.org/W7165139831",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 68,
+      "score": 66,
       "matchedKeywords": [
         "precipitation",
         "tibetan plateau",

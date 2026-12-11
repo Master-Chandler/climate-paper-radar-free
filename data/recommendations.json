@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T14:42:29.644Z",
+  "generatedAt": "2026-12-11T15:32:58.304Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -12,6 +12,84 @@
   },
   "papers": [
     {
+      "id": "W7242602019",
+      "title": "Data-driven modeling of refrigerant solubility in ionic liquids: Explainable machine learning and structure–solubility insights",
+      "authors": [
+        "Reza Nakhaei-Kohani",
+        "Mohammad Ebrahimi",
+        "Mostafa Haghighi",
+        "Fahimeh Hadavimoghaddam",
+        "Dragutin Nedeljković",
+        "Abdolhossein Hemmati‐Sarapardeh",
+        "Ahmad Mohaddespour",
+        "Saeid Atashrouz"
+      ],
+      "journal": "Results in Engineering",
+      "publicationDate": "2026-12-04",
+      "doi": "https://doi.org/10.1016/j.rineng.2026.114565",
+      "openAlexUrl": "https://openalex.org/W7242602019",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 85,
+      "matchedKeywords": [
+        "machine learning",
+        "explainable",
+        "shap",
+        "neural network"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、explainable、shap、neural network、temperature，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Predicting refrigerant solubility in ionic liquids (ILs) is crucial for designing efficient absorption refrigeration systems and gas-separation processes. In this study, a curated database of 4,772 experimental data points covering 55 distinct ILs and 26 refrigerants, corresponding to 175 refrigerant–IL pairs, was compiled. Categorical Boosting (CatBoost), a GBDT2NN-based Deep Gradient Boosting Machine (DeepGBM), Gaussian Process Regression (GPR), and Tabular Neural Network (TabNet) were developed and compared to predict solubility based on the chemical structures of both refrigerants and ILs. Given the strong dependence of predictive performance on data partitioning, the models were assessed using random splitting and six-fold cross-validation, with entire refrigerant–IL pairs or ILs excluded from the training sets. For ILs not included in the training data, CatBoost and DeepGBM achieved mean test R² values of 0.727 ± 0.218 and 0.711 ± 0.212, respectively, compared with 0.9894 for DeepGBM under a random 80:20 split, showing that random splitting substantially overstates performance for unseen systems. SHapley Additive exPlanations (SHAP) analysis revealed that pressure and temperature were the primary factors governing solubility, in agreement with the physical absorption mechanism, followed by the molecular weights and structural groups of the refrigerant and IL. These results offer a valuable preliminary screening tool for prioritizing promising IL–refrigerant combinations and reducing the extent of costly and time-consuming experimental measurements, particularly for ILs structurally similar to those represented in the database."
+    },
+    {
+      "id": "W7250277737",
+      "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
+      "authors": [
+        "Philine Lou Bommer",
+        "Marlene Kretschmer",
+        "Anna Hedström",
+        "Emma Kasteleyn",
+        "Ana Lučić",
+        "Fiona R. Spuler",
+        "Fanny Lehmann",
+        "Marina Höhne"
+      ],
+      "journal": "arXiv",
+      "publicationDate": "2026-12-10",
+      "doi": null,
+      "openAlexUrl": "https://openalex.org/W7250277737",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 84,
+      "matchedKeywords": [
+        "deep learning",
+        "explainable",
+        "teleconnection"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、explainable、climate、weather、teleconnection，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing, but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora, followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering, alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical response to interventions in the El~Niño-Southern Oscillation (ENSO) activations, and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive steering both intensifies and reverses predicted El~Niño and La~Niña phases across all studied events, eliciting canonical teleconnection patterns that validate Aurora's learned dynamics. For TC maximum sustained winds, Probe-LoRA reduces mean wind speed error by $24\\%$ pooled and up to $35\\%$ in individual basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions, it does not maintain physical consistency across forecast variables. To support broader use and further research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit for Intelligent Climate (MISTIC)."
+    },
+    {
+      "id": "W7250264477",
+      "title": "Meteorological Influence Functions (MIF–MIF²) for Explainable Air Quality Index Forecasting Over Kolkata, India: Horizon-Specific Evaluation and a Forecasting Prototype",
+      "authors": [
+        "Suman Das"
+      ],
+      "journal": "Nature Environment and Pollution Technology",
+      "publicationDate": "2026-12-09",
+      "doi": "https://doi.org/10.46488/nept.2026.v25is1.bs117",
+      "openAlexUrl": "https://openalex.org/W7250264477",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 84,
+      "matchedKeywords": [
+        "explainable",
+        "shap",
+        "causal"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 explainable、shap、causal、weather，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Reliable air quality index (AQI) forecasting is important for urban environmental monitoring and public-health decision support. This study evaluates two meteorology-based formulations, the linear Meteorological Influence Function (MIF) and its nonlinear extension (MIF²), using hourly data for Kolkata, India, over 2015–2024. Forecasts are evaluated at 1-, 3-, 6-, 12-, and 24-hour horizons using chronological, timestamp-aligned test cohorts and a persistence benchmark. In the canonical locked evaluation, MIF² yields coefficient of determination (R²) values of 0.5850, 0.5954, 0.5958, 0.5913, and 0.5879 across the five horizons, with mean absolute error (MAE) ranging from 38.73 to 39.60 AQI units. Persistence achieves substantially lower MAE at every horizon, whereas MIF² outperforms the linear MIF baseline. A separate refitted ablation does not demonstrate a consistent incremental accuracy benefit from the tested meteorological feature groups and is interpreted separately from the locked evaluation. Shapley additive explanations (SHAP) are used to describe model attribution rather than causal influence. The weather-fed dashboard and five-day workflow are presented as a technical prototype, not as a prospectively validated AQI forecasting system. Uncertainty estimates are not presented as validated findings because prediction-source and calibration-lineage checks remain unresolved. These results emphasize benchmark transparency, target-time alignment, and the need for source-level AQI verification and prospective evaluation before operational use."
+    },
+    {
       "id": "W7247564484",
       "title": "From ENSO Signals to Regional Climate Resilience: An Explainable AI Framework for Rainfall Risk Assessment",
       "authors": [
@@ -23,7 +101,7 @@
       "openAlexUrl": "https://openalex.org/W7247564484",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 86,
+      "score": 84,
       "matchedKeywords": [
         "machine learning",
         "explainable",
@@ -32,30 +110,6 @@
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、explainable、climate、monsoon、precipitation，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "The El Niño–Southern Oscillation (ENSO) is a primary driver of global interannual climate variability, yet its precipitation impacts vary substantially across regions, seasons, and individual events. Relying on broad, basin-wide ENSO phase labels limits the utility of seasonal climate outlooks for local risk governance. This Perspective introduces a four-layer global-to-regional climate information framework—encompassing transparent ENSO characterisation (integrating the Relative Oceanic Niño Index alongside traditional indices), multi-dataset observed precipitation diagnostics, statistical sensitivity attribution, and validated explainable machine learning—to support climate-resilience decisions. Using India’s June–September southwest monsoon as a benchmark case study, the framework establishes rigorous methodological safeguards against temporal leakage, index non-stationarity, and over-interpretation of feature attribution."
-    },
-    {
-      "id": "W7242500498",
-      "title": "Explainable machine learning for photovoltaic power estimation across temporal scales",
-      "authors": [
-        "Veysi Kartal",
-        "Saliha Özarslan",
-        "Fatih Bayrak"
-      ],
-      "journal": "Scientific Reports",
-      "publicationDate": "2026-12-03",
-      "doi": "https://doi.org/10.1038/s41598-026-80827-0",
-      "openAlexUrl": "https://openalex.org/W7242500498",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 85,
-      "matchedKeywords": [
-        "machine learning",
-        "explainable",
-        "shap",
-        "neural network"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、explainable、shap、neural network、radiation，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Reliable photovoltaic (PV) estimates support grid integration, but how temporal scale, information timing and site transfer affect machine-learning estimates remains unclear. We evaluated explainable machine learning for hourly PV-power and daily same-day PV-energy estimation in Central Anatolia, Türkiye. Four tree ensembles and a deep neural network (DNN) related ERA5-Land and ERA5 predictors to Photovoltaic Geographical Information System (PVGIS-SARAH3) output of a standardized 1 kWp system (2005–2023), with 0–4 h lags, reference methods, leave-one-site-out validation, statistical tests and SHapley Additive exPlanations (SHAP). At lag 0 h, the tree ensembles performed similarly (R 2 = 0.913–0.914; root-mean-square error (RMSE) = 78.1–78.6 W) and outperformed linear regression by 18–19% in RMSE, whereas a 4 h lag increased RMSE by 9–10%. For daily energy, CatBoost was most accurate (RMSE = 0.713 kWh d −1 ; R 2 = 0.804); the DNN (five-seed mean) was least accurate at both scales. Models trained on PVGIS output based on ERA5 radiation reached hourly R 2 = 0.996–0.997, suggesting that much of the remaining error reflects disagreement between radiation sources. Global horizontal irradiance dominated hourly attributions; radiation and cloud–moisture predictors shared daily attributions. Ahead-of-time forecasting was not evaluated; in this retrospective setting, information timing affected accuracy more than the choice among tree ensembles."
     },
     {
       "id": "W7246520441",
@@ -69,7 +123,7 @@
       "openAlexUrl": "https://openalex.org/W7246520441",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 79,
+      "score": 78,
       "matchedKeywords": [
         "causal",
         "neural network",
@@ -94,7 +148,7 @@
       "openAlexUrl": "https://openalex.org/W7242585854",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 78,
+      "score": 77,
       "matchedKeywords": [
         "artificial intelligence",
         "precipitation",
@@ -120,7 +174,7 @@
       "openAlexUrl": "https://openalex.org/W7242619420",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 75,
+      "score": 73,
       "matchedKeywords": [
         "shap",
         "precipitation",
@@ -129,34 +183,6 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、precipitation、temperature，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Ephemeral snow (ES) is characterized by short duration, frequent accumulation–ablation cycles, and high sensitivity to climate change, yet its regional-scale variations and meteorological controls remain poorly understood. Based on meteorological observations across China from 1961 to 2024, we classified ES into entirely ephemeral snow (EES), ephemeral snow before stable snow-cover formation (Pre-SS ES), and ephemeral snow after stable snow-cover melt (Post-SS ES), and examined their spatiotemporal variations and meteorological drivers using RF-SHAP. EES occurred at 73.1% of stations. The Tibetan Plateau (TP) had a longer Snow Cover Period (SCP) and more intermittent snow cover, whereas the Subtropical Humid Region (SH) had a shorter SCP but a higher Snow Cover Frequency (SCF). For Pre-SS ES, the Temperate Humid and Subhumid Region (TSH) showed a shorter SCP and higher SCF, whereas the Temperate Grassland Region (TG) and the Temperate and Warm-Temperate Desert Region (TD) showed the reverse. For Post-SS ES, the Warm-Temperate Humid and Subhumid Region (WTH) and TG had longer SCPs and lower SCF, whereas TSH and TD showed the reverse. Temporally, EES was characterized by an earlier Last Snow Cover Day (LSD) and a decrease in Snow Cover Number (SCN). In TSH, Pre-SS ES showed a delayed First Snow Cover Day (FSD) and a shortened SCP, whereas Post-SS ES had an earlier LSD, a decrease in SCN, and a shorter SCP. Mean Air Temperature (MAT) was the dominant factor for most snow indices, whereas Precipitation Frequency (PF) contributed most to EES in TD. PF was also an important driver of Snow Cover Days (SCD), SCN, and SCF for Pre-SS ES and of SCF for Post-SS ES, whereas Precipitation (P) was an important driver of SCP for Post-SS ES. These findings improve understanding of snow accumulation–ablation processes under climate change and support regional water resource assessments and climate-response studies."
-    },
-    {
-      "id": "W7241585566",
-      "title": "Report on the role of the ocean mesoscale on emerging changes in polar regions",
-      "authors": [
-        "Rohit Ghosh",
-        "Cécile Davrinche",
-        "Stephy Libera",
-        "Armelle Reca Remedio",
-        "Vasco Müller",
-        "Hugues Goosse",
-        "Thomas Josef Jung"
-      ],
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publicationDate": "2026-11-30",
-      "doi": "https://doi.org/10.5281/zenodo.24686778",
-      "openAlexUrl": "https://openalex.org/W7241585566",
-      "topic": "polar",
-      "topicLabel": "极地气候",
-      "score": 74,
-      "matchedKeywords": [
-        "antarctic",
-        "sea ice",
-        "polar",
-        "arctic"
-      ],
-      "whyRelevantZh": "归入“极地气候”：标题或摘要命中 antarctic、sea ice、polar、arctic、climate，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "EERIE has produced the first coordinated ensemble of century-long, kilometre-scale coupled climate simulations. This deliverable assesses what that resolution delivers in the polar regions: whether explicitly resolving the ocean mesoscale changes the simulated variability and near-term response of the Arctic and the Antarctic. The answer differs between the ocean and the sea ice, and that contrast is the central message of this report."
     },
     {
       "id": "W7250141242",
@@ -172,41 +198,13 @@
       "openAlexUrl": "https://openalex.org/W7250141242",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 73,
+      "score": 71,
       "matchedKeywords": [
         "deep learning",
         "precipitation"
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、climate、precipitation、temperature、drought，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "This study evaluated precipitation products for the analysis of historical (1983–2024) rainfall variability in Northern, Western, Eastern and Southern Africa regions and for the derivation of the corresponding historical Standardized Precipitation Index computed for 12 months (SPI-12). Satellite and reanalysis precipitation datasets (CHIRPS, TAMSAT, ERA5, AgERA5 and MERRA-2) were evaluated against gauge measured rainfall from Global Historical Climatology Network-Monthly (GHCNM), with CHIRPS providing the highest overall agreement with gauge measurements at regional scales. Using the Mann-Kendall test, the historical trends in the SPI-12 drought characteristics were evaluated with the results revealing weak long-term trends, however depicting significant seasonal and regional variability. Southern Africa was determined as the most drought-prone region with the highest probability of drought (18.46%) and severe drought events (6.69%); followed by Eastern Africa (14.20% and 3.04%), Northern Africa (13.39% and 1.42%) and Western Africa (16.23% and 2.84%). For the bi-decadal (2025–2045) forecasting of SPI-12, deep learning models, including Temporal Convolutional Networks (TCN), Temporal Fusion Transformer (TFT), and Neural Basis Expansion Analysis for Time Series Forecasting (N-BEATS), were developed using large-scale climate oscillation indices (Dipole Mode Index, North Atlantic Oscillation, and Niño 3.4), meteorological variables (humidity, temperature, wind speed, soil moisture, and surface pressure), and vegetation dynamics (NDVI), with XGBoost serving as the baseline model. For all the African regions, N-BEATS outperformed the other models in representing the seasonal rainfall patterns, rainfall extremes and the interannual SPI drought dynamics. The 2025–2045 SPI forecasts with future climate (precipitation, near-surface wind speed, relative humidity, and mean near-surface air temperature) projections from CMIP6-SSP245 as forecasting exogenous conditioning variables reveal that region-specific drought episodes are projected to persist, with Northern Africa experiencing occasional short-lived moderate droughts during the late 2020s and around 2040, Western Africa exhibiting intermittent drought episodes around the early 2030s and early 2040s, and Southern Africa remaining the most drought-vulnerable region with recurrent moderate drought episodes centred on the early 2030s and early 2040s. In contrast, Eastern Africa is projected to remain predominantly near normal, with only minor SPI fluctuations that rarely reach the moderate drought threshold. These findings demonstrate that future African droughts are expected to remain predominantly regional rather than continental in extent and provide a basis for improving drought early-warning systems, climate adaptation strategies, and sustainable water-resource management across the continent."
-    },
-    {
-      "id": "W7242266743",
-      "title": "Best practices in deep learning for oceanography",
-      "authors": [
-        "Aïda Alvera Azcarate",
-        "Ali Aydoğdu",
-        "Alexander Barth",
-        "Julien Brajard",
-        "Anass El Aouni",
-        "Rachel Furner",
-        "Michael Gray",
-        "Ruoying He"
-      ],
-      "journal": "Preprint / Unknown source",
-      "publicationDate": "2026-12-02",
-      "doi": "https://doi.org/10.5194/egusphere-2026-7469",
-      "openAlexUrl": "https://openalex.org/W7242266743",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 72,
-      "matchedKeywords": [
-        "deep learning",
-        "explainable",
-        "artificial intelligence"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、explainable、artificial intelligence、ocean，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Deep learning is evolving rapidly, with new oceanographic applications constantly emerging. Specific challenges faced in oceanography, including multiscale dynamics, intricate processes, complex bathymetry and coastlines, sparse observations, especially at depth, data heterogeneity, sensor limitations, incomplete process knowledge, and model uncertainties, create opportunities for advancing ocean understanding, prediction, and management using deep learning. These oceanographic challenges must be addressed in the development of deep learning methods and their applications. Here, we propose a series of recommendations and best practices for developing, evaluating, and applying deep learning in oceanography. We provide guidance on selecting, preprocessing, and partitioning data into training, validation, and test sets, with attention to spatiotemporal dependencies, nonstationarity, extreme events, and the mitigation of data leakage and overfitting. We examine the suitability, advantages, and limitations of in situ and satellite observations, numerical simulations, and reanalyses, including their uncertainties and missing data. We also discuss learning paradigms, hyperparameter optimization, training variability, and the roles and limitations of deterministic and generative models, explainable artificial intelligence, and physics-informed neural networks. We emphasize comprehensive evaluation using independent data and complementary statistical, spectral, probabilistic, and dynamical metrics and diagnostics to assess performance across spatial and temporal scales, periods, regions, processes, and events. Comparisons with strong existing baselines, assessment of physical consistency over time and space, and reporting of computational costs are integral to this evaluation. Finally, we highlight the critical role of benchmarks in driving robust progress in deep learning for oceanography, outlining recommendations for reproducible benchmark design and use, and identifying remaining gaps. This work can serve as a practical guide for newcomers seeking to develop robust methods, build reliable applications, and avoid common pitfalls, while also encouraging experienced researchers to critically assess and refine their workflows."
     },
     {
       "id": "W7244838190",
@@ -224,7 +222,7 @@
       "openAlexUrl": "https://openalex.org/W7244838190",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 72,
+      "score": 70,
       "matchedKeywords": [
         "monsoon",
         "tibetan plateau",
@@ -232,6 +230,30 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、monsoon、temperature、snow，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Long‐term land surface temperature (LST) changes over the Tibetan Plateau (TP) are spatially heterogeneous, but the temporal structure of these changes has been less systematically examined. In this study, we investigated LST dynamics across the TP using MODIS LST records and the BEAST (Bayesian Estimator of Abrupt change, Seasonal change, and Trend) algorithm. The results show that linear warming was the dominant mode, covering 87.5% of the plateau, mainly in the monsoon‐dominated central and eastern regions, with a mean warming rate of +0.40 K/decade. By contrast, non‐linear LST regimes covered 12.2% of the TP and were concentrated in the Western Himalayas, the Qiangtang Plateau, and the Qaidam Basin. These regimes involved breakpoint‐related trend transitions, including warming acceleration, warming slowdown, and trend reversal. Their concentration in cryospheric, frozen‐ground, and hyper‐arid environments suggests that LST trajectories may be modulated by distinct land‐surface buffering and amplification processes. In the Western Himalayas, snow–ice phase changes and latent heat consumption partly buffer surface warming. Over the Qiangtang Plateau, freeze–thaw processes and permafrost‐related soil moisture changes may enhance latent heat flux and contribute to localized warming slowdowns. In the hyper‐arid Qaidam Basin, accelerated warming is consistent with limited evaporative buffering and stronger sensible heat dominance. These findings suggest that localized non‐linear LST trajectories may provide observational evidence of weakening land‐surface buffering capacity, with implications for future surface warming in cryospheric and frozen‐ground regions."
+    },
+    {
+      "id": "W7250264950",
+      "title": "Trends of Interannual Surface Air Temperature Variability across Antarctica Related to Climatic Modes and Downward Longwave Radiation",
+      "authors": [
+        "Lejiang Yu",
+        "Shiyuan Zhong",
+        "Hailun He",
+        "Timo Pekka Vihma",
+        "David H. Bromwich"
+      ],
+      "journal": "Preprint / Unknown source",
+      "publicationDate": "2026-12-10",
+      "doi": "https://doi.org/10.5194/egusphere-2026-7487",
+      "openAlexUrl": "https://openalex.org/W7250264950",
+      "topic": "polar",
+      "topicLabel": "极地气候",
+      "score": 69,
+      "matchedKeywords": [
+        "antarctic",
+        "southern annular mode"
+      ],
+      "whyRelevantZh": "归入“极地气候”：标题或摘要命中 antarctic、southern annular mode、climate、temperature、radiation，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Antarctica has also experienced several exceptional warming events in recent decades. Changes in Surface air temperature (SAT) variability can alter the frequency and magnitude of temperature extremes. Yet, long-term changes in Antarctic SAT variability remain poorly understood. Here, we investigate trends in Antarctic SAT interannual variability during 1958–2025 using an observation-constrained SAT reconstruction (RECON) and compare the results with the ERA5 reanalysis. We quantify interannual variability as wavelet power integrated over the 2–9-year period band, enabling long-term trends to be estimated directly at each grid point without relying on a moving-windows. RECON reveals pronounced seasonal and regional differences in trends in SAT interannual variance. Changes in the variability of major climate modes, including the Southern Annular Mode (SAM), Pacific–South American Pattern (PSA), North Tropical Atlantic (NTA) index, and Zonal Wave 3 (ZW3), are significantly associated with SAT variance trends across distinct regions and seasons. Although the magnitude and spatial distribution of trends differ between RECON and ERA5, both datasets show broadly consistent large-scale features. In ERA5, trends in the interannual variance of downward longwave radiation show substantial spatial correspondence with SAT variance trends, suggesting an important role for surface longwave radiation in modulating Antarctic SAT variability. These results demonstrate that Antarctic SAT variability has evolved heterogeneously across regions and seasons and cannot be inferred from changes in mean SAT alone. The results provide new insights into the evolving characteristics of Antarctic temperature variability and the large-scale climate and surface processes that may drive these changes."
     },
     {
       "id": "W7242638658",
@@ -251,7 +273,7 @@
       "openAlexUrl": "https://openalex.org/W7242638658",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 69,
+      "score": 68,
       "matchedKeywords": [
         "machine learning",
         "causal",
@@ -280,35 +302,13 @@
       "openAlexUrl": "https://openalex.org/W7246919961",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 67,
+      "score": 65,
       "matchedKeywords": [
         "machine learning",
         "deep learning"
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、deep learning、weather，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Soybean yield classification is challenging because productivity depends on interactions among weather, environmental conditions, management factors, and regional variability. This study proposes a feature-selection methodology and cross-region adaptation analysis for soybean crop-yield classification using numeric agrometeorological and environmental variables from the Fundação ABC dataset, Brazil. The task is retrospective classification using sowing-to-harvest descriptors from the 2023/2024 crop season. The protocol assigns different roles to four regions: Regions 0 and 1 are used for feature selection, Region 2 as a benchmark region, and Region 3 as the target region for adaptation. The method combines one-vs-rest task decomposition, tree-based and explainability-based importance estimation, importance fusion, threshold-based subset selection, and stability analysis. Classical machine learning and deep learning models were evaluated using complete and selected feature sets. The original 176-variable space was reduced to 12 features for the three-class (low/medium/high) task and five features for the high-vs-rest task, corresponding to reductions of approximately 93% and 97%, respectively. Under record-level evaluation, the 12-feature subset increased mean macro- F 1 for Random Forest and Tabular ResNet in Region 2. In Region 3, training with local labels improved mean F 1 relative to source-only prediction. XGBoost trained on Region 3 with 12 features reached mean macro- F 1 of 0.5600 and macro-AUROC of 0.7561. For high-vs-rest classification, Random Forest with five features reached mean F 1 of 0.7679 and AUROC of 0.7478 after pooled retraining. These results support compact, agronomically interpretable subsets with competitive predictive performance in the evaluated regional setting."
-    },
-    {
-      "id": "W7165139831",
-      "title": "A multidimensional daily precipitation dataset (1998–2024) over the Third Pole with uncertainty estimates and precipitation phase information",
-      "authors": [
-        "Yi Lyu",
-        "Bin Yong"
-      ],
-      "journal": "Earth system science data",
-      "publicationDate": "2026-12-01",
-      "doi": "https://doi.org/10.5194/essd-18-9095-2026",
-      "openAlexUrl": "https://openalex.org/W7165139831",
-      "topic": "tibetan-plateau",
-      "topicLabel": "青藏高原",
-      "score": 66,
-      "matchedKeywords": [
-        "precipitation",
-        "tibetan plateau",
-        "plateau"
-      ],
-      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、atmospher、precipitation，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Accurate precipitation data for the Tibetan Plateau (TP) is critical for understanding regional water resources and global climate dynamics. However, existing datasets struggle with observational bottlenecks due to complex terrain and high precipitation variability. Here, we introduce the CRISP (Conformal Regression and Integrated Stacking for Precipitation) dataset, providing a continuous, 27-year (1998–2024) daily precipitation record at a 0.1° spatial resolution for the TP. Unlike conventional statistical datasets, CRISP integrates physical atmospheric conditions and terrain features into a machine-learning framework. The CRISP dataset effectively identifies false drizzle signals commonly seen in reanalysis data without missing most real rainfall events. Furthermore, CRISP can provide reliable 90 % uncertainty intervals that adaptively adjust to the intensity of rainfall compared to other datasets, and it explicitly classifies precipitation into rain, snow, and mixed phases to directly support cryospheric research. The multi-source evaluation indicates that CRISP may reduce inconsistencies associated with the “Third Pole precipitation paradox” (Miao et al., 2024). By providing consistent precipitation estimates together with uncertainty information and phase classification, CRISP offers a valuable basis for hydroclimatic research over the Third Pole and its downstream regions. The CRISP dataset is openly available at https://doi.org/10.11888/Atmos.tpdc.303469 (Yong and Lyu, 2026)."
     }
   ]
 }

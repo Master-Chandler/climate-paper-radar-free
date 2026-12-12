@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:32:58.304Z",
+  "generatedAt": "2026-12-12T14:58:33.625Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -12,63 +12,6 @@
   },
   "papers": [
     {
-      "id": "W7242602019",
-      "title": "Data-driven modeling of refrigerant solubility in ionic liquids: Explainable machine learning and structure–solubility insights",
-      "authors": [
-        "Reza Nakhaei-Kohani",
-        "Mohammad Ebrahimi",
-        "Mostafa Haghighi",
-        "Fahimeh Hadavimoghaddam",
-        "Dragutin Nedeljković",
-        "Abdolhossein Hemmati‐Sarapardeh",
-        "Ahmad Mohaddespour",
-        "Saeid Atashrouz"
-      ],
-      "journal": "Results in Engineering",
-      "publicationDate": "2026-12-04",
-      "doi": "https://doi.org/10.1016/j.rineng.2026.114565",
-      "openAlexUrl": "https://openalex.org/W7242602019",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 85,
-      "matchedKeywords": [
-        "machine learning",
-        "explainable",
-        "shap",
-        "neural network"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、explainable、shap、neural network、temperature，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Predicting refrigerant solubility in ionic liquids (ILs) is crucial for designing efficient absorption refrigeration systems and gas-separation processes. In this study, a curated database of 4,772 experimental data points covering 55 distinct ILs and 26 refrigerants, corresponding to 175 refrigerant–IL pairs, was compiled. Categorical Boosting (CatBoost), a GBDT2NN-based Deep Gradient Boosting Machine (DeepGBM), Gaussian Process Regression (GPR), and Tabular Neural Network (TabNet) were developed and compared to predict solubility based on the chemical structures of both refrigerants and ILs. Given the strong dependence of predictive performance on data partitioning, the models were assessed using random splitting and six-fold cross-validation, with entire refrigerant–IL pairs or ILs excluded from the training sets. For ILs not included in the training data, CatBoost and DeepGBM achieved mean test R² values of 0.727 ± 0.218 and 0.711 ± 0.212, respectively, compared with 0.9894 for DeepGBM under a random 80:20 split, showing that random splitting substantially overstates performance for unseen systems. SHapley Additive exPlanations (SHAP) analysis revealed that pressure and temperature were the primary factors governing solubility, in agreement with the physical absorption mechanism, followed by the molecular weights and structural groups of the refrigerant and IL. These results offer a valuable preliminary screening tool for prioritizing promising IL–refrigerant combinations and reducing the extent of costly and time-consuming experimental measurements, particularly for ILs structurally similar to those represented in the database."
-    },
-    {
-      "id": "W7250277737",
-      "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
-      "authors": [
-        "Philine Lou Bommer",
-        "Marlene Kretschmer",
-        "Anna Hedström",
-        "Emma Kasteleyn",
-        "Ana Lučić",
-        "Fiona R. Spuler",
-        "Fanny Lehmann",
-        "Marina Höhne"
-      ],
-      "journal": "arXiv",
-      "publicationDate": "2026-12-10",
-      "doi": null,
-      "openAlexUrl": "https://openalex.org/W7250277737",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 84,
-      "matchedKeywords": [
-        "deep learning",
-        "explainable",
-        "teleconnection"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、explainable、climate、weather、teleconnection，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing, but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora, followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering, alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical response to interventions in the El~Niño-Southern Oscillation (ENSO) activations, and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive steering both intensifies and reverses predicted El~Niño and La~Niña phases across all studied events, eliciting canonical teleconnection patterns that validate Aurora's learned dynamics. For TC maximum sustained winds, Probe-LoRA reduces mean wind speed error by $24\\%$ pooled and up to $35\\%$ in individual basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions, it does not maintain physical consistency across forecast variables. To support broader use and further research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit for Intelligent Climate (MISTIC)."
-    },
-    {
       "id": "W7250264477",
       "title": "Meteorological Influence Functions (MIF–MIF²) for Explainable Air Quality Index Forecasting Over Kolkata, India: Horizon-Specific Evaluation and a Forecasting Prototype",
       "authors": [
@@ -80,7 +23,7 @@
       "openAlexUrl": "https://openalex.org/W7250264477",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 84,
+      "score": 83,
       "matchedKeywords": [
         "explainable",
         "shap",
@@ -101,7 +44,7 @@
       "openAlexUrl": "https://openalex.org/W7247564484",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 84,
+      "score": 83,
       "matchedKeywords": [
         "machine learning",
         "explainable",
@@ -110,6 +53,58 @@
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、explainable、climate、monsoon、precipitation，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "The El Niño–Southern Oscillation (ENSO) is a primary driver of global interannual climate variability, yet its precipitation impacts vary substantially across regions, seasons, and individual events. Relying on broad, basin-wide ENSO phase labels limits the utility of seasonal climate outlooks for local risk governance. This Perspective introduces a four-layer global-to-regional climate information framework—encompassing transparent ENSO characterisation (integrating the Relative Oceanic Niño Index alongside traditional indices), multi-dataset observed precipitation diagnostics, statistical sensitivity attribution, and validated explainable machine learning—to support climate-resilience decisions. Using India’s June–September southwest monsoon as a benchmark case study, the framework establishes rigorous methodological safeguards against temporal leakage, index non-stationarity, and over-interpretation of feature attribution."
+    },
+    {
+      "id": "W7250277737",
+      "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
+      "authors": [
+        "Philine Lou Bommer",
+        "Marlene Kretschmer",
+        "Anna Hedström",
+        "Emma Kasteleyn",
+        "Ana Lučić",
+        "Fiona R. Spuler",
+        "Fanny Lehmann",
+        "Marina Höhne"
+      ],
+      "journal": "arXiv",
+      "publicationDate": "2026-12-10",
+      "doi": "https://doi.org/10.48550/arxiv.2612.16160",
+      "openAlexUrl": "https://openalex.org/W7250277737",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 82,
+      "matchedKeywords": [
+        "deep learning",
+        "explainable",
+        "teleconnection"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、explainable、climate、weather、teleconnection，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing, but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora, followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering, alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical response to interventions in the El~Niño-Southern Oscillation (ENSO) activations, and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive steering both intensifies and reverses predicted El~Niño and La~Niña phases across all studied events, eliciting canonical teleconnection patterns that validate Aurora's learned dynamics. For TC maximum sustained winds, Probe-LoRA reduces mean wind speed error by $24\\%$ pooled and up to $35\\%$ in individual basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions, it does not maintain physical consistency across forecast variables. To support broader use and further research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit for Intelligent Climate (MISTIC)."
+    },
+    {
+      "id": "W7250362665",
+      "title": "Late Miocene Asian Hydroclimatic Transition Dominantly Driven by Asynchronous Forcing From Atmospheric CO 2 and Topography",
+      "authors": [
+        "Tiantian Shen",
+        "Ran Zhang",
+        "Junsheng Nie"
+      ],
+      "journal": "Geophysical Research Letters",
+      "publicationDate": "2026-12-11",
+      "doi": "https://doi.org/10.1029/2026gl125814",
+      "openAlexUrl": "https://openalex.org/W7250362665",
+      "topic": "tibetan-plateau",
+      "topicLabel": "青藏高原",
+      "score": 82,
+      "matchedKeywords": [
+        "monsoon",
+        "precipitation",
+        "tibetan plateau",
+        "plateau"
+      ],
+      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、atmospher、monsoon，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "The Asian “wet‐east, dry‐west” climate pattern profoundly affects regional hydroclimate and ecosystems. However, the processes of the late Miocene Asian hydroclimatic reorganization and the relative roles of atmospheric CO 2 decline and topography uplift remain debated. By integrating proxy data and climate simulations, our results suggested two stages of late Miocene Asian hydroclimatic transition driven asynchronously from atmospheric CO 2 to topography. During ∼14–10 Ma, atmospheric CO 2 decline induced widespread aridification across East and Central Asia, whereas during ∼10–6 Ma, topographic uplift enhanced East Asian monsoon precipitation but intensified Central Asian aridity, thereby strengthening the hydroclimatic contrast. Moreover, further proxy‐constrained northern Tibetan Plateau uplift improved model–data agreement, supporting the plausibility of Late Miocene Asian hydroclimatic reorganization."
     },
     {
       "id": "W7246520441",
@@ -123,7 +118,7 @@
       "openAlexUrl": "https://openalex.org/W7246520441",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 78,
+      "score": 76,
       "matchedKeywords": [
         "causal",
         "neural network",
@@ -148,7 +143,7 @@
       "openAlexUrl": "https://openalex.org/W7242585854",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 77,
+      "score": 75,
       "matchedKeywords": [
         "artificial intelligence",
         "precipitation",
@@ -158,6 +153,30 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、atmospher、ocean，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Seasonal precipitation prediction is essential for climate-risk preparedness but remains challenging, motivating the exploration of the potential of hybrid dynamical-artificial intelligence (AI) atmospheric models with forecast-evolving boundary conditions. We drive NeuralGCM with forecasted sea surface temperature and sea ice anomalies superimposed on climatology from reanalysis, and evaluate its hindcasts against a simplified forcing configuration with persistence and a dynamical prediction system, SEAS5, that provides the boundary conditions. Evolving forcing improves circulation and precipitation skill relative to persistence. Although performing broadly comparably in accuracy and better in uncertainty calibration, comparisons with SEAS5 vary across regions. NeuralGCM shows locally higher precipitation skill than SEAS5 over the western United States in winter and the Tibetan Plateau region in summer. Exploratory diagnostics associate these gains with jet-related variability, background-flow biases, and barotropic energy conversion. These findings highlight forecast-evolving boundaries and realistic atmospheric circulation responses as complementary key factors for hybrid seasonal prediction."
+    },
+    {
+      "id": "W7250225453",
+      "title": "Predicting the South China Sea summer monsoon onset under nonstationary climate regimes using an Adaptive Multi-Model Ensemble approach",
+      "authors": [
+        "Qingfeng Feng",
+        "Yineng Li",
+        "Suan Hu",
+        "Shiqiu PENG"
+      ],
+      "journal": "npj Climate and Atmospheric Science",
+      "publicationDate": "2026-12-10",
+      "doi": "https://doi.org/10.1038/s41612-026-01607-1",
+      "openAlexUrl": "https://openalex.org/W7250225453",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 72,
+      "matchedKeywords": [
+        "shap",
+        "monsoon",
+        "pacific decadal oscillation"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 shap、climate、monsoon，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "The timing of the South China Sea summer monsoon onset (SCSSMO) is crucial for agriculture and disaster preparedness in East and Southeast Asia. Prediction remains challenging under nonstationary climate variability because predictor-SCSSMO relationships vary with decadal modes such as the Pacific Decadal Oscillation (PDO). Conventional methods relying on fixed relationships may lose skill under shifting regimes. To address this, we develop an Adaptive Multi-Model Ensemble (AMME) that predicts SCSSMO one to 2 months in advance by selecting the model best suited to the prevailing decadal state from its recent performance. This approach reduces MAE by 39% and 21% and RMSE by 19% and 10% versus SM-17 and Hu-25 schemes. SHapley Additive exPlanations (SHAP) analyses reveal decadal shifts in El Niño–Southern Oscillation (ENSO) attribution and the increasing dominance of land-sea thermal contrast in recent decades. These results demonstrate that maintaining physical consistency with the evolving decadal climate state is essential to skillful seasonal prediction in a changing climate."
     },
     {
       "id": "W7242619420",
@@ -174,7 +193,7 @@
       "openAlexUrl": "https://openalex.org/W7242619420",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 73,
+      "score": 72,
       "matchedKeywords": [
         "shap",
         "precipitation",
@@ -198,7 +217,7 @@
       "openAlexUrl": "https://openalex.org/W7250141242",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 71,
+      "score": 70,
       "matchedKeywords": [
         "deep learning",
         "precipitation"
@@ -222,7 +241,7 @@
       "openAlexUrl": "https://openalex.org/W7244838190",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 70,
+      "score": 69,
       "matchedKeywords": [
         "monsoon",
         "tibetan plateau",
@@ -247,7 +266,7 @@
       "openAlexUrl": "https://openalex.org/W7250264950",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 69,
+      "score": 68,
       "matchedKeywords": [
         "antarctic",
         "southern annular mode"
@@ -273,7 +292,7 @@
       "openAlexUrl": "https://openalex.org/W7242638658",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 68,
+      "score": 66,
       "matchedKeywords": [
         "machine learning",
         "causal",
@@ -282,33 +301,6 @@
       ],
       "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 eastern china、climate、circulation、teleconnection、heatwave，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Compound heatwave–high-ozone pollution events (CHOPs) are an emerging climate–air-quality hazard, yet their large-scale drivers, seasonal predictability, and societal consequences remain poorly understood. Here, we integrate high-resolution meteorological reanalysis, surface ozone, demographic and mortality data, causal inference, and four machine learning models to investigate summer CHOPs across North and East China during 2000–2022. CHOP frequency increased 3.67-fold in 2013–2022 relative to 2000–2012, substantially faster than isolated heatwaves (1.85-fold) or high-ozone events (2.66-fold). Mortality risk increased across all age groups and was greatest among adults older than 74 years, while mortality-related economic losses averaged CNY 15.61 billion per year during 2013–2022 and peaked at CNY 57.02 billion in 2022. Across four model frameworks, springtime expansion of the Western Pacific Warm Pool emerged as a robust precursor of summer CHOPs. Causal inference and circulation diagnostics link this expansion to strengthened tropical–midlatitude coupling and a persistent barotropic ridge over eastern China, favouring surface warming, weak ventilation and ozone accumulation. These findings provide a physical basis for teleconnection-informed seasonal early-warning systems to protect populations vulnerable to compound heat and ozone pollution."
-    },
-    {
-      "id": "W7246919961",
-      "title": "A feature selection framework for cross-region adaptation in soybean yield classification using agrometeorological data",
-      "authors": [
-        "André Oliveira Françani",
-        "Jianglong Yan",
-        "João de Deus Ferreira e Silva",
-        "Jose Luis Juarez Ruelas",
-        "Alexandre Cláudio Botazzo Delbem",
-        "Rodrigo Yoiti Tsukahara",
-        "Juscelino Izidoro De Oliveira",
-        "António Mauro Saraiva"
-      ],
-      "journal": "Computers and Electronics in Agriculture",
-      "publicationDate": "2026-12-06",
-      "doi": "https://doi.org/10.1016/j.compag.2026.112759",
-      "openAlexUrl": "https://openalex.org/W7246919961",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 65,
-      "matchedKeywords": [
-        "machine learning",
-        "deep learning"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、deep learning、weather，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Soybean yield classification is challenging because productivity depends on interactions among weather, environmental conditions, management factors, and regional variability. This study proposes a feature-selection methodology and cross-region adaptation analysis for soybean crop-yield classification using numeric agrometeorological and environmental variables from the Fundação ABC dataset, Brazil. The task is retrospective classification using sowing-to-harvest descriptors from the 2023/2024 crop season. The protocol assigns different roles to four regions: Regions 0 and 1 are used for feature selection, Region 2 as a benchmark region, and Region 3 as the target region for adaptation. The method combines one-vs-rest task decomposition, tree-based and explainability-based importance estimation, importance fusion, threshold-based subset selection, and stability analysis. Classical machine learning and deep learning models were evaluated using complete and selected feature sets. The original 176-variable space was reduced to 12 features for the three-class (low/medium/high) task and five features for the high-vs-rest task, corresponding to reductions of approximately 93% and 97%, respectively. Under record-level evaluation, the 12-feature subset increased mean macro- F 1 for Random Forest and Tabular ResNet in Region 2. In Region 3, training with local labels improved mean F 1 relative to source-only prediction. XGBoost trained on Region 3 with 12 features reached mean macro- F 1 of 0.5600 and macro-AUROC of 0.7561. For high-vs-rest classification, Random Forest with five features reached mean F 1 of 0.7679 and AUROC of 0.7478 after pooled retraining. These results support compact, agronomically interpretable subsets with competitive predictive performance in the evaluated regional setting."
     }
   ]
 }

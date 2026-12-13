@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T14:58:33.625Z",
+  "generatedAt": "2026-12-13T13:43:07.868Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -12,6 +12,34 @@
   },
   "papers": [
     {
+      "id": "W7250277737",
+      "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
+      "authors": [
+        "Philine Lou Bommer",
+        "Marlene Kretschmer",
+        "Anna Hedström",
+        "Emma Kasteleyn",
+        "Ana Lučić",
+        "Fiona R. Spuler",
+        "Fanny Lehmann",
+        "Marina Höhne"
+      ],
+      "journal": "arXiv",
+      "publicationDate": "2026-12-10",
+      "doi": "https://doi.org/10.48550/arxiv.2612.16160",
+      "openAlexUrl": "https://openalex.org/W7250277737",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 81,
+      "matchedKeywords": [
+        "deep learning",
+        "explainable",
+        "teleconnection"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、explainable、climate、weather、teleconnection，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing, but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora, followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering, alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical response to interventions in the El~Niño-Southern Oscillation (ENSO) activations, and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive steering both intensifies and reverses predicted El~Niño and La~Niña phases across all studied events, eliciting canonical teleconnection patterns that validate Aurora's learned dynamics. For TC maximum sustained winds, Probe-LoRA reduces mean wind speed error by $24\\%$ pooled and up to $35\\%$ in individual basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions, it does not maintain physical consistency across forecast variables. To support broader use and further research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit for Intelligent Climate (MISTIC)."
+    },
+    {
       "id": "W7250264477",
       "title": "Meteorological Influence Functions (MIF–MIF²) for Explainable Air Quality Index Forecasting Over Kolkata, India: Horizon-Specific Evaluation and a Forecasting Prototype",
       "authors": [
@@ -23,7 +51,7 @@
       "openAlexUrl": "https://openalex.org/W7250264477",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 83,
+      "score": 81,
       "matchedKeywords": [
         "explainable",
         "shap",
@@ -44,7 +72,7 @@
       "openAlexUrl": "https://openalex.org/W7247564484",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 83,
+      "score": 81,
       "matchedKeywords": [
         "machine learning",
         "explainable",
@@ -53,34 +81,6 @@
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、explainable、climate、monsoon、precipitation，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "The El Niño–Southern Oscillation (ENSO) is a primary driver of global interannual climate variability, yet its precipitation impacts vary substantially across regions, seasons, and individual events. Relying on broad, basin-wide ENSO phase labels limits the utility of seasonal climate outlooks for local risk governance. This Perspective introduces a four-layer global-to-regional climate information framework—encompassing transparent ENSO characterisation (integrating the Relative Oceanic Niño Index alongside traditional indices), multi-dataset observed precipitation diagnostics, statistical sensitivity attribution, and validated explainable machine learning—to support climate-resilience decisions. Using India’s June–September southwest monsoon as a benchmark case study, the framework establishes rigorous methodological safeguards against temporal leakage, index non-stationarity, and over-interpretation of feature attribution."
-    },
-    {
-      "id": "W7250277737",
-      "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
-      "authors": [
-        "Philine Lou Bommer",
-        "Marlene Kretschmer",
-        "Anna Hedström",
-        "Emma Kasteleyn",
-        "Ana Lučić",
-        "Fiona R. Spuler",
-        "Fanny Lehmann",
-        "Marina Höhne"
-      ],
-      "journal": "arXiv",
-      "publicationDate": "2026-12-10",
-      "doi": "https://doi.org/10.48550/arxiv.2612.16160",
-      "openAlexUrl": "https://openalex.org/W7250277737",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 82,
-      "matchedKeywords": [
-        "deep learning",
-        "explainable",
-        "teleconnection"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、explainable、climate、weather、teleconnection，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing, but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora, followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering, alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical response to interventions in the El~Niño-Southern Oscillation (ENSO) activations, and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive steering both intensifies and reverses predicted El~Niño and La~Niña phases across all studied events, eliciting canonical teleconnection patterns that validate Aurora's learned dynamics. For TC maximum sustained winds, Probe-LoRA reduces mean wind speed error by $24\\%$ pooled and up to $35\\%$ in individual basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions, it does not maintain physical consistency across forecast variables. To support broader use and further research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit for Intelligent Climate (MISTIC)."
     },
     {
       "id": "W7250362665",
@@ -96,7 +96,7 @@
       "openAlexUrl": "https://openalex.org/W7250362665",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 82,
+      "score": 80,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -118,7 +118,7 @@
       "openAlexUrl": "https://openalex.org/W7246520441",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 76,
+      "score": 75,
       "matchedKeywords": [
         "causal",
         "neural network",
@@ -143,7 +143,7 @@
       "openAlexUrl": "https://openalex.org/W7242585854",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 75,
+      "score": 74,
       "matchedKeywords": [
         "artificial intelligence",
         "precipitation",
@@ -153,6 +153,29 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、atmospher、ocean，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Seasonal precipitation prediction is essential for climate-risk preparedness but remains challenging, motivating the exploration of the potential of hybrid dynamical-artificial intelligence (AI) atmospheric models with forecast-evolving boundary conditions. We drive NeuralGCM with forecasted sea surface temperature and sea ice anomalies superimposed on climatology from reanalysis, and evaluate its hindcasts against a simplified forcing configuration with persistence and a dynamical prediction system, SEAS5, that provides the boundary conditions. Evolving forcing improves circulation and precipitation skill relative to persistence. Although performing broadly comparably in accuracy and better in uncertainty calibration, comparisons with SEAS5 vary across regions. NeuralGCM shows locally higher precipitation skill than SEAS5 over the western United States in winter and the Tibetan Plateau region in summer. Exploratory diagnostics associate these gains with jet-related variability, background-flow biases, and barotropic energy conversion. These findings highlight forecast-evolving boundaries and realistic atmospheric circulation responses as complementary key factors for hybrid seasonal prediction."
+    },
+    {
+      "id": "W7250361809",
+      "title": "Time-series cross-correlation and interpretable machine learning identify heterogeneous recharge controls for a multilayered aquifer system, Denver Basin, southeastern Wyoming (USA)",
+      "authors": [
+        "Christopher A. Akurugu",
+        "Ye Zhang",
+        "N. Ohara",
+        "Mark Stacy"
+      ],
+      "journal": "Journal of Hydrology Regional Studies",
+      "publicationDate": "2026-12-11",
+      "doi": "https://doi.org/10.1016/j.ejrh.2026.104234",
+      "openAlexUrl": "https://openalex.org/W7250361809",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 71,
+      "matchedKeywords": [
+        "machine learning",
+        "precipitation"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、precipitation、temperature、hydrolog、snow，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Study Region: Denver Basin, southeastern Wyoming, USA. Study Focus: Groundwater recharge controls are difficult to determine for multilayered aquifer systems with complex connectivity to the land surface. This study analyzed ∼ 5.5 years of daily groundwater level (GWL) at 14 Denver Basin monitoring wells from four hydrostratigraphic units as response variables, using mountain-block hydraulic head and basin stream stages, precipitation, snowmelt, soil moisture (SM), soil temperature, and evapotranspiration as predictors. Interpretable machine learning (IML) compared contemporaneous vs. lagged relationships to investigate the relative influence and response timing of each predictor, with retrospective temporal validation assessing reproducibility of the inferred predictor–GWL associations. Lagged predictors increased median test R 2 at nine of the 14 wells. New Hydrological Insights: Groundwater responses varied across wells and hydrostratigraphic units, revealing heterogeneous associations with the predictors. Eight of the 14 wells met the validation criterion; at these wells, stream stage, SM, and mountain-block hydraulic head were recurrent dominant predictors. Along one stream, reproducible associations suggested spatially variable stream–aquifer connectivity (estimated statistical lag: 2–17 days) consistent with independent evidence of losing-stream recharge. For a multilayered aquifer system, these findings demonstrate how temporally validated IML can identify plausible recharge controls, while daily GWL measurement is important for resolving short-term responses to stream recharge."
     },
     {
       "id": "W7250225453",
@@ -169,7 +192,7 @@
       "openAlexUrl": "https://openalex.org/W7250225453",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 72,
+      "score": 71,
       "matchedKeywords": [
         "shap",
         "monsoon",
@@ -193,7 +216,7 @@
       "openAlexUrl": "https://openalex.org/W7242619420",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 72,
+      "score": 71,
       "matchedKeywords": [
         "shap",
         "precipitation",
@@ -217,7 +240,7 @@
       "openAlexUrl": "https://openalex.org/W7250141242",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 70,
+      "score": 68,
       "matchedKeywords": [
         "deep learning",
         "precipitation"
@@ -241,7 +264,7 @@
       "openAlexUrl": "https://openalex.org/W7244838190",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 69,
+      "score": 68,
       "matchedKeywords": [
         "monsoon",
         "tibetan plateau",
@@ -266,41 +289,13 @@
       "openAlexUrl": "https://openalex.org/W7250264950",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 68,
+      "score": 67,
       "matchedKeywords": [
         "antarctic",
         "southern annular mode"
       ],
       "whyRelevantZh": "归入“极地气候”：标题或摘要命中 antarctic、southern annular mode、climate、temperature、radiation，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Antarctica has also experienced several exceptional warming events in recent decades. Changes in Surface air temperature (SAT) variability can alter the frequency and magnitude of temperature extremes. Yet, long-term changes in Antarctic SAT variability remain poorly understood. Here, we investigate trends in Antarctic SAT interannual variability during 1958–2025 using an observation-constrained SAT reconstruction (RECON) and compare the results with the ERA5 reanalysis. We quantify interannual variability as wavelet power integrated over the 2–9-year period band, enabling long-term trends to be estimated directly at each grid point without relying on a moving-windows. RECON reveals pronounced seasonal and regional differences in trends in SAT interannual variance. Changes in the variability of major climate modes, including the Southern Annular Mode (SAM), Pacific–South American Pattern (PSA), North Tropical Atlantic (NTA) index, and Zonal Wave 3 (ZW3), are significantly associated with SAT variance trends across distinct regions and seasons. Although the magnitude and spatial distribution of trends differ between RECON and ERA5, both datasets show broadly consistent large-scale features. In ERA5, trends in the interannual variance of downward longwave radiation show substantial spatial correspondence with SAT variance trends, suggesting an important role for surface longwave radiation in modulating Antarctic SAT variability. These results demonstrate that Antarctic SAT variability has evolved heterogeneously across regions and seasons and cannot be inferred from changes in mean SAT alone. The results provide new insights into the evolving characteristics of Antarctic temperature variability and the large-scale climate and surface processes that may drive these changes."
-    },
-    {
-      "id": "W7242638658",
-      "title": "Machine learning links Western Pacific Warm Pool expansion to compound heat–ozone risk in China",
-      "authors": [
-        "Wei Dong",
-        "XiaoJing Jia",
-        "Ruowen Yang",
-        "Hua Wang",
-        "Meng Gao",
-        "Dabo Guan",
-        "Shupeng Zhu"
-      ],
-      "journal": "npj Clean Air",
-      "publicationDate": "2026-12-04",
-      "doi": "https://doi.org/10.1038/s44407-026-00115-z",
-      "openAlexUrl": "https://openalex.org/W7242638658",
-      "topic": "east-asia",
-      "topicLabel": "东亚气候",
-      "score": 66,
-      "matchedKeywords": [
-        "machine learning",
-        "causal",
-        "eastern china",
-        "teleconnection"
-      ],
-      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 eastern china、climate、circulation、teleconnection、heatwave，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Compound heatwave–high-ozone pollution events (CHOPs) are an emerging climate–air-quality hazard, yet their large-scale drivers, seasonal predictability, and societal consequences remain poorly understood. Here, we integrate high-resolution meteorological reanalysis, surface ozone, demographic and mortality data, causal inference, and four machine learning models to investigate summer CHOPs across North and East China during 2000–2022. CHOP frequency increased 3.67-fold in 2013–2022 relative to 2000–2012, substantially faster than isolated heatwaves (1.85-fold) or high-ozone events (2.66-fold). Mortality risk increased across all age groups and was greatest among adults older than 74 years, while mortality-related economic losses averaged CNY 15.61 billion per year during 2013–2022 and peaked at CNY 57.02 billion in 2022. Across four model frameworks, springtime expansion of the Western Pacific Warm Pool emerged as a robust precursor of summer CHOPs. Causal inference and circulation diagnostics link this expansion to strengthened tropical–midlatitude coupling and a persistent barotropic ridge over eastern China, favouring surface warming, weak ventilation and ozone accumulation. These findings provide a physical basis for teleconnection-informed seasonal early-warning systems to protect populations vulnerable to compound heat and ozone pollution."
     }
   ]
 }

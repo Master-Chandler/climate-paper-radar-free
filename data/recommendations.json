@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:41:02.069Z",
+  "generatedAt": "2026-12-15T19:44:27.191Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -12,6 +12,34 @@
   },
   "papers": [
     {
+      "id": "W7250277737",
+      "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
+      "authors": [
+        "Philine Lou Bommer",
+        "Marlene Kretschmer",
+        "Anna Hedström",
+        "Emma Kasteleyn",
+        "Ana Lučić",
+        "Fiona R. Spuler",
+        "Fanny Lehmann",
+        "Marina Höhne"
+      ],
+      "journal": "arXiv",
+      "publicationDate": "2026-12-10",
+      "doi": "https://doi.org/10.48550/arxiv.2612.16160",
+      "openAlexUrl": "https://openalex.org/W7250277737",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 78,
+      "matchedKeywords": [
+        "deep learning",
+        "explainable",
+        "teleconnection"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、explainable、climate、weather、teleconnection，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing, but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora, followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering, alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical response to interventions in the El~Niño-Southern Oscillation (ENSO) activations, and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive steering both intensifies and reverses predicted El~Niño and La~Niña phases across all studied events, eliciting canonical teleconnection patterns that validate Aurora's learned dynamics. For TC maximum sustained winds, Probe-LoRA reduces mean wind speed error by $24\\%$ pooled and up to $35\\%$ in individual basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions, it does not maintain physical consistency across forecast variables. To support broader use and further research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit for Intelligent Climate (MISTIC)."
+    },
+    {
       "id": "W7250264477",
       "title": "Meteorological Influence Functions (MIF–MIF²) for Explainable Air Quality Index Forecasting Over Kolkata, India: Horizon-Specific Evaluation and a Forecasting Prototype",
       "authors": [
@@ -23,7 +51,7 @@
       "openAlexUrl": "https://openalex.org/W7250264477",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 80,
+      "score": 78,
       "matchedKeywords": [
         "explainable",
         "shap",
@@ -44,7 +72,7 @@
       "openAlexUrl": "https://openalex.org/W7247564484",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 80,
+      "score": 78,
       "matchedKeywords": [
         "machine learning",
         "explainable",
@@ -53,34 +81,6 @@
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、explainable、climate、monsoon、precipitation，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "The El Niño–Southern Oscillation (ENSO) is a primary driver of global interannual climate variability, yet its precipitation impacts vary substantially across regions, seasons, and individual events. Relying on broad, basin-wide ENSO phase labels limits the utility of seasonal climate outlooks for local risk governance. This Perspective introduces a four-layer global-to-regional climate information framework—encompassing transparent ENSO characterisation (integrating the Relative Oceanic Niño Index alongside traditional indices), multi-dataset observed precipitation diagnostics, statistical sensitivity attribution, and validated explainable machine learning—to support climate-resilience decisions. Using India’s June–September southwest monsoon as a benchmark case study, the framework establishes rigorous methodological safeguards against temporal leakage, index non-stationarity, and over-interpretation of feature attribution."
-    },
-    {
-      "id": "W7250277737",
-      "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
-      "authors": [
-        "Philine Lou Bommer",
-        "Marlene Kretschmer",
-        "Anna Hedström",
-        "Emma Kasteleyn",
-        "Ana Lučić",
-        "Fiona R. Spuler",
-        "Fanny Lehmann",
-        "Marina Höhne"
-      ],
-      "journal": "arXiv",
-      "publicationDate": "2026-12-10",
-      "doi": "https://doi.org/10.48550/arxiv.2612.16160",
-      "openAlexUrl": "https://openalex.org/W7250277737",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 79,
-      "matchedKeywords": [
-        "deep learning",
-        "explainable",
-        "teleconnection"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、explainable、climate、weather、teleconnection，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing, but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora, followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering, alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical response to interventions in the El~Niño-Southern Oscillation (ENSO) activations, and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive steering both intensifies and reverses predicted El~Niño and La~Niña phases across all studied events, eliciting canonical teleconnection patterns that validate Aurora's learned dynamics. For TC maximum sustained winds, Probe-LoRA reduces mean wind speed error by $24\\%$ pooled and up to $35\\%$ in individual basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions, it does not maintain physical consistency across forecast variables. To support broader use and further research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit for Intelligent Climate (MISTIC)."
     },
     {
       "id": "W7250362665",
@@ -96,7 +96,7 @@
       "openAlexUrl": "https://openalex.org/W7250362665",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 79,
+      "score": 77,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -122,7 +122,7 @@
       "openAlexUrl": "https://openalex.org/W7250732868",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 76,
+      "score": 74,
       "matchedKeywords": [
         "yangtze",
         "tibetan plateau",
@@ -130,27 +130,6 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、temperature、circulation，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Compound low‐solar‐radiation and low‐wind events, hereafter referred to as wind–solar droughts, pose a growing threat to renewable energy reliability, yet their dynamical drivers remain poorly understood. Here we develop a multi‐variable density‐based clustering framework to objectively identify spatiotemporally coherent wind–solar drought events across China during boreal summer. Rather than relying on threshold‐based event definitions, our method preserves event continuity while capturing the joint variability of wind and solar radiation anomalies. We identify three physically distinct dynamical regimes governing summer wind–solar drought events. Over the northern Tibetan Plateau, anomalous southerlies interacting with strong climatological meridional temperature gradients generate intense warm advection and thermally driven ascent, enhancing cloud cover and suppressing solar radiation. Along the Taihang Mountains, orographic lifting and lee‐side thermodynamic modification lower the dynamical threshold for ascent, enabling even moderate easterly anomalies to trigger compound events. Over the Yangtze River Basin, interactions between monsoonal moisture transport and anomalous temperature gradients produce ascent reinforced by latent heat release, forming a positive thermodynamic feedback that sustains widespread radiation deficits. Across all regimes, temperature advection emerges as the dominant forcing of vertical motion, although its origin differs regionally. These findings reveal that compound wind–solar droughts are dynamically heterogeneous and strongly conditioned by background circulation and topography. Translating these meteorological anomalies into estimated generation responses further shows substantial renewable generation deficits, with the strongest relative compound losses over the Yangtze River Basin and enhanced wind‐power vulnerability under prospective capacity expansion. Our results provide a physical framework for understanding compound renewable energy droughts in a warming climate."
-    },
-    {
-      "id": "W7246520441",
-      "title": "Biophysical Spiking Neural Networks for Multi-Domain Global Event Dynamics and Information-Theoretic Causal Reconstruction",
-      "authors": [
-        "Wanhong HUANG"
-      ],
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publicationDate": "2026-12-06",
-      "doi": "https://doi.org/10.17613/27v47-01e92",
-      "openAlexUrl": "https://openalex.org/W7246520441",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 73,
-      "matchedKeywords": [
-        "causal",
-        "neural network",
-        "precipitation"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 causal、neural network、climate、precipitation、temperature，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Planetary socio-political, geophysical, climatic, and economic systems evolve through irregular, heavy-tailed cascades of discrete occurrences that couple across continental distances with distinct transmission delays, nonlinear excitability thresholds, and recovery half-lives. Clock-driven linear time-series models average impulse volleys into synchronous grids, obscuring activation barriers, refractory fatigue, and asymmetric causal lags while passing shared low-frequency seasonal cycles into spurious zero-lag correlations. This treatise establishes a principled biophysical spiking neural network (SNN) framework for modeling multi-domain global event streams and reconstructing directed event causality, higher-order information decomposition, intercontinental teleconnections, avalanche criticality, counterfactual systemic resilience, and decision-theoretic policy value directly from network spiking dynamics. Grounding event representation in a process-oriented hybrid ontology and in the bifurcation geometry of Class I saddle-node integrators and Class II Andronov–Hopf resonators, we calibrate eight classical biophysical neuron families in consistent physical units and cross them systematically with seven event-to-spike encoding schemes across a fifty-six-cell controlled delayed causal benchmark contaminated by shared seasonal confounding, augmented by a seventy-eight-cell five-seed sensitivity atlas over confounder strength, observation noise, panel duration, and synaptic window width. We prove formally that causal multiscale Haar wavelet-surprise encoding attenuates smooth seasonal confounders by $\\Omega(\\omega_0^{-2})$ in signal-to-interference ratio (verified empirically at $-15.78\\text{ dB}$ on tropical cyclones and $-5.13\\text{ dB}$ on global temperatures), lifting benchmark causal AUROC to $0.658$ under FitzHugh–Nagumo and $0.650$ under Hodgkin–Huxley (directionality up to $73.1\\%$, lag MAE $0.78\\text{ bins}$) while cutting spike expenditure by $75.3\\%$. Embedding asymmetric Gütig-STDP, circular-shift surrogate-corrected Spike Transfer Entropy, Hawkes directional cross-correlograms, and Takens Convergent Cross Mapping inside a leak-free two-pass architecture, we deploy the calibrated framework across $9.43\\text{ million}$ curated real-world global event records spanning seven planetary archives: GDELT 2024 daily global and conflict streams ($45$-day burst and full $66$-day panel across $24$ macro-hubs), NOAA IBTrACS tropical cyclones ($1980\\text{--}2024$), USGS global seismicity ($1950\\text{--}2025$), ERA5 dual temperature-and-precipitation reanalysis ($1950\\text{--}2022$), CEPII historical trade shocks ($1960\\text{--}2021$), and high-resolution OECD BIMTS bilateral merchandise trade ($2010\\text{--}2024$, $459,414$ rows). Without geographic coordinates, the framework achieves external directed validation AUROC $= 0.616$ ($\\rho = +0.260, p = 5.74 \\times 10^{-10}$) on $66$-day GDELT and AUROC $= 0.922$ ($\\rho = +0.800$) on OECD BIMTS trade, establishes that diplomatic hostility ($-\\text{Goldstein}$) precedes conflict across $17/24$ macro-hubs ($p = 0.0249$, hysteresis area $\\mathcal{A} = +6.891$), recovers eastward three-week Madden–Julian cyclone transfers alongside surging forty-five-year inter-basin synchronization ($\\text{SI} \\to \\text{SP}$ $\\rho = +0.893$; $\\text{WP} \\to \\text{NA}$ $\\rho = +0.848$), proves unidirectional local thermodynamic temperature-to-precipitation forcing across $17/20$ full-signal wavelet hubs ($p = 1.68 \\times 10^{-4}$) and $18/20$ deseasonalized hubs ($p = 1.34 \\times 10^{-5}$), characterizes finite-size subcritical crackling-noise scaling across all corpora ($R^2 = 0.898\\text{--}0.993$), and proves across exhaustive closed-loop perturbations of all $106$ real hubs that reconstructed causal out-degree predicts counterfactual cascade reach ($\\rho = +0.626, p = 7.23 \\times 10^{-13}$). Extending pairwise causality to higher-order event-set information theory and Bayesian cost-loss decision analysis, we prove Williams–Beer Partial Information Decomposition, Rosas O-information synergy dominance, and strict Value-of-Information (VoI) convexity, revealing pervasive multi-region compound synergy in USGS seismicity ($62.1\\%$ PID synergy; $100\\%$ of $4$-node cliques with $\\Omega < 0$), OECD BIMTS trade ($53.4\\%$ synergy; $82.9\\%$ of $3$-node cliques with $\\Omega < 0$), and ERA5 climate ($41.9\\%$ synergy; $87.1\\%$ of $4$-node cliques with $\\Omega < 0$), pointwise local Transfer Entropy coinciding with $80.4\\%\\text{--}85.8\\%$ of realized extreme shocks, and held-out expected policy loss reductions of $+17.9\\%$ to $+37.3\\%$ across $27,390$ preparedness decisions over climatology, local persistence, and single-source alerts."
     },
     {
       "id": "W7250361809",
@@ -167,7 +146,7 @@
       "openAlexUrl": "https://openalex.org/W7250361809",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 70,
+      "score": 68,
       "matchedKeywords": [
         "machine learning",
         "precipitation"
@@ -190,7 +169,7 @@
       "openAlexUrl": "https://openalex.org/W7250225453",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 69,
+      "score": 68,
       "matchedKeywords": [
         "shap",
         "monsoon",
@@ -198,31 +177,6 @@
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 shap、climate、monsoon，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "The timing of the South China Sea summer monsoon onset (SCSSMO) is crucial for agriculture and disaster preparedness in East and Southeast Asia. Prediction remains challenging under nonstationary climate variability because predictor-SCSSMO relationships vary with decadal modes such as the Pacific Decadal Oscillation (PDO). Conventional methods relying on fixed relationships may lose skill under shifting regimes. To address this, we develop an Adaptive Multi-Model Ensemble (AMME) that predicts SCSSMO one to 2 months in advance by selecting the model best suited to the prevailing decadal state from its recent performance. This approach reduces MAE by 39% and 21% and RMSE by 19% and 10% versus SM-17 and Hu-25 schemes. SHapley Additive exPlanations (SHAP) analyses reveal decadal shifts in El Niño–Southern Oscillation (ENSO) attribution and the increasing dominance of land-sea thermal contrast in recent decades. These results demonstrate that maintaining physical consistency with the evolving decadal climate state is essential to skillful seasonal prediction in a changing climate."
-    },
-    {
-      "id": "W7242619420",
-      "title": "Spatiotemporal Variations and Climatic Influencing Factors of Ephemeral Snow in China",
-      "authors": [
-        "Yunbing Bao",
-        "Lingli Fu",
-        "Yajie Li",
-        "Heng Lü"
-      ],
-      "journal": "Authorea",
-      "publicationDate": "2026-12-04",
-      "doi": "https://doi.org/10.22541/authorea.15013322/v1",
-      "openAlexUrl": "https://openalex.org/W7242619420",
-      "topic": "tibetan-plateau",
-      "topicLabel": "青藏高原",
-      "score": 69,
-      "matchedKeywords": [
-        "shap",
-        "precipitation",
-        "tibetan plateau",
-        "plateau"
-      ],
-      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、precipitation、temperature，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Ephemeral snow (ES) is characterized by short duration, frequent accumulation–ablation cycles, and high sensitivity to climate change, yet its regional-scale variations and meteorological controls remain poorly understood. Based on meteorological observations across China from 1961 to 2024, we classified ES into entirely ephemeral snow (EES), ephemeral snow before stable snow-cover formation (Pre-SS ES), and ephemeral snow after stable snow-cover melt (Post-SS ES), and examined their spatiotemporal variations and meteorological drivers using RF-SHAP. EES occurred at 73.1% of stations. The Tibetan Plateau (TP) had a longer Snow Cover Period (SCP) and more intermittent snow cover, whereas the Subtropical Humid Region (SH) had a shorter SCP but a higher Snow Cover Frequency (SCF). For Pre-SS ES, the Temperate Humid and Subhumid Region (TSH) showed a shorter SCP and higher SCF, whereas the Temperate Grassland Region (TG) and the Temperate and Warm-Temperate Desert Region (TD) showed the reverse. For Post-SS ES, the Warm-Temperate Humid and Subhumid Region (WTH) and TG had longer SCPs and lower SCF, whereas TSH and TD showed the reverse. Temporally, EES was characterized by an earlier Last Snow Cover Day (LSD) and a decrease in Snow Cover Number (SCN). In TSH, Pre-SS ES showed a delayed First Snow Cover Day (FSD) and a shortened SCP, whereas Post-SS ES had an earlier LSD, a decrease in SCN, and a shorter SCP. Mean Air Temperature (MAT) was the dominant factor for most snow indices, whereas Precipitation Frequency (PF) contributed most to EES in TD. PF was also an important driver of Snow Cover Days (SCD), SCN, and SCF for Pre-SS ES and of SCF for Post-SS ES, whereas Precipitation (P) was an important driver of SCP for Post-SS ES. These findings improve understanding of snow accumulation–ablation processes under climate change and support regional water resource assessments and climate-response studies."
     },
     {
       "id": "W7250141242",
@@ -238,7 +192,7 @@
       "openAlexUrl": "https://openalex.org/W7250141242",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 67,
+      "score": 65,
       "matchedKeywords": [
         "deep learning",
         "precipitation"
@@ -262,7 +216,7 @@
       "openAlexUrl": "https://openalex.org/W7244838190",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 66,
+      "score": 64,
       "matchedKeywords": [
         "monsoon",
         "tibetan plateau",
@@ -287,13 +241,62 @@
       "openAlexUrl": "https://openalex.org/W7250264950",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 65,
+      "score": 64,
       "matchedKeywords": [
         "antarctic",
         "southern annular mode"
       ],
       "whyRelevantZh": "归入“极地气候”：标题或摘要命中 antarctic、southern annular mode、climate、temperature、radiation，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Antarctica has also experienced several exceptional warming events in recent decades. Changes in Surface air temperature (SAT) variability can alter the frequency and magnitude of temperature extremes. Yet, long-term changes in Antarctic SAT variability remain poorly understood. Here, we investigate trends in Antarctic SAT interannual variability during 1958–2025 using an observation-constrained SAT reconstruction (RECON) and compare the results with the ERA5 reanalysis. We quantify interannual variability as wavelet power integrated over the 2–9-year period band, enabling long-term trends to be estimated directly at each grid point without relying on a moving-windows. RECON reveals pronounced seasonal and regional differences in trends in SAT interannual variance. Changes in the variability of major climate modes, including the Southern Annular Mode (SAM), Pacific–South American Pattern (PSA), North Tropical Atlantic (NTA) index, and Zonal Wave 3 (ZW3), are significantly associated with SAT variance trends across distinct regions and seasons. Although the magnitude and spatial distribution of trends differ between RECON and ERA5, both datasets show broadly consistent large-scale features. In ERA5, trends in the interannual variance of downward longwave radiation show substantial spatial correspondence with SAT variance trends, suggesting an important role for surface longwave radiation in modulating Antarctic SAT variability. These results demonstrate that Antarctic SAT variability has evolved heterogeneously across regions and seasons and cannot be inferred from changes in mean SAT alone. The results provide new insights into the evolving characteristics of Antarctic temperature variability and the large-scale climate and surface processes that may drive these changes."
+    },
+    {
+      "id": "W7250242962",
+      "title": "Contrasting responses of terrestrial water storage to ENSO across East Asian river basins",
+      "authors": [
+        "Jae‐Hong Moon",
+        "Juhye Kang",
+        "Taekyun Kim",
+        "Hyeonsoo Cha",
+        "Daehyuk Kim"
+      ],
+      "journal": "Scientific Reports",
+      "publicationDate": "2026-12-10",
+      "doi": "https://doi.org/10.1038/s41598-026-83741-7",
+      "openAlexUrl": "https://openalex.org/W7250242962",
+      "topic": "east-asia",
+      "topicLabel": "东亚气候",
+      "score": 61,
+      "matchedKeywords": [
+        "east asia",
+        "teleconnection"
+      ],
+      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 east asia、climate、teleconnection、drought，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Terrestrial water storage (TWS) is foundational for resilient water resource management and infrastructure planning in East Asia, a region highly vulnerable to the El Niño Southern Oscillation (ENSO)-driven extremes. This study investigated the responses of East Asian TWS to ENSO events by analyzing TWS reconstruction and reanalysis datasets spanning 1979 to 2023. As ENSO intensifies, East Asia exhibits a distinct latitudinal dipole: El Niño (La Niña) promotes progressive TWS depletion (increases) in northern river basins and gains in southern basins. The latitudinal contrast is primarily governed by ENSO teleconnection to East Asia that systematically leads to moisture flux convergence or divergence in southern regions. A TWS-based drought index further reveals that northern basins were highly likely to transition toward drought (flood) conditions during El Niño (La Niña). Conversely, southern basins show an opposing wet (dry) response; however, unlike the consistent patterns in northern basins, this behavior is notably more asymmetric across ENSO phases, with weaker spatial and temporal responses during La Niña. Furthermore, TWS variability regulates river discharge and sea surface salinity to bridge the terrestrial-oceanic connection. Our findings highlight the implications of ENSO-induced TWS variability on climatic disaster, water availability, and oceanic environments in a warming climate."
+    },
+    {
+      "id": "W7250370839",
+      "title": "Potential Distribution Patterns of the Chinese Ornamental and Medicinal Plant Eomecon chionantha Hance Driven by Climate Change and Human Activities",
+      "authors": [
+        "Huang Bin",
+        "Heng Jiang",
+        "Ziyi WANG",
+        "Haiyu Gong",
+        "Lin Lei",
+        "Peng Hui Yang",
+        "Ting Chen"
+      ],
+      "journal": "Biology",
+      "publicationDate": "2026-12-11",
+      "doi": "https://doi.org/10.3390/biology15242319",
+      "openAlexUrl": "https://openalex.org/W7250370839",
+      "topic": "east-asia",
+      "topicLabel": "东亚气候",
+      "score": 58,
+      "matchedKeywords": [
+        "precipitation"
+      ],
+      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 precipitation、climate、temperature，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Eomecon chionantha Hance is a medicinal and ornamental species endemic to China, whose wild populations are subjected to combined stress from climate warming and anthropogenic disturbance. Using 248 spatially rarefied occurrence records and 56 environmental predictors, a consensus ensemble model integrating optimized MaxEnt with GBM, MARS and GLM—selected under strict thresholds (AUC ≥ 0.90, TSS ≥ 0.70 and Kappa ≥ 0.70)—was applied to project habitat suitability and centroid shifts for the 2050s and later windows (2070s for CanESM5 and MPI-ESM1-2-HR; 2090s for BCC-CSM2-MR) under three CMIP6 models and four SSPs. The ensemble performed well (AUC = 0.976, TSS = 0.879, Kappa = 0.882). Minimum temperature of the coldest month, mean diurnal temperature range, subsoil pH, precipitation of the coldest quarter and human-pressure variables primarily governed its distribution. Current suitable habitat totals 163.67 × 104 km2, including 51.53 × 104 km2 highly suitable. Total suitable habitat is projected to expand under all scenarios, but SSP585 projections diverged: CanESM5 and MPI-ESM1-2-HR projected contraction from the 2050s to 2070s, whereas BCC-CSM2-MR projected a 2090s rebound; core habitat contracted inland. These projections assume fixed baseline human pressure and thus represent climate-driven shifts. The centroid of the predicted suitable area migrates westward–northwestward, with a maximum baseline-to-2050s shift of 850.30 km under CanESM5 (SSP126; 568.99–752.88 km under BCC-CSM2-MR). The Hunan–Guizhou–Chongqing–eastern Sichuan–western Jiangxi core zone and the Sichuan–Chongqing–Guizhou junction are candidates for field assessment, not confirmed conservation destinations, requiring verification of dispersal, land use and genetic provenance. This provides a reference for conserving this subtropical Papaveraceae species."
     }
   ]
 }

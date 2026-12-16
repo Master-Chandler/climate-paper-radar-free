@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:44:27.191Z",
+  "generatedAt": "2026-12-16T11:51:15.546Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -30,7 +30,7 @@
       "openAlexUrl": "https://openalex.org/W7250277737",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 78,
+      "score": 77,
       "matchedKeywords": [
         "deep learning",
         "explainable",
@@ -51,7 +51,7 @@
       "openAlexUrl": "https://openalex.org/W7250264477",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 78,
+      "score": 77,
       "matchedKeywords": [
         "explainable",
         "shap",
@@ -72,7 +72,7 @@
       "openAlexUrl": "https://openalex.org/W7247564484",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 78,
+      "score": 77,
       "matchedKeywords": [
         "machine learning",
         "explainable",
@@ -96,7 +96,7 @@
       "openAlexUrl": "https://openalex.org/W7250362665",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 77,
+      "score": 76,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -105,6 +105,29 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、atmospher、monsoon，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "The Asian “wet‐east, dry‐west” climate pattern profoundly affects regional hydroclimate and ecosystems. However, the processes of the late Miocene Asian hydroclimatic reorganization and the relative roles of atmospheric CO 2 decline and topography uplift remain debated. By integrating proxy data and climate simulations, our results suggested two stages of late Miocene Asian hydroclimatic transition driven asynchronously from atmospheric CO 2 to topography. During ∼14–10 Ma, atmospheric CO 2 decline induced widespread aridification across East and Central Asia, whereas during ∼10–6 Ma, topographic uplift enhanced East Asian monsoon precipitation but intensified Central Asian aridity, thereby strengthening the hydroclimatic contrast. Moreover, further proxy‐constrained northern Tibetan Plateau uplift improved model–data agreement, supporting the plausibility of Late Miocene Asian hydroclimatic reorganization."
+    },
+    {
+      "id": "W7252397703",
+      "title": "Seasonal heat storage, evaporation and CO 2 exchange of a deep monsoon reservoir observed by the eddy covariance method",
+      "authors": [
+        "Jinkyu Hong",
+        "Keunmin Lee",
+        "Je‐Woo Hong",
+        "Sungsoo Jo"
+      ],
+      "journal": "Preprint / Unknown source",
+      "publicationDate": "2026-12-15",
+      "doi": "https://doi.org/10.5194/egusphere-2026-7534",
+      "openAlexUrl": "https://openalex.org/W7252397703",
+      "topic": "east-asia",
+      "topicLabel": "东亚气候",
+      "score": 73,
+      "matchedKeywords": [
+        "east asia",
+        "monsoon"
+      ],
+      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 east asia、monsoon、atmospher、temperature、radiation，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Reservoirs differ from land surfaces and natural lakes in how they exchange heat, water and carbon with the atmosphere. Year-round direct flux measurements over deep reservoirs in monsoon Asia remain scarce. Using a year of buoy eddy-covariance measurements over Yongdam Reservoir, Korea, we examined how stratification and heat storage control the exchange of sensible heat (H), latent heat (LE) and CO2 (Fc) in a deep reservoir influenced by the East Asian monsoon. LE dominated the turbulent heat loss, with an annual evaporation of 1014 ± 4 mm. H (773 ± 4 MJ m−2 yr−1) was concentrated in November–January, when the water was on average 6.4 K warmer than the air. Five cold-air outbreaks accounted for 22 % of the November–February H during only 12.5 % of that period. Heat storage accounted for much of the seasonal imbalance between net radiation and the turbulent fluxes. In July–September, however, the upper water column gained more heat than could be explained by the surface energy balance, and the excess was equivalent to 21 % of the annual net radiation. This excess coincided with monsoon inflow and warming of the metalimnion, suggesting lateral heat transport not captured by the surface energy balance. Fc changed from uptake under strong stratification in August (−6.8 g C m−2) to emission during mixed-layer deepening in October–November (16.6 g C m−2). With the default inputs of analyzer time response and sensor separation, the spectral correction overestimated the high-frequency loss of the CO₂ signal and produced an apparent December–February uptake of −26.4 g C m⁻². We therefore fitted the transfer function to the ratio of the measured H₂O and sonic-temperature cospectra; with this in situ correction, the December–February flux was near neutral (−0.5 g C m⁻²). With this correction, the reservoir was a weak CO2 source of 16 ± 3 g C m−2 yr−1. Compared with other lakes and reservoirs, Yongdam evaporated nearly as much as subtropical water bodies and had a higher Bowen ratio (0.31) than the temperate and subtropical sites considered here. These findings highlight the role of the winter monsoon in the heat and water budgets of deep reservoirs in East Asia. They also show that estimates of winter CO2 fluxes from open-path analyzers over ice-free water depend critically on the spectral correction, which should be verified with in situ cospectra."
     },
     {
       "id": "W7250732868",
@@ -122,7 +145,7 @@
       "openAlexUrl": "https://openalex.org/W7250732868",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 74,
+      "score": 73,
       "matchedKeywords": [
         "yangtze",
         "tibetan plateau",
@@ -130,6 +153,32 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、temperature、circulation，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Compound low‐solar‐radiation and low‐wind events, hereafter referred to as wind–solar droughts, pose a growing threat to renewable energy reliability, yet their dynamical drivers remain poorly understood. Here we develop a multi‐variable density‐based clustering framework to objectively identify spatiotemporally coherent wind–solar drought events across China during boreal summer. Rather than relying on threshold‐based event definitions, our method preserves event continuity while capturing the joint variability of wind and solar radiation anomalies. We identify three physically distinct dynamical regimes governing summer wind–solar drought events. Over the northern Tibetan Plateau, anomalous southerlies interacting with strong climatological meridional temperature gradients generate intense warm advection and thermally driven ascent, enhancing cloud cover and suppressing solar radiation. Along the Taihang Mountains, orographic lifting and lee‐side thermodynamic modification lower the dynamical threshold for ascent, enabling even moderate easterly anomalies to trigger compound events. Over the Yangtze River Basin, interactions between monsoonal moisture transport and anomalous temperature gradients produce ascent reinforced by latent heat release, forming a positive thermodynamic feedback that sustains widespread radiation deficits. Across all regimes, temperature advection emerges as the dominant forcing of vertical motion, although its origin differs regionally. These findings reveal that compound wind–solar droughts are dynamically heterogeneous and strongly conditioned by background circulation and topography. Translating these meteorological anomalies into estimated generation responses further shows substantial renewable generation deficits, with the strongest relative compound losses over the Yangtze River Basin and enhanced wind‐power vulnerability under prospective capacity expansion. Our results provide a physical framework for understanding compound renewable energy droughts in a warming climate."
+    },
+    {
+      "id": "W7251643993",
+      "title": "Monitoring Delottococcus aberiae Outbreak Risk in Citrus Orchards Using Sentinel-2 and Machine Learning",
+      "authors": [
+        "Andreu Guillem-Valls",
+        "Belen Franch",
+        "Cesar José Guerrero Benavent",
+        "Fàtima Della-Bellver",
+        "Sandra Vacas",
+        "Vicente Navarro‐Llopis",
+        "Aitor Gavara"
+      ],
+      "journal": "Remote Sensing",
+      "publicationDate": "2026-12-12",
+      "doi": "https://doi.org/10.3390/rs18244294",
+      "openAlexUrl": "https://openalex.org/W7251643993",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 67,
+      "matchedKeywords": [
+        "machine learning",
+        "shap"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、shap、temperature，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "In recent years, the invasive mealybug Delottococcus aberiae has become a major agricultural pest causing severe economic damage on the west coast of the Mediterranean basin. By inducing severe fruit deformation and developmental stunting, this species causes substantial commercial yield losses. Thus, timely information on Delottococcus aberiae populations is needed to support surveillance and agricultural management in Mediterranean citrus orchards. This study evaluates whether multitemporal Sentinel-2 surface reflectances and ERA5-Land temperature variables can forecast monthly male-capture and infer pest risk categories. In addition, satellite–target–sun configuration affects satellite data, particularly in heterogeneous agricultural environments, such as orchard fields. We examined how orchard row orientation influenced reflectance sensitivity to solar geometry and whether the High-Resolution Adjusted BRDF Algorithm (HABA) reduced this sensitivity. The dataset comprised 75 citrus plots (167.04 ha) in the Region of València, Spain, monitored from 2020 to 2023. Visible, near-infrared, short-wave infrared (SWIR), NDVI, and 2 m air-temperature features were summarized monthly as absolute values and month-to-month differences. Models were trained with Random Forest, XGBoost, and support vector machine (SVM) under leave-one-year-out (LOYO) validation for forecasts issued from May to August and targeting subsequent months. HABA processing produced nadir BRDF-adjusted reflectance (NBAR), reducing angularly induced seasonal variability in the orchard time series. Random Forest achieved affected class recall of 0.978 for the June-to-August forecast and 0.989 for the July-to-August forecast. The latter achieved an affected class F1-score of 0.962 and overall accuracy of 0.930. Across all classifiers and forecast periods, temperature accounted for 60.5% of pooled absolute SHAP attribution. SWIR accounted for 18.4%, followed by visible reflectance (10.0%), narrow near-infrared reflectance (6.9%) and NDVI (4.2%). Monthly values contributed more than month-to-month differences (63.5% versus 36.5%). These results support the use of normalized satellite and temperature time series to flag elevated late-summer captures for field surveillance, although frequent false alerts limit their capacity to reduce orchard inspections."
     },
     {
       "id": "W7250361809",
@@ -146,7 +195,7 @@
       "openAlexUrl": "https://openalex.org/W7250361809",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 68,
+      "score": 67,
       "matchedKeywords": [
         "machine learning",
         "precipitation"
@@ -169,7 +218,7 @@
       "openAlexUrl": "https://openalex.org/W7250225453",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 68,
+      "score": 67,
       "matchedKeywords": [
         "shap",
         "monsoon",
@@ -192,7 +241,7 @@
       "openAlexUrl": "https://openalex.org/W7250141242",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 65,
+      "score": 64,
       "matchedKeywords": [
         "deep learning",
         "precipitation"
@@ -201,29 +250,23 @@
       "abstractEn": "This study evaluated precipitation products for the analysis of historical (1983–2024) rainfall variability in Northern, Western, Eastern and Southern Africa regions and for the derivation of the corresponding historical Standardized Precipitation Index computed for 12 months (SPI-12). Satellite and reanalysis precipitation datasets (CHIRPS, TAMSAT, ERA5, AgERA5 and MERRA-2) were evaluated against gauge measured rainfall from Global Historical Climatology Network-Monthly (GHCNM), with CHIRPS providing the highest overall agreement with gauge measurements at regional scales. Using the Mann-Kendall test, the historical trends in the SPI-12 drought characteristics were evaluated with the results revealing weak long-term trends, however depicting significant seasonal and regional variability. Southern Africa was determined as the most drought-prone region with the highest probability of drought (18.46%) and severe drought events (6.69%); followed by Eastern Africa (14.20% and 3.04%), Northern Africa (13.39% and 1.42%) and Western Africa (16.23% and 2.84%). For the bi-decadal (2025–2045) forecasting of SPI-12, deep learning models, including Temporal Convolutional Networks (TCN), Temporal Fusion Transformer (TFT), and Neural Basis Expansion Analysis for Time Series Forecasting (N-BEATS), were developed using large-scale climate oscillation indices (Dipole Mode Index, North Atlantic Oscillation, and Niño 3.4), meteorological variables (humidity, temperature, wind speed, soil moisture, and surface pressure), and vegetation dynamics (NDVI), with XGBoost serving as the baseline model. For all the African regions, N-BEATS outperformed the other models in representing the seasonal rainfall patterns, rainfall extremes and the interannual SPI drought dynamics. The 2025–2045 SPI forecasts with future climate (precipitation, near-surface wind speed, relative humidity, and mean near-surface air temperature) projections from CMIP6-SSP245 as forecasting exogenous conditioning variables reveal that region-specific drought episodes are projected to persist, with Northern Africa experiencing occasional short-lived moderate droughts during the late 2020s and around 2040, Western Africa exhibiting intermittent drought episodes around the early 2030s and early 2040s, and Southern Africa remaining the most drought-vulnerable region with recurrent moderate drought episodes centred on the early 2030s and early 2040s. In contrast, Eastern Africa is projected to remain predominantly near normal, with only minor SPI fluctuations that rarely reach the moderate drought threshold. These findings demonstrate that future African droughts are expected to remain predominantly regional rather than continental in extent and provide a basis for improving drought early-warning systems, climate adaptation strategies, and sustainable water-resource management across the continent."
     },
     {
-      "id": "W7244838190",
-      "title": "Characterizing Non‐linear Land Surface Temperature Changes and Physical Mechanisms Across the Tibetan Plateau Based on Satellite Observations",
+      "id": "W7251739079",
+      "title": "BOUNDARY Ω v10 — Universal Water Continuity, Women and Children's Rights, Disaster Protection, Environmental Governance and Recursive Closure of Closures",
       "authors": [
-        "Yuting Qi",
-        "Lei Zhong",
-        "Yaoming Ma",
-        "Zixin Wang",
-        "Jie Liu"
+        "Noelia Sanchez"
       ],
-      "journal": "Journal of Geophysical Research Atmospheres",
-      "publicationDate": "2026-12-05",
-      "doi": "https://doi.org/10.1029/2026jd047210",
-      "openAlexUrl": "https://openalex.org/W7244838190",
-      "topic": "tibetan-plateau",
-      "topicLabel": "青藏高原",
-      "score": 64,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publicationDate": "2026-12-14",
+      "doi": "https://doi.org/10.5281/zenodo.25173669",
+      "openAlexUrl": "https://openalex.org/W7251739079",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 63,
       "matchedKeywords": [
-        "monsoon",
-        "tibetan plateau",
-        "plateau"
+        "artificial intelligence"
       ],
-      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、monsoon、temperature、snow，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Long‐term land surface temperature (LST) changes over the Tibetan Plateau (TP) are spatially heterogeneous, but the temporal structure of these changes has been less systematically examined. In this study, we investigated LST dynamics across the TP using MODIS LST records and the BEAST (Bayesian Estimator of Abrupt change, Seasonal change, and Trend) algorithm. The results show that linear warming was the dominant mode, covering 87.5% of the plateau, mainly in the monsoon‐dominated central and eastern regions, with a mean warming rate of +0.40 K/decade. By contrast, non‐linear LST regimes covered 12.2% of the TP and were concentrated in the Western Himalayas, the Qiangtang Plateau, and the Qaidam Basin. These regimes involved breakpoint‐related trend transitions, including warming acceleration, warming slowdown, and trend reversal. Their concentration in cryospheric, frozen‐ground, and hyper‐arid environments suggests that LST trajectories may be modulated by distinct land‐surface buffering and amplification processes. In the Western Himalayas, snow–ice phase changes and latent heat consumption partly buffer surface warming. Over the Qiangtang Plateau, freeze–thaw processes and permafrost‐related soil moisture changes may enhance latent heat flux and contribute to localized warming slowdowns. In the hyper‐arid Qaidam Basin, accelerated warming is consistent with limited evaporative buffering and stronger sensible heat dominance. These findings suggest that localized non‐linear LST trajectories may provide observational evidence of weakening land‐surface buffering capacity, with implications for future surface warming in cryospheric and frozen‐ground regions."
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 artificial intelligence、climate、weather，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "BOUNDARY Ω v10 constitutes a cumulative interdisciplinary consolidation of the Recoverability-Constrained Systems (RCS) and Continuity Science research programme, integrating foundational mathematics, constitutional governance, water security, environmental protection, women's and children's rights, disaster risk management, artificial intelligence, infrastructure continuity and recursive recoverability. The architecture encompasses foundational primitives, axioms, invariants, constitutional articles, operative clauses, legal interfaces, operational standards, conceptual completeness, adversarial verification, evidence preservation, accountability, restoration, succession and recursive closure of closures. Its scope includes water in its physical forms and ecological systems; oceans, rivers, reservoirs, dams, drainage, groundwater, sanitation, contamination, climate adaptation, weather-related risks, catastrophe prevention, early-warning systems, evacuation, emergency healthcare, humanitarian protection and equitable access to essential resources. The publication incorporates protections for women, children, vulnerable populations and future generations, including bodily autonomy, consent, dignity, equality, financial independence, safeguarding, education, healthcare and access to justice. It also includes an attributed author testimony concerning suspected unequal access to weather-control technologies and an international request for independent investigation, transparency, evidence preservation, lawful corrective action and scientifically feasible environmental restoration. The testimony is distinguished from independently verified scientific findings. The consolidated architecture applies recoverability-constrained admissibility to human, biological, ecological, technological, financial, governmental and future-developed systems, including the governance and verification mechanisms themselves. Its supreme objective is the preservation of existence, life, dignity, autonomy, peace, ecological integrity and recoverable future possibilities through every materially consequential transformation. Terminal closure is defined relative to distinguishable conditions, available evidence and the declared operational scope. Materially relevant new evidence requires reopening. This publication constitutes a research synthesis, proposed constitutional instrument and operational governance architecture. It does not independently establish legal adoption, empirical validation or absolute completeness. Foundational architecture: Zero-Distinction Boundary. Author: Noelia Sofía Sánchez. Organisation: Interval Studio Ltd. Research programme: Recoverability-Constrained Systems / Continuity Science. Edition: BOUNDARY Ω v10.Publication year: 2026."
     },
     {
       "id": "W7250264950",
@@ -241,62 +284,13 @@
       "openAlexUrl": "https://openalex.org/W7250264950",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 64,
+      "score": 63,
       "matchedKeywords": [
         "antarctic",
         "southern annular mode"
       ],
       "whyRelevantZh": "归入“极地气候”：标题或摘要命中 antarctic、southern annular mode、climate、temperature、radiation，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Antarctica has also experienced several exceptional warming events in recent decades. Changes in Surface air temperature (SAT) variability can alter the frequency and magnitude of temperature extremes. Yet, long-term changes in Antarctic SAT variability remain poorly understood. Here, we investigate trends in Antarctic SAT interannual variability during 1958–2025 using an observation-constrained SAT reconstruction (RECON) and compare the results with the ERA5 reanalysis. We quantify interannual variability as wavelet power integrated over the 2–9-year period band, enabling long-term trends to be estimated directly at each grid point without relying on a moving-windows. RECON reveals pronounced seasonal and regional differences in trends in SAT interannual variance. Changes in the variability of major climate modes, including the Southern Annular Mode (SAM), Pacific–South American Pattern (PSA), North Tropical Atlantic (NTA) index, and Zonal Wave 3 (ZW3), are significantly associated with SAT variance trends across distinct regions and seasons. Although the magnitude and spatial distribution of trends differ between RECON and ERA5, both datasets show broadly consistent large-scale features. In ERA5, trends in the interannual variance of downward longwave radiation show substantial spatial correspondence with SAT variance trends, suggesting an important role for surface longwave radiation in modulating Antarctic SAT variability. These results demonstrate that Antarctic SAT variability has evolved heterogeneously across regions and seasons and cannot be inferred from changes in mean SAT alone. The results provide new insights into the evolving characteristics of Antarctic temperature variability and the large-scale climate and surface processes that may drive these changes."
-    },
-    {
-      "id": "W7250242962",
-      "title": "Contrasting responses of terrestrial water storage to ENSO across East Asian river basins",
-      "authors": [
-        "Jae‐Hong Moon",
-        "Juhye Kang",
-        "Taekyun Kim",
-        "Hyeonsoo Cha",
-        "Daehyuk Kim"
-      ],
-      "journal": "Scientific Reports",
-      "publicationDate": "2026-12-10",
-      "doi": "https://doi.org/10.1038/s41598-026-83741-7",
-      "openAlexUrl": "https://openalex.org/W7250242962",
-      "topic": "east-asia",
-      "topicLabel": "东亚气候",
-      "score": 61,
-      "matchedKeywords": [
-        "east asia",
-        "teleconnection"
-      ],
-      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 east asia、climate、teleconnection、drought，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Terrestrial water storage (TWS) is foundational for resilient water resource management and infrastructure planning in East Asia, a region highly vulnerable to the El Niño Southern Oscillation (ENSO)-driven extremes. This study investigated the responses of East Asian TWS to ENSO events by analyzing TWS reconstruction and reanalysis datasets spanning 1979 to 2023. As ENSO intensifies, East Asia exhibits a distinct latitudinal dipole: El Niño (La Niña) promotes progressive TWS depletion (increases) in northern river basins and gains in southern basins. The latitudinal contrast is primarily governed by ENSO teleconnection to East Asia that systematically leads to moisture flux convergence or divergence in southern regions. A TWS-based drought index further reveals that northern basins were highly likely to transition toward drought (flood) conditions during El Niño (La Niña). Conversely, southern basins show an opposing wet (dry) response; however, unlike the consistent patterns in northern basins, this behavior is notably more asymmetric across ENSO phases, with weaker spatial and temporal responses during La Niña. Furthermore, TWS variability regulates river discharge and sea surface salinity to bridge the terrestrial-oceanic connection. Our findings highlight the implications of ENSO-induced TWS variability on climatic disaster, water availability, and oceanic environments in a warming climate."
-    },
-    {
-      "id": "W7250370839",
-      "title": "Potential Distribution Patterns of the Chinese Ornamental and Medicinal Plant Eomecon chionantha Hance Driven by Climate Change and Human Activities",
-      "authors": [
-        "Huang Bin",
-        "Heng Jiang",
-        "Ziyi WANG",
-        "Haiyu Gong",
-        "Lin Lei",
-        "Peng Hui Yang",
-        "Ting Chen"
-      ],
-      "journal": "Biology",
-      "publicationDate": "2026-12-11",
-      "doi": "https://doi.org/10.3390/biology15242319",
-      "openAlexUrl": "https://openalex.org/W7250370839",
-      "topic": "east-asia",
-      "topicLabel": "东亚气候",
-      "score": 58,
-      "matchedKeywords": [
-        "precipitation"
-      ],
-      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 precipitation、climate、temperature，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Eomecon chionantha Hance is a medicinal and ornamental species endemic to China, whose wild populations are subjected to combined stress from climate warming and anthropogenic disturbance. Using 248 spatially rarefied occurrence records and 56 environmental predictors, a consensus ensemble model integrating optimized MaxEnt with GBM, MARS and GLM—selected under strict thresholds (AUC ≥ 0.90, TSS ≥ 0.70 and Kappa ≥ 0.70)—was applied to project habitat suitability and centroid shifts for the 2050s and later windows (2070s for CanESM5 and MPI-ESM1-2-HR; 2090s for BCC-CSM2-MR) under three CMIP6 models and four SSPs. The ensemble performed well (AUC = 0.976, TSS = 0.879, Kappa = 0.882). Minimum temperature of the coldest month, mean diurnal temperature range, subsoil pH, precipitation of the coldest quarter and human-pressure variables primarily governed its distribution. Current suitable habitat totals 163.67 × 104 km2, including 51.53 × 104 km2 highly suitable. Total suitable habitat is projected to expand under all scenarios, but SSP585 projections diverged: CanESM5 and MPI-ESM1-2-HR projected contraction from the 2050s to 2070s, whereas BCC-CSM2-MR projected a 2090s rebound; core habitat contracted inland. These projections assume fixed baseline human pressure and thus represent climate-driven shifts. The centroid of the predicted suitable area migrates westward–northwestward, with a maximum baseline-to-2050s shift of 850.30 km under CanESM5 (SSP126; 568.99–752.88 km under BCC-CSM2-MR). The Hunan–Guizhou–Chongqing–eastern Sichuan–western Jiangxi core zone and the Sichuan–Chongqing–Guizhou junction are candidates for field assessment, not confirmed conservation destinations, requiring verification of dispersal, land use and genetic provenance. This provides a reference for conserving this subtropical Papaveraceae species."
     }
   ]
 }

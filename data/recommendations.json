@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:51:15.546Z",
+  "generatedAt": "2026-12-17T06:20:40.736Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -12,34 +12,6 @@
   },
   "papers": [
     {
-      "id": "W7250277737",
-      "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
-      "authors": [
-        "Philine Lou Bommer",
-        "Marlene Kretschmer",
-        "Anna Hedström",
-        "Emma Kasteleyn",
-        "Ana Lučić",
-        "Fiona R. Spuler",
-        "Fanny Lehmann",
-        "Marina Höhne"
-      ],
-      "journal": "arXiv",
-      "publicationDate": "2026-12-10",
-      "doi": "https://doi.org/10.48550/arxiv.2612.16160",
-      "openAlexUrl": "https://openalex.org/W7250277737",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 77,
-      "matchedKeywords": [
-        "deep learning",
-        "explainable",
-        "teleconnection"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、explainable、climate、weather、teleconnection，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing, but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora, followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering, alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical response to interventions in the El~Niño-Southern Oscillation (ENSO) activations, and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive steering both intensifies and reverses predicted El~Niño and La~Niña phases across all studied events, eliciting canonical teleconnection patterns that validate Aurora's learned dynamics. For TC maximum sustained winds, Probe-LoRA reduces mean wind speed error by $24\\%$ pooled and up to $35\\%$ in individual basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions, it does not maintain physical consistency across forecast variables. To support broader use and further research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit for Intelligent Climate (MISTIC)."
-    },
-    {
       "id": "W7250264477",
       "title": "Meteorological Influence Functions (MIF–MIF²) for Explainable Air Quality Index Forecasting Over Kolkata, India: Horizon-Specific Evaluation and a Forecasting Prototype",
       "authors": [
@@ -51,7 +23,7 @@
       "openAlexUrl": "https://openalex.org/W7250264477",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 77,
+      "score": 76,
       "matchedKeywords": [
         "explainable",
         "shap",
@@ -72,7 +44,7 @@
       "openAlexUrl": "https://openalex.org/W7247564484",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 77,
+      "score": 76,
       "matchedKeywords": [
         "machine learning",
         "explainable",
@@ -81,6 +53,34 @@
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、explainable、climate、monsoon、precipitation，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "The El Niño–Southern Oscillation (ENSO) is a primary driver of global interannual climate variability, yet its precipitation impacts vary substantially across regions, seasons, and individual events. Relying on broad, basin-wide ENSO phase labels limits the utility of seasonal climate outlooks for local risk governance. This Perspective introduces a four-layer global-to-regional climate information framework—encompassing transparent ENSO characterisation (integrating the Relative Oceanic Niño Index alongside traditional indices), multi-dataset observed precipitation diagnostics, statistical sensitivity attribution, and validated explainable machine learning—to support climate-resilience decisions. Using India’s June–September southwest monsoon as a benchmark case study, the framework establishes rigorous methodological safeguards against temporal leakage, index non-stationarity, and over-interpretation of feature attribution."
+    },
+    {
+      "id": "W7250277737",
+      "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
+      "authors": [
+        "Philine Lou Bommer",
+        "Marlene Kretschmer",
+        "Anna Hedström",
+        "Emma Kasteleyn",
+        "Ana Lučić",
+        "Fiona R. Spuler",
+        "Fanny Lehmann",
+        "Marina Höhne"
+      ],
+      "journal": "arXiv",
+      "publicationDate": "2026-12-10",
+      "doi": "https://doi.org/10.48550/arxiv.2612.16160",
+      "openAlexUrl": "https://openalex.org/W7250277737",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 75,
+      "matchedKeywords": [
+        "deep learning",
+        "explainable",
+        "teleconnection"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、explainable、climate、weather、teleconnection，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing, but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora, followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering, alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical response to interventions in the El~Niño-Southern Oscillation (ENSO) activations, and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive steering both intensifies and reverses predicted El~Niño and La~Niña phases across all studied events, eliciting canonical teleconnection patterns that validate Aurora's learned dynamics. For TC maximum sustained winds, Probe-LoRA reduces mean wind speed error by $24\\%$ pooled and up to $35\\%$ in individual basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions, it does not maintain physical consistency across forecast variables. To support broader use and further research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit for Intelligent Climate (MISTIC)."
     },
     {
       "id": "W7250362665",
@@ -96,7 +96,7 @@
       "openAlexUrl": "https://openalex.org/W7250362665",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 76,
+      "score": 75,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -121,7 +121,7 @@
       "openAlexUrl": "https://openalex.org/W7252397703",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 73,
+      "score": 72,
       "matchedKeywords": [
         "east asia",
         "monsoon"
@@ -145,7 +145,7 @@
       "openAlexUrl": "https://openalex.org/W7250732868",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 73,
+      "score": 72,
       "matchedKeywords": [
         "yangtze",
         "tibetan plateau",
@@ -172,7 +172,7 @@
       "openAlexUrl": "https://openalex.org/W7251643993",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 67,
+      "score": 66,
       "matchedKeywords": [
         "machine learning",
         "shap"
@@ -195,7 +195,7 @@
       "openAlexUrl": "https://openalex.org/W7250361809",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 67,
+      "score": 66,
       "matchedKeywords": [
         "machine learning",
         "precipitation"
@@ -218,7 +218,7 @@
       "openAlexUrl": "https://openalex.org/W7250225453",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 67,
+      "score": 65,
       "matchedKeywords": [
         "shap",
         "monsoon",
@@ -241,32 +241,13 @@
       "openAlexUrl": "https://openalex.org/W7250141242",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 64,
+      "score": 63,
       "matchedKeywords": [
         "deep learning",
         "precipitation"
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、climate、precipitation、temperature、drought，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "This study evaluated precipitation products for the analysis of historical (1983–2024) rainfall variability in Northern, Western, Eastern and Southern Africa regions and for the derivation of the corresponding historical Standardized Precipitation Index computed for 12 months (SPI-12). Satellite and reanalysis precipitation datasets (CHIRPS, TAMSAT, ERA5, AgERA5 and MERRA-2) were evaluated against gauge measured rainfall from Global Historical Climatology Network-Monthly (GHCNM), with CHIRPS providing the highest overall agreement with gauge measurements at regional scales. Using the Mann-Kendall test, the historical trends in the SPI-12 drought characteristics were evaluated with the results revealing weak long-term trends, however depicting significant seasonal and regional variability. Southern Africa was determined as the most drought-prone region with the highest probability of drought (18.46%) and severe drought events (6.69%); followed by Eastern Africa (14.20% and 3.04%), Northern Africa (13.39% and 1.42%) and Western Africa (16.23% and 2.84%). For the bi-decadal (2025–2045) forecasting of SPI-12, deep learning models, including Temporal Convolutional Networks (TCN), Temporal Fusion Transformer (TFT), and Neural Basis Expansion Analysis for Time Series Forecasting (N-BEATS), were developed using large-scale climate oscillation indices (Dipole Mode Index, North Atlantic Oscillation, and Niño 3.4), meteorological variables (humidity, temperature, wind speed, soil moisture, and surface pressure), and vegetation dynamics (NDVI), with XGBoost serving as the baseline model. For all the African regions, N-BEATS outperformed the other models in representing the seasonal rainfall patterns, rainfall extremes and the interannual SPI drought dynamics. The 2025–2045 SPI forecasts with future climate (precipitation, near-surface wind speed, relative humidity, and mean near-surface air temperature) projections from CMIP6-SSP245 as forecasting exogenous conditioning variables reveal that region-specific drought episodes are projected to persist, with Northern Africa experiencing occasional short-lived moderate droughts during the late 2020s and around 2040, Western Africa exhibiting intermittent drought episodes around the early 2030s and early 2040s, and Southern Africa remaining the most drought-vulnerable region with recurrent moderate drought episodes centred on the early 2030s and early 2040s. In contrast, Eastern Africa is projected to remain predominantly near normal, with only minor SPI fluctuations that rarely reach the moderate drought threshold. These findings demonstrate that future African droughts are expected to remain predominantly regional rather than continental in extent and provide a basis for improving drought early-warning systems, climate adaptation strategies, and sustainable water-resource management across the continent."
-    },
-    {
-      "id": "W7251739079",
-      "title": "BOUNDARY Ω v10 — Universal Water Continuity, Women and Children's Rights, Disaster Protection, Environmental Governance and Recursive Closure of Closures",
-      "authors": [
-        "Noelia Sanchez"
-      ],
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publicationDate": "2026-12-14",
-      "doi": "https://doi.org/10.5281/zenodo.25173669",
-      "openAlexUrl": "https://openalex.org/W7251739079",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 63,
-      "matchedKeywords": [
-        "artificial intelligence"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 artificial intelligence、climate、weather，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "BOUNDARY Ω v10 constitutes a cumulative interdisciplinary consolidation of the Recoverability-Constrained Systems (RCS) and Continuity Science research programme, integrating foundational mathematics, constitutional governance, water security, environmental protection, women's and children's rights, disaster risk management, artificial intelligence, infrastructure continuity and recursive recoverability. The architecture encompasses foundational primitives, axioms, invariants, constitutional articles, operative clauses, legal interfaces, operational standards, conceptual completeness, adversarial verification, evidence preservation, accountability, restoration, succession and recursive closure of closures. Its scope includes water in its physical forms and ecological systems; oceans, rivers, reservoirs, dams, drainage, groundwater, sanitation, contamination, climate adaptation, weather-related risks, catastrophe prevention, early-warning systems, evacuation, emergency healthcare, humanitarian protection and equitable access to essential resources. The publication incorporates protections for women, children, vulnerable populations and future generations, including bodily autonomy, consent, dignity, equality, financial independence, safeguarding, education, healthcare and access to justice. It also includes an attributed author testimony concerning suspected unequal access to weather-control technologies and an international request for independent investigation, transparency, evidence preservation, lawful corrective action and scientifically feasible environmental restoration. The testimony is distinguished from independently verified scientific findings. The consolidated architecture applies recoverability-constrained admissibility to human, biological, ecological, technological, financial, governmental and future-developed systems, including the governance and verification mechanisms themselves. Its supreme objective is the preservation of existence, life, dignity, autonomy, peace, ecological integrity and recoverable future possibilities through every materially consequential transformation. Terminal closure is defined relative to distinguishable conditions, available evidence and the declared operational scope. Materially relevant new evidence requires reopening. This publication constitutes a research synthesis, proposed constitutional instrument and operational governance architecture. It does not independently establish legal adoption, empirical validation or absolute completeness. Foundational architecture: Zero-Distinction Boundary. Author: Noelia Sofía Sánchez. Organisation: Interval Studio Ltd. Research programme: Recoverability-Constrained Systems / Continuity Science. Edition: BOUNDARY Ω v10.Publication year: 2026."
     },
     {
       "id": "W7250264950",
@@ -284,13 +265,32 @@
       "openAlexUrl": "https://openalex.org/W7250264950",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 63,
+      "score": 62,
       "matchedKeywords": [
         "antarctic",
         "southern annular mode"
       ],
       "whyRelevantZh": "归入“极地气候”：标题或摘要命中 antarctic、southern annular mode、climate、temperature、radiation，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Antarctica has also experienced several exceptional warming events in recent decades. Changes in Surface air temperature (SAT) variability can alter the frequency and magnitude of temperature extremes. Yet, long-term changes in Antarctic SAT variability remain poorly understood. Here, we investigate trends in Antarctic SAT interannual variability during 1958–2025 using an observation-constrained SAT reconstruction (RECON) and compare the results with the ERA5 reanalysis. We quantify interannual variability as wavelet power integrated over the 2–9-year period band, enabling long-term trends to be estimated directly at each grid point without relying on a moving-windows. RECON reveals pronounced seasonal and regional differences in trends in SAT interannual variance. Changes in the variability of major climate modes, including the Southern Annular Mode (SAM), Pacific–South American Pattern (PSA), North Tropical Atlantic (NTA) index, and Zonal Wave 3 (ZW3), are significantly associated with SAT variance trends across distinct regions and seasons. Although the magnitude and spatial distribution of trends differ between RECON and ERA5, both datasets show broadly consistent large-scale features. In ERA5, trends in the interannual variance of downward longwave radiation show substantial spatial correspondence with SAT variance trends, suggesting an important role for surface longwave radiation in modulating Antarctic SAT variability. These results demonstrate that Antarctic SAT variability has evolved heterogeneously across regions and seasons and cannot be inferred from changes in mean SAT alone. The results provide new insights into the evolving characteristics of Antarctic temperature variability and the large-scale climate and surface processes that may drive these changes."
+    },
+    {
+      "id": "W7251739079",
+      "title": "BOUNDARY Ω v10 — Universal Water Continuity, Women and Children's Rights, Disaster Protection, Environmental Governance and Recursive Closure of Closures",
+      "authors": [
+        "Noelia Sanchez"
+      ],
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publicationDate": "2026-12-14",
+      "doi": "https://doi.org/10.5281/zenodo.25173669",
+      "openAlexUrl": "https://openalex.org/W7251739079",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 61,
+      "matchedKeywords": [
+        "artificial intelligence"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 artificial intelligence、climate、weather，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "BOUNDARY Ω v10 constitutes a cumulative interdisciplinary consolidation of the Recoverability-Constrained Systems (RCS) and Continuity Science research programme, integrating foundational mathematics, constitutional governance, water security, environmental protection, women's and children's rights, disaster risk management, artificial intelligence, infrastructure continuity and recursive recoverability. The architecture encompasses foundational primitives, axioms, invariants, constitutional articles, operative clauses, legal interfaces, operational standards, conceptual completeness, adversarial verification, evidence preservation, accountability, restoration, succession and recursive closure of closures. Its scope includes water in its physical forms and ecological systems; oceans, rivers, reservoirs, dams, drainage, groundwater, sanitation, contamination, climate adaptation, weather-related risks, catastrophe prevention, early-warning systems, evacuation, emergency healthcare, humanitarian protection and equitable access to essential resources. The publication incorporates protections for women, children, vulnerable populations and future generations, including bodily autonomy, consent, dignity, equality, financial independence, safeguarding, education, healthcare and access to justice. It also includes an attributed author testimony concerning suspected unequal access to weather-control technologies and an international request for independent investigation, transparency, evidence preservation, lawful corrective action and scientifically feasible environmental restoration. The testimony is distinguished from independently verified scientific findings. The consolidated architecture applies recoverability-constrained admissibility to human, biological, ecological, technological, financial, governmental and future-developed systems, including the governance and verification mechanisms themselves. Its supreme objective is the preservation of existence, life, dignity, autonomy, peace, ecological integrity and recoverable future possibilities through every materially consequential transformation. Terminal closure is defined relative to distinguishable conditions, available evidence and the declared operational scope. Materially relevant new evidence requires reopening. This publication constitutes a research synthesis, proposed constitutional instrument and operational governance architecture. It does not independently establish legal adoption, empirical validation or absolute completeness. Foundational architecture: Zero-Distinction Boundary. Author: Noelia Sofía Sánchez. Organisation: Interval Studio Ltd. Research programme: Recoverability-Constrained Systems / Continuity Science. Edition: BOUNDARY Ω v10.Publication year: 2026."
     }
   ]
 }

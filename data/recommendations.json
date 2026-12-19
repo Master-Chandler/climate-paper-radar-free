@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:44:17.026Z",
+  "generatedAt": "2026-12-19T05:34:49.482Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -11,6 +11,33 @@
     ]
   },
   "papers": [
+    {
+      "id": "W7252596714",
+      "title": "From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models",
+      "authors": [
+        "Kexuan Zhang",
+        "Feini Huang",
+        "Paolo Frazzetto",
+        "Gustau Camps-Valls",
+        "Yang Tang",
+        "Juergen Kurths"
+      ],
+      "journal": "arXiv",
+      "publicationDate": "2026-12-15",
+      "doi": "https://doi.org/10.48550/arxiv.2612.24319",
+      "openAlexUrl": "https://openalex.org/W7252596714",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 79,
+      "matchedKeywords": [
+        "deep learning",
+        "tibetan plateau",
+        "plateau",
+        "teleconnection"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、climate、atmospher、teleconnection，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Climate teleconnections play a fundamental role even in shaping regional climate variability, yet identifying physically meaningful interactions between geographically distant regions remains a longstanding challenge. Conventional correlation-based approaches often overlook nonlinear and directional climate dependencies, whereas deep learning models provide a powerful alternative for learning complex spatiotemporal interactions from data. We propose ClimFlow, a graph-guided state-space framework that reformulates complementary physical graphs of geographic proximity and atmospheric moisture transport as topology-aware ordering policies for selective state-space models. Building upon a trained forecasting model, we further develop a directional counterfactual intervention framework to quantify directed regional influences and identify model-implied directional teleconnections. Experiments on 46 IPCC AR6 land regions demonstrate that ClimFlow consistently outperforms representative GNN- and Transformer-based forecasting baselines. Beyond forecasting, the proposed model-based counterfactual analysis recovers established teleconnection pathways linking the Amazon, Southern Africa, the Middle East, and the South Asia-Tibetan Plateau region, while revealing shared patterns of remote land-atmosphere feedback and potential cascading climate interactions. These findings highlight the potential of ClimFlow as a physically informed hypothesis-generation framework for exploring global climate interactions, bridging predictive modeling and scientific discovery."
+    },
     {
       "id": "W7252552441",
       "title": "Snowmelt Contributions to Runoff Along the Upper Yangtze River from the Tibetan Plateau Interior to Its Southeastern Margin",
@@ -30,7 +57,7 @@
       "openAlexUrl": "https://openalex.org/W7252552441",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 81,
+      "score": 79,
       "matchedKeywords": [
         "yangtze",
         "precipitation",
@@ -39,82 +66,6 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、precipitation、hydrolog、snow，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Hydroclimatic conditions differ between the Tibetan Plateau interior and its southeastern margin, but variation in snowmelt contributions to runoff with distance from the margin remains poorly quantified. Snowmelt contributions to locally generated runoff in the upper Yangtze River basin during 1980–2023 were estimated using the Variable Infiltration Capacity (VIC) model and a monthly input-ratio approach and were analyzed as a function of normalized hydrological distance from the southeastern outlet. Mean annual contributions increased from 15.59% near the margin (I4) to 31.64% in the interior (I1). For the March–September snowmelt-runoff timing centroid, the partial Spearman correlation with distance was 0.458 after adjustment for elevation and −0.023 (95% confidence interval −0.161 to 0.169) after additional geographic and hydroclimatic adjustment. The largest distance-bin means of grid-cell fractions occurred within normalized distances of 0–0.10 in January–February, 0.40–0.55 in March–May, and 0.95–1.00 in July–August. The contribution-weighted distance centroid shifted toward the interior in spring and early summer and returned toward the margin in autumn. Annual contributions declined significantly in I2–I4 across all tested temporal block lengths. Toward the interior, precipitation generally decreased, snowfall fraction increased, and simulated snowmelt peaks occurred later. Hydrological distance thus described seasonal redistribution along the drainage network."
-    },
-    {
-      "id": "W7252596714",
-      "title": "From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models",
-      "authors": [
-        "Kexuan Zhang",
-        "Feini Huang",
-        "Paolo Frazzetto",
-        "Gustau Camps-Valls",
-        "Yang Tang",
-        "Juergen Kurths"
-      ],
-      "journal": "arXiv",
-      "publicationDate": "2026-12-15",
-      "doi": "https://doi.org/10.48550/arxiv.2612.24319",
-      "openAlexUrl": "https://openalex.org/W7252596714",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 80,
-      "matchedKeywords": [
-        "deep learning",
-        "tibetan plateau",
-        "plateau",
-        "teleconnection"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、climate、atmospher、teleconnection，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Climate teleconnections play a fundamental role even in shaping regional climate variability, yet identifying physically meaningful interactions between geographically distant regions remains a longstanding challenge. Conventional correlation-based approaches often overlook nonlinear and directional climate dependencies, whereas deep learning models provide a powerful alternative for learning complex spatiotemporal interactions from data. We propose ClimFlow, a graph-guided state-space framework that reformulates complementary physical graphs of geographic proximity and atmospheric moisture transport as topology-aware ordering policies for selective state-space models. Building upon a trained forecasting model, we further develop a directional counterfactual intervention framework to quantify directed regional influences and identify model-implied directional teleconnections. Experiments on 46 IPCC AR6 land regions demonstrate that ClimFlow consistently outperforms representative GNN- and Transformer-based forecasting baselines. Beyond forecasting, the proposed model-based counterfactual analysis recovers established teleconnection pathways linking the Amazon, Southern Africa, the Middle East, and the South Asia-Tibetan Plateau region, while revealing shared patterns of remote land-atmosphere feedback and potential cascading climate interactions. These findings highlight the potential of ClimFlow as a physically informed hypothesis-generation framework for exploring global climate interactions, bridging predictive modeling and scientific discovery."
-    },
-    {
-      "id": "W7250277737",
-      "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
-      "authors": [
-        "Philine Lou Bommer",
-        "Marlene Kretschmer",
-        "Anna Hedström",
-        "Emma Kasteleyn",
-        "Ana Lučić",
-        "Fiona R. Spuler",
-        "Fanny Lehmann",
-        "Marina Höhne"
-      ],
-      "journal": "arXiv",
-      "publicationDate": "2026-12-10",
-      "doi": "https://doi.org/10.48550/arxiv.2612.16160",
-      "openAlexUrl": "https://openalex.org/W7250277737",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 74,
-      "matchedKeywords": [
-        "deep learning",
-        "explainable",
-        "teleconnection"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、explainable、climate、weather、teleconnection，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing, but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora, followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering, alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical response to interventions in the El~Niño-Southern Oscillation (ENSO) activations, and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive steering both intensifies and reverses predicted El~Niño and La~Niña phases across all studied events, eliciting canonical teleconnection patterns that validate Aurora's learned dynamics. For TC maximum sustained winds, Probe-LoRA reduces mean wind speed error by $24\\%$ pooled and up to $35\\%$ in individual basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions, it does not maintain physical consistency across forecast variables. To support broader use and further research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit for Intelligent Climate (MISTIC)."
-    },
-    {
-      "id": "W7250264477",
-      "title": "Meteorological Influence Functions (MIF–MIF²) for Explainable Air Quality Index Forecasting Over Kolkata, India: Horizon-Specific Evaluation and a Forecasting Prototype",
-      "authors": [
-        "Suman Das"
-      ],
-      "journal": "Nature Environment and Pollution Technology",
-      "publicationDate": "2026-12-09",
-      "doi": "https://doi.org/10.46488/nept.2026.v25is1.bs117",
-      "openAlexUrl": "https://openalex.org/W7250264477",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 74,
-      "matchedKeywords": [
-        "explainable",
-        "shap",
-        "causal"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 explainable、shap、causal、weather，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Reliable air quality index (AQI) forecasting is important for urban environmental monitoring and public-health decision support. This study evaluates two meteorology-based formulations, the linear Meteorological Influence Function (MIF) and its nonlinear extension (MIF²), using hourly data for Kolkata, India, over 2015–2024. Forecasts are evaluated at 1-, 3-, 6-, 12-, and 24-hour horizons using chronological, timestamp-aligned test cohorts and a persistence benchmark. In the canonical locked evaluation, MIF² yields coefficient of determination (R²) values of 0.5850, 0.5954, 0.5958, 0.5913, and 0.5879 across the five horizons, with mean absolute error (MAE) ranging from 38.73 to 39.60 AQI units. Persistence achieves substantially lower MAE at every horizon, whereas MIF² outperforms the linear MIF baseline. A separate refitted ablation does not demonstrate a consistent incremental accuracy benefit from the tested meteorological feature groups and is interpreted separately from the locked evaluation. Shapley additive explanations (SHAP) are used to describe model attribution rather than causal influence. The weather-fed dashboard and five-day workflow are presented as a technical prototype, not as a prospectively validated AQI forecasting system. Uncertainty estimates are not presented as validated findings because prediction-source and calibration-lineage checks remain unresolved. These results emphasize benchmark transparency, target-time alignment, and the need for source-level AQI verification and prospective evaluation before operational use."
     },
     {
       "id": "W7250362665",
@@ -130,7 +81,7 @@
       "openAlexUrl": "https://openalex.org/W7250362665",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 74,
+      "score": 73,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -139,6 +90,34 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、atmospher、monsoon，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "The Asian “wet‐east, dry‐west” climate pattern profoundly affects regional hydroclimate and ecosystems. However, the processes of the late Miocene Asian hydroclimatic reorganization and the relative roles of atmospheric CO 2 decline and topography uplift remain debated. By integrating proxy data and climate simulations, our results suggested two stages of late Miocene Asian hydroclimatic transition driven asynchronously from atmospheric CO 2 to topography. During ∼14–10 Ma, atmospheric CO 2 decline induced widespread aridification across East and Central Asia, whereas during ∼10–6 Ma, topographic uplift enhanced East Asian monsoon precipitation but intensified Central Asian aridity, thereby strengthening the hydroclimatic contrast. Moreover, further proxy‐constrained northern Tibetan Plateau uplift improved model–data agreement, supporting the plausibility of Late Miocene Asian hydroclimatic reorganization."
+    },
+    {
+      "id": "W7250277737",
+      "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
+      "authors": [
+        "Philine Lou Bommer",
+        "Marlene Kretschmer",
+        "Anna Hedström",
+        "Emma Kasteleyn",
+        "Ana Lučić",
+        "Fiona R. Spuler",
+        "Fanny Lehmann",
+        "Marina Marie-Claire Höhne"
+      ],
+      "journal": "arXiv",
+      "publicationDate": "2026-12-10",
+      "doi": "https://doi.org/10.48550/arxiv.2612.16160",
+      "openAlexUrl": "https://openalex.org/W7250277737",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 72,
+      "matchedKeywords": [
+        "deep learning",
+        "explainable",
+        "teleconnection"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、explainable、climate、weather、teleconnection，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing, but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora, followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering, alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical response to interventions in the El~Niño-Southern Oscillation (ENSO) activations, and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive steering both intensifies and reverses predicted El~Niño and La~Niña phases across all studied events, eliciting canonical teleconnection patterns that validate Aurora's learned dynamics. For TC maximum sustained winds, Probe-LoRA reduces mean wind speed error by $24\\%$ pooled and up to $35\\%$ in individual basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions, it does not maintain physical consistency across forecast variables. To support broader use and further research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit for Intelligent Climate (MISTIC)."
     },
     {
       "id": "W7252611264",
@@ -159,13 +138,36 @@
       "openAlexUrl": "https://openalex.org/W7252611264",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 72,
+      "score": 70,
       "matchedKeywords": [
         "monsoon",
         "precipitation"
       ],
       "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 monsoon、precipitation、climate、rainfall，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Introduction Rainfall erosivity is a core indicator for assessing soil erosion risk. Clarifying its spatio-temporal evolution and driving mechanisms holds great significance for soil and water conservation. Methods Based on monthly precipitation from 139 meteorological stations in the north-south climate transitional zone of China from 1901 to 2023, rainfall erosivity was calculated using the Wischmeier empirical formula. The trend coefficient analysis, Mann-Kendall test, and spatial auto-correlation analysis were adopted to systematically investigate spatio-temporal evolution of rainfall erosivity in current study. Results The results indicated that rainfall erosivity during 1901 to 2023 in the north-south climate transitional zone of China showed an overall increasing trend with an annual average change rate of 0.11%. The multiyear average rainfall erosivity was 3154.44 MJ mm hm -2 h -1, and the rainfall erosivity presented regional variation with pattern of increasing in the west and decreasing in the east. Rainfall erosivity exhibited significant seasonal differences, with summer rainfall erosivity contributing the most to the annual total, reaching 63.73%. The multi-year average rainfall erosivity, as well as rainfall erosivity in spring, summer and winter, all presented a pattern of decreasing from southeast to northwest. The spatial pattern of autumn rainfall erosivity showed an inverse characteristic. The annual and seasonal rainfall erosivity exhibited significant positive spatial auto-correlation. High-value clusters were concentrated in the Dabie Mountains, while low-value clusters were distributed in the western Qinling Mountains. Discussion In the future study, the driving mechanism of rainfall erosivity under the coupling of monsoon and terrain should be investigated. The results provide scientific basis and guidance for soil erosion risk prevention, soil and water conservation planning and ecological management in the climate transitional zone."
+    },
+    {
+      "id": "W7252397703",
+      "title": "Seasonal heat storage, evaporation and CO 2 exchange of a deep monsoon reservoir observed by the eddy covariance method",
+      "authors": [
+        "Jinkyu Hong",
+        "Keunmin Lee",
+        "Je‐Woo Hong",
+        "Sungsoo Jo"
+      ],
+      "journal": "Preprint / Unknown source",
+      "publicationDate": "2026-12-15",
+      "doi": "https://doi.org/10.5194/egusphere-2026-7534",
+      "openAlexUrl": "https://openalex.org/W7252397703",
+      "topic": "east-asia",
+      "topicLabel": "东亚气候",
+      "score": 69,
+      "matchedKeywords": [
+        "east asia",
+        "monsoon"
+      ],
+      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 east asia、monsoon、atmospher、temperature、radiation，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Reservoirs differ from land surfaces and natural lakes in how they exchange heat, water and carbon with the atmosphere. Year-round direct flux measurements over deep reservoirs in monsoon Asia remain scarce. Using a year of buoy eddy-covariance measurements over Yongdam Reservoir, Korea, we examined how stratification and heat storage control the exchange of sensible heat (H), latent heat (LE) and CO2 (Fc) in a deep reservoir influenced by the East Asian monsoon. LE dominated the turbulent heat loss, with an annual evaporation of 1014 ± 4 mm. H (773 ± 4 MJ m−2 yr−1) was concentrated in November–January, when the water was on average 6.4 K warmer than the air. Five cold-air outbreaks accounted for 22 % of the November–February H during only 12.5 % of that period. Heat storage accounted for much of the seasonal imbalance between net radiation and the turbulent fluxes. In July–September, however, the upper water column gained more heat than could be explained by the surface energy balance, and the excess was equivalent to 21 % of the annual net radiation. This excess coincided with monsoon inflow and warming of the metalimnion, suggesting lateral heat transport not captured by the surface energy balance. Fc changed from uptake under strong stratification in August (−6.8 g C m−2) to emission during mixed-layer deepening in October–November (16.6 g C m−2). With the default inputs of analyzer time response and sensor separation, the spectral correction overestimated the high-frequency loss of the CO₂ signal and produced an apparent December–February uptake of −26.4 g C m⁻². We therefore fitted the transfer function to the ratio of the measured H₂O and sonic-temperature cospectra; with this in situ correction, the December–February flux was near neutral (−0.5 g C m⁻²). With this correction, the reservoir was a weak CO2 source of 16 ± 3 g C m−2 yr−1. Compared with other lakes and reservoirs, Yongdam evaporated nearly as much as subtropical water bodies and had a higher Bowen ratio (0.31) than the temperate and subtropical sites considered here. These findings highlight the role of the winter monsoon in the heat and water budgets of deep reservoirs in East Asia. They also show that estimates of winter CO2 fluxes from open-path analyzers over ice-free water depend critically on the spectral correction, which should be verified with in situ cospectra."
     },
     {
       "id": "W7250732868",
@@ -183,7 +185,7 @@
       "openAlexUrl": "https://openalex.org/W7250732868",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 71,
+      "score": 69,
       "matchedKeywords": [
         "yangtze",
         "tibetan plateau",
@@ -193,27 +195,28 @@
       "abstractEn": "Compound low‐solar‐radiation and low‐wind events, hereafter referred to as wind–solar droughts, pose a growing threat to renewable energy reliability, yet their dynamical drivers remain poorly understood. Here we develop a multi‐variable density‐based clustering framework to objectively identify spatiotemporally coherent wind–solar drought events across China during boreal summer. Rather than relying on threshold‐based event definitions, our method preserves event continuity while capturing the joint variability of wind and solar radiation anomalies. We identify three physically distinct dynamical regimes governing summer wind–solar drought events. Over the northern Tibetan Plateau, anomalous southerlies interacting with strong climatological meridional temperature gradients generate intense warm advection and thermally driven ascent, enhancing cloud cover and suppressing solar radiation. Along the Taihang Mountains, orographic lifting and lee‐side thermodynamic modification lower the dynamical threshold for ascent, enabling even moderate easterly anomalies to trigger compound events. Over the Yangtze River Basin, interactions between monsoonal moisture transport and anomalous temperature gradients produce ascent reinforced by latent heat release, forming a positive thermodynamic feedback that sustains widespread radiation deficits. Across all regimes, temperature advection emerges as the dominant forcing of vertical motion, although its origin differs regionally. These findings reveal that compound wind–solar droughts are dynamically heterogeneous and strongly conditioned by background circulation and topography. Translating these meteorological anomalies into estimated generation responses further shows substantial renewable generation deficits, with the strongest relative compound losses over the Yangtze River Basin and enhanced wind‐power vulnerability under prospective capacity expansion. Our results provide a physical framework for understanding compound renewable energy droughts in a warming climate."
     },
     {
-      "id": "W7252397703",
-      "title": "Seasonal heat storage, evaporation and CO 2 exchange of a deep monsoon reservoir observed by the eddy covariance method",
+      "id": "W7252708263",
+      "title": "Phenological Monitoring of Vegetation on Uninhabited Islands in Zhejiang: Responses to Climate Change Under Spatiotemporal Integrated Data",
       "authors": [
-        "Jinkyu Hong",
-        "Keunmin Lee",
-        "Je‐Woo Hong",
-        "Sungsoo Jo"
+        "Chenkang Lv",
+        "Haiping Xia",
+        "Dantong Li",
+        "Jing Zhang",
+        "Tangao Hu"
       ],
-      "journal": "Preprint / Unknown source",
-      "publicationDate": "2026-12-15",
-      "doi": "https://doi.org/10.5194/egusphere-2026-7534",
-      "openAlexUrl": "https://openalex.org/W7252397703",
-      "topic": "east-asia",
-      "topicLabel": "东亚气候",
-      "score": 70,
+      "journal": "Forests",
+      "publicationDate": "2026-12-17",
+      "doi": "https://doi.org/10.3390/f17121526",
+      "openAlexUrl": "https://openalex.org/W7252708263",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 68,
       "matchedKeywords": [
-        "east asia",
-        "monsoon"
+        "shap",
+        "precipitation"
       ],
-      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 east asia、monsoon、atmospher、temperature、radiation，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Reservoirs differ from land surfaces and natural lakes in how they exchange heat, water and carbon with the atmosphere. Year-round direct flux measurements over deep reservoirs in monsoon Asia remain scarce. Using a year of buoy eddy-covariance measurements over Yongdam Reservoir, Korea, we examined how stratification and heat storage control the exchange of sensible heat (H), latent heat (LE) and CO2 (Fc) in a deep reservoir influenced by the East Asian monsoon. LE dominated the turbulent heat loss, with an annual evaporation of 1014 ± 4 mm. H (773 ± 4 MJ m−2 yr−1) was concentrated in November–January, when the water was on average 6.4 K warmer than the air. Five cold-air outbreaks accounted for 22 % of the November–February H during only 12.5 % of that period. Heat storage accounted for much of the seasonal imbalance between net radiation and the turbulent fluxes. In July–September, however, the upper water column gained more heat than could be explained by the surface energy balance, and the excess was equivalent to 21 % of the annual net radiation. This excess coincided with monsoon inflow and warming of the metalimnion, suggesting lateral heat transport not captured by the surface energy balance. Fc changed from uptake under strong stratification in August (−6.8 g C m−2) to emission during mixed-layer deepening in October–November (16.6 g C m−2). With the default inputs of analyzer time response and sensor separation, the spectral correction overestimated the high-frequency loss of the CO₂ signal and produced an apparent December–February uptake of −26.4 g C m⁻². We therefore fitted the transfer function to the ratio of the measured H₂O and sonic-temperature cospectra; with this in situ correction, the December–February flux was near neutral (−0.5 g C m⁻²). With this correction, the reservoir was a weak CO2 source of 16 ± 3 g C m−2 yr−1. Compared with other lakes and reservoirs, Yongdam evaporated nearly as much as subtropical water bodies and had a higher Bowen ratio (0.31) than the temperate and subtropical sites considered here. These findings highlight the role of the winter monsoon in the heat and water budgets of deep reservoirs in East Asia. They also show that estimates of winter CO2 fluxes from open-path analyzers over ice-free water depend critically on the spectral correction, which should be verified with in situ cospectra."
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 shap、climate、precipitation，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Uninhabited island ecosystems are highly sensitive to environmental changes, and their vegetation phenology serves as an important indicator of their responses to climate change. However, long-term monitoring of vegetation phenology and characterization of its climatic responses on small islands are limited by the spatiotemporal resolution of remote sensing data and the spatial fragmentation of island landscapes. This study investigated uninhabited islands along the coast of Zhejiang Province, China, using an integrated analytical framework combining spatiotemporal fusion of multisource remote sensing data, phenological parameter extraction, spatiotemporal trend analysis, and nonlinear climate–phenology response assessment. The normalized difference vegetation index (NDVI) datasets with high spatial and temporal resolution were generated for 2004–2024, and a double logistic function was applied to extract the start of season (SOS), end of season (EOS), and length of season (LOS). Extreme gradient boosting (XGBoost) models coupled with SHapley Additive exPlanations (SHAP) were employed to investigate nonlinear relationships between vegetation phenology and climatic variables. These results showed that SOS advanced significantly by an average of 0.94 days per year, while EOS was significantly delayed by 1.15 days per year, resulting in an overall lengthening of LOS. Among vegetation types, shrubland exhibited the greatest SOS advancement (1.02 days per year), whereas forest vegetation showed the greatest EOS delay (1.27 days per year). Phenological responses varied across vegetation types due to differing sensitivities to hydrothermal and wind conditions. Higher spring temperatures advanced SOS, while precipitation showed nonlinear effects; locally, spring precipitation and wind speed strongly predicted SOS. Windier autumn–early winter conditions generally delayed EOS. Overall, island climate–phenology relationships are nonlinear, season-dependent, and spatially heterogeneous. The integrated framework developed in this study enables the fine-scale characterization of long-term phenological dynamics and heterogeneous climate–phenology relationships on small islands, providing a methodological foundation and scientific basis for island vegetation monitoring and adaptive management under climate change."
     },
     {
       "id": "W7251643993",
@@ -233,7 +236,7 @@
       "openAlexUrl": "https://openalex.org/W7251643993",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 64,
+      "score": 63,
       "matchedKeywords": [
         "machine learning",
         "shap"
@@ -247,7 +250,7 @@
       "authors": [
         "Christopher A. Akurugu",
         "Ye Zhang",
-        "N. Ohara",
+        "Noriaki Ohara",
         "Mark Stacy"
       ],
       "journal": "Journal of Hydrology: Regional Studies",
@@ -256,7 +259,7 @@
       "openAlexUrl": "https://openalex.org/W7250361809",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 64,
+      "score": 63,
       "matchedKeywords": [
         "machine learning",
         "precipitation"
@@ -279,7 +282,7 @@
       "openAlexUrl": "https://openalex.org/W7250225453",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 64,
+      "score": 62,
       "matchedKeywords": [
         "shap",
         "monsoon",
@@ -289,26 +292,28 @@
       "abstractEn": "The timing of the South China Sea summer monsoon onset (SCSSMO) is crucial for agriculture and disaster preparedness in East and Southeast Asia. Prediction remains challenging under nonstationary climate variability because predictor-SCSSMO relationships vary with decadal modes such as the Pacific Decadal Oscillation (PDO). Conventional methods relying on fixed relationships may lose skill under shifting regimes. To address this, we develop an Adaptive Multi-Model Ensemble (AMME) that predicts SCSSMO one to 2 months in advance by selecting the model best suited to the prevailing decadal state from its recent performance. This approach reduces MAE by 39% and 21% and RMSE by 19% and 10% versus SM-17 and Hu-25 schemes. SHapley Additive exPlanations (SHAP) analyses reveal decadal shifts in El Niño–Southern Oscillation (ENSO) attribution and the increasing dominance of land-sea thermal contrast in recent decades. These results demonstrate that maintaining physical consistency with the evolving decadal climate state is essential to skillful seasonal prediction in a changing climate."
     },
     {
-      "id": "W7250141242",
-      "title": "Forecasting of Standardized Precipitation Index (SPI-12) Drought in Africa with Satellite and Reanalysis Data using Deep Learning Models",
+      "id": "W7250264950",
+      "title": "Trends of Interannual Surface Air Temperature Variability across Antarctica Related to Climatic Modes and Downward Longwave Radiation",
       "authors": [
-        "Yashon O. Ouma",
-        "Nyaladzani Nkhwanana",
-        "Kao Pelaelo"
+        "Lejiang Yu",
+        "Shiyuan Zhong",
+        "Hailun He",
+        "Timo Pekka Vihma",
+        "David H. Bromwich"
       ],
-      "journal": "Research Square",
-      "publicationDate": "2026-12-09",
-      "doi": "https://doi.org/10.21203/rs.3.rs-11883731/v1",
-      "openAlexUrl": "https://openalex.org/W7250141242",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 61,
+      "journal": "Preprint / Unknown source",
+      "publicationDate": "2026-12-10",
+      "doi": "https://doi.org/10.5194/egusphere-2026-7487",
+      "openAlexUrl": "https://openalex.org/W7250264950",
+      "topic": "polar",
+      "topicLabel": "极地气候",
+      "score": 59,
       "matchedKeywords": [
-        "deep learning",
-        "precipitation"
+        "antarctic",
+        "southern annular mode"
       ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、climate、precipitation、temperature、drought，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "This study evaluated precipitation products for the analysis of historical (1983–2024) rainfall variability in Northern, Western, Eastern and Southern Africa regions and for the derivation of the corresponding historical Standardized Precipitation Index computed for 12 months (SPI-12). Satellite and reanalysis precipitation datasets (CHIRPS, TAMSAT, ERA5, AgERA5 and MERRA-2) were evaluated against gauge measured rainfall from Global Historical Climatology Network-Monthly (GHCNM), with CHIRPS providing the highest overall agreement with gauge measurements at regional scales. Using the Mann-Kendall test, the historical trends in the SPI-12 drought characteristics were evaluated with the results revealing weak long-term trends, however depicting significant seasonal and regional variability. Southern Africa was determined as the most drought-prone region with the highest probability of drought (18.46%) and severe drought events (6.69%); followed by Eastern Africa (14.20% and 3.04%), Northern Africa (13.39% and 1.42%) and Western Africa (16.23% and 2.84%). For the bi-decadal (2025–2045) forecasting of SPI-12, deep learning models, including Temporal Convolutional Networks (TCN), Temporal Fusion Transformer (TFT), and Neural Basis Expansion Analysis for Time Series Forecasting (N-BEATS), were developed using large-scale climate oscillation indices (Dipole Mode Index, North Atlantic Oscillation, and Niño 3.4), meteorological variables (humidity, temperature, wind speed, soil moisture, and surface pressure), and vegetation dynamics (NDVI), with XGBoost serving as the baseline model. For all the African regions, N-BEATS outperformed the other models in representing the seasonal rainfall patterns, rainfall extremes and the interannual SPI drought dynamics. The 2025–2045 SPI forecasts with future climate (precipitation, near-surface wind speed, relative humidity, and mean near-surface air temperature) projections from CMIP6-SSP245 as forecasting exogenous conditioning variables reveal that region-specific drought episodes are projected to persist, with Northern Africa experiencing occasional short-lived moderate droughts during the late 2020s and around 2040, Western Africa exhibiting intermittent drought episodes around the early 2030s and early 2040s, and Southern Africa remaining the most drought-vulnerable region with recurrent moderate drought episodes centred on the early 2030s and early 2040s. In contrast, Eastern Africa is projected to remain predominantly near normal, with only minor SPI fluctuations that rarely reach the moderate drought threshold. These findings demonstrate that future African droughts are expected to remain predominantly regional rather than continental in extent and provide a basis for improving drought early-warning systems, climate adaptation strategies, and sustainable water-resource management across the continent."
+      "whyRelevantZh": "归入“极地气候”：标题或摘要命中 antarctic、southern annular mode、climate、temperature、radiation，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Antarctica has also experienced several exceptional warming events in recent decades. Changes in Surface air temperature (SAT) variability can alter the frequency and magnitude of temperature extremes. Yet, long-term changes in Antarctic SAT variability remain poorly understood. Here, we investigate trends in Antarctic SAT interannual variability during 1958–2025 using an observation-constrained SAT reconstruction (RECON) and compare the results with the ERA5 reanalysis. We quantify interannual variability as wavelet power integrated over the 2–9-year period band, enabling long-term trends to be estimated directly at each grid point without relying on a moving-windows. RECON reveals pronounced seasonal and regional differences in trends in SAT interannual variance. Changes in the variability of major climate modes, including the Southern Annular Mode (SAM), Pacific–South American Pattern (PSA), North Tropical Atlantic (NTA) index, and Zonal Wave 3 (ZW3), are significantly associated with SAT variance trends across distinct regions and seasons. Although the magnitude and spatial distribution of trends differ between RECON and ERA5, both datasets show broadly consistent large-scale features. In ERA5, trends in the interannual variance of downward longwave radiation show substantial spatial correspondence with SAT variance trends, suggesting an important role for surface longwave radiation in modulating Antarctic SAT variability. These results demonstrate that Antarctic SAT variability has evolved heterogeneously across regions and seasons and cannot be inferred from changes in mean SAT alone. The results provide new insights into the evolving characteristics of Antarctic temperature variability and the large-scale climate and surface processes that may drive these changes."
     }
   ]
 }

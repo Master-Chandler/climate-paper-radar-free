@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:34:49.482Z",
+  "generatedAt": "2026-12-20T05:28:46.584Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -12,31 +12,30 @@
   },
   "papers": [
     {
-      "id": "W7252596714",
-      "title": "From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models",
+      "id": "W7252750084",
+      "title": "Disentangling the thermal and mechanical roles of the Tibetan Plateau in the East Asian summer monsoon",
       "authors": [
-        "Kexuan Zhang",
-        "Feini Huang",
-        "Paolo Frazzetto",
-        "Gustau Camps-Valls",
-        "Yang Tang",
-        "Juergen Kurths"
+        "Hyo‐Seok Park",
+        "Hyein Jeong",
+        "Simona Bordoni",
+        "Kyong‐Hwan Seo"
       ],
-      "journal": "arXiv",
-      "publicationDate": "2026-12-15",
-      "doi": "https://doi.org/10.48550/arxiv.2612.24319",
-      "openAlexUrl": "https://openalex.org/W7252596714",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 79,
+      "journal": "Research Square",
+      "publicationDate": "2026-12-17",
+      "doi": "https://doi.org/10.21203/rs.3.rs-12018540/v1",
+      "openAlexUrl": "https://openalex.org/W7252750084",
+      "topic": "tibetan-plateau",
+      "topicLabel": "青藏高原",
+      "score": 88,
       "matchedKeywords": [
-        "deep learning",
+        "monsoon",
+        "precipitation",
         "tibetan plateau",
-        "plateau",
-        "teleconnection"
+        "thermal forcing",
+        "plateau"
       ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、climate、atmospher、teleconnection，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Climate teleconnections play a fundamental role even in shaping regional climate variability, yet identifying physically meaningful interactions between geographically distant regions remains a longstanding challenge. Conventional correlation-based approaches often overlook nonlinear and directional climate dependencies, whereas deep learning models provide a powerful alternative for learning complex spatiotemporal interactions from data. We propose ClimFlow, a graph-guided state-space framework that reformulates complementary physical graphs of geographic proximity and atmospheric moisture transport as topology-aware ordering policies for selective state-space models. Building upon a trained forecasting model, we further develop a directional counterfactual intervention framework to quantify directed regional influences and identify model-implied directional teleconnections. Experiments on 46 IPCC AR6 land regions demonstrate that ClimFlow consistently outperforms representative GNN- and Transformer-based forecasting baselines. Beyond forecasting, the proposed model-based counterfactual analysis recovers established teleconnection pathways linking the Amazon, Southern Africa, the Middle East, and the South Asia-Tibetan Plateau region, while revealing shared patterns of remote land-atmosphere feedback and potential cascading climate interactions. These findings highlight the potential of ClimFlow as a physically informed hypothesis-generation framework for exploring global climate interactions, bridging predictive modeling and scientific discovery."
+      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、thermal forcing、plateau、climate、ocean，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "The Tibetan Plateau profoundly influences the Asian summer monsoon, but the relative roles of elevated heating and mechanical forcing remain debated. Here, we disentangle these effects in a fully coupled climate model by carefully calibrating surface sensible heat flux reductions to suppress Plateau-induced upper-tropospheric warming, alongside novel zonal wind-nudging experiments over and upstream of the Plateau. Thermal forcing strengthens the western North Pacific subtropical high, enhancing southerly moisture transport and rainfall over Northeast Asia. Conversely, mechanical forcing induces a downstream trough that intensifies precipitation over southern China and Japan. During May–June, the two effects act constructively, strengthening and maintaining the Meiyu–Baiu rainband. As summer progresses, the thermally driven rainband shifts northward while the mechanical response weakens with the poleward migration of the westerly jet, reducing their constructive overlap. Coupled ocean responses further modulate this pattern through cold-season SST persistence. These results provide a unified mechanistic framework for how Tibetan Plateau thermal, orographic, and oceanic pathways jointly shape East Asian summer rainfall."
     },
     {
       "id": "W7252552441",
@@ -57,7 +56,7 @@
       "openAlexUrl": "https://openalex.org/W7252552441",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 79,
+      "score": 78,
       "matchedKeywords": [
         "yangtze",
         "precipitation",
@@ -68,28 +67,31 @@
       "abstractEn": "Hydroclimatic conditions differ between the Tibetan Plateau interior and its southeastern margin, but variation in snowmelt contributions to runoff with distance from the margin remains poorly quantified. Snowmelt contributions to locally generated runoff in the upper Yangtze River basin during 1980–2023 were estimated using the Variable Infiltration Capacity (VIC) model and a monthly input-ratio approach and were analyzed as a function of normalized hydrological distance from the southeastern outlet. Mean annual contributions increased from 15.59% near the margin (I4) to 31.64% in the interior (I1). For the March–September snowmelt-runoff timing centroid, the partial Spearman correlation with distance was 0.458 after adjustment for elevation and −0.023 (95% confidence interval −0.161 to 0.169) after additional geographic and hydroclimatic adjustment. The largest distance-bin means of grid-cell fractions occurred within normalized distances of 0–0.10 in January–February, 0.40–0.55 in March–May, and 0.95–1.00 in July–August. The contribution-weighted distance centroid shifted toward the interior in spring and early summer and returned toward the margin in autumn. Annual contributions declined significantly in I2–I4 across all tested temporal block lengths. Toward the interior, precipitation generally decreased, snowfall fraction increased, and simulated snowmelt peaks occurred later. Hydrological distance thus described seasonal redistribution along the drainage network."
     },
     {
-      "id": "W7250362665",
-      "title": "Late Miocene Asian Hydroclimatic Transition Dominantly Driven by Asynchronous Forcing From Atmospheric CO 2 and Topography",
+      "id": "W7252596714",
+      "title": "From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models",
       "authors": [
-        "Tiantian Shen",
-        "Ran Zhang",
-        "Junsheng Nie"
+        "Kexuan Zhang",
+        "Feini Huang",
+        "Paolo Frazzetto",
+        "Gustau Camps-Valls",
+        "Yang Tang",
+        "Juergen Kurths"
       ],
-      "journal": "Geophysical Research Letters",
-      "publicationDate": "2026-12-11",
-      "doi": "https://doi.org/10.1029/2026gl125814",
-      "openAlexUrl": "https://openalex.org/W7250362665",
-      "topic": "tibetan-plateau",
-      "topicLabel": "青藏高原",
-      "score": 73,
+      "journal": "arXiv",
+      "publicationDate": "2026-12-15",
+      "doi": "https://doi.org/10.48550/arxiv.2612.24319",
+      "openAlexUrl": "https://openalex.org/W7252596714",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 77,
       "matchedKeywords": [
-        "monsoon",
-        "precipitation",
+        "deep learning",
         "tibetan plateau",
-        "plateau"
+        "plateau",
+        "teleconnection"
       ],
-      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、atmospher、monsoon，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "The Asian “wet‐east, dry‐west” climate pattern profoundly affects regional hydroclimate and ecosystems. However, the processes of the late Miocene Asian hydroclimatic reorganization and the relative roles of atmospheric CO 2 decline and topography uplift remain debated. By integrating proxy data and climate simulations, our results suggested two stages of late Miocene Asian hydroclimatic transition driven asynchronously from atmospheric CO 2 to topography. During ∼14–10 Ma, atmospheric CO 2 decline induced widespread aridification across East and Central Asia, whereas during ∼10–6 Ma, topographic uplift enhanced East Asian monsoon precipitation but intensified Central Asian aridity, thereby strengthening the hydroclimatic contrast. Moreover, further proxy‐constrained northern Tibetan Plateau uplift improved model–data agreement, supporting the plausibility of Late Miocene Asian hydroclimatic reorganization."
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、climate、atmospher、teleconnection，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Climate teleconnections play a fundamental role even in shaping regional climate variability, yet identifying physically meaningful interactions between geographically distant regions remains a longstanding challenge. Conventional correlation-based approaches often overlook nonlinear and directional climate dependencies, whereas deep learning models provide a powerful alternative for learning complex spatiotemporal interactions from data. We propose ClimFlow, a graph-guided state-space framework that reformulates complementary physical graphs of geographic proximity and atmospheric moisture transport as topology-aware ordering policies for selective state-space models. Building upon a trained forecasting model, we further develop a directional counterfactual intervention framework to quantify directed regional influences and identify model-implied directional teleconnections. Experiments on 46 IPCC AR6 land regions demonstrate that ClimFlow consistently outperforms representative GNN- and Transformer-based forecasting baselines. Beyond forecasting, the proposed model-based counterfactual analysis recovers established teleconnection pathways linking the Amazon, Southern Africa, the Middle East, and the South Asia-Tibetan Plateau region, while revealing shared patterns of remote land-atmosphere feedback and potential cascading climate interactions. These findings highlight the potential of ClimFlow as a physically informed hypothesis-generation framework for exploring global climate interactions, bridging predictive modeling and scientific discovery."
     },
     {
       "id": "W7250277737",
@@ -110,7 +112,7 @@
       "openAlexUrl": "https://openalex.org/W7250277737",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 72,
+      "score": 71,
       "matchedKeywords": [
         "deep learning",
         "explainable",
@@ -118,6 +120,30 @@
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、explainable、climate、weather、teleconnection，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing, but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora, followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering, alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical response to interventions in the El~Niño-Southern Oscillation (ENSO) activations, and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive steering both intensifies and reverses predicted El~Niño and La~Niña phases across all studied events, eliciting canonical teleconnection patterns that validate Aurora's learned dynamics. For TC maximum sustained winds, Probe-LoRA reduces mean wind speed error by $24\\%$ pooled and up to $35\\%$ in individual basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions, it does not maintain physical consistency across forecast variables. To support broader use and further research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit for Intelligent Climate (MISTIC)."
+    },
+    {
+      "id": "W7250362665",
+      "title": "Late Miocene Asian Hydroclimatic Transition Dominantly Driven by Asynchronous Forcing From Atmospheric CO 2 and Topography",
+      "authors": [
+        "Tiantian Shen",
+        "Ran Zhang",
+        "Junsheng Nie"
+      ],
+      "journal": "Geophysical Research Letters",
+      "publicationDate": "2026-12-11",
+      "doi": "https://doi.org/10.1029/2026gl125814",
+      "openAlexUrl": "https://openalex.org/W7250362665",
+      "topic": "tibetan-plateau",
+      "topicLabel": "青藏高原",
+      "score": 71,
+      "matchedKeywords": [
+        "monsoon",
+        "precipitation",
+        "tibetan plateau",
+        "plateau"
+      ],
+      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、atmospher、monsoon，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "The Asian “wet‐east, dry‐west” climate pattern profoundly affects regional hydroclimate and ecosystems. However, the processes of the late Miocene Asian hydroclimatic reorganization and the relative roles of atmospheric CO 2 decline and topography uplift remain debated. By integrating proxy data and climate simulations, our results suggested two stages of late Miocene Asian hydroclimatic transition driven asynchronously from atmospheric CO 2 to topography. During ∼14–10 Ma, atmospheric CO 2 decline induced widespread aridification across East and Central Asia, whereas during ∼10–6 Ma, topographic uplift enhanced East Asian monsoon precipitation but intensified Central Asian aridity, thereby strengthening the hydroclimatic contrast. Moreover, further proxy‐constrained northern Tibetan Plateau uplift improved model–data agreement, supporting the plausibility of Late Miocene Asian hydroclimatic reorganization."
     },
     {
       "id": "W7252611264",
@@ -138,7 +164,7 @@
       "openAlexUrl": "https://openalex.org/W7252611264",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 70,
+      "score": 69,
       "matchedKeywords": [
         "monsoon",
         "precipitation"
@@ -161,7 +187,7 @@
       "openAlexUrl": "https://openalex.org/W7252397703",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 69,
+      "score": 68,
       "matchedKeywords": [
         "east asia",
         "monsoon"
@@ -185,7 +211,7 @@
       "openAlexUrl": "https://openalex.org/W7250732868",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 69,
+      "score": 68,
       "matchedKeywords": [
         "yangtze",
         "tibetan plateau",
@@ -210,7 +236,7 @@
       "openAlexUrl": "https://openalex.org/W7252708263",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 68,
+      "score": 66,
       "matchedKeywords": [
         "shap",
         "precipitation"
@@ -236,7 +262,7 @@
       "openAlexUrl": "https://openalex.org/W7251643993",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 63,
+      "score": 61,
       "matchedKeywords": [
         "machine learning",
         "shap"
@@ -259,7 +285,7 @@
       "openAlexUrl": "https://openalex.org/W7250361809",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 63,
+      "score": 61,
       "matchedKeywords": [
         "machine learning",
         "precipitation"
@@ -282,7 +308,7 @@
       "openAlexUrl": "https://openalex.org/W7250225453",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 62,
+      "score": 61,
       "matchedKeywords": [
         "shap",
         "monsoon",
@@ -290,30 +316,6 @@
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 shap、climate、monsoon，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "The timing of the South China Sea summer monsoon onset (SCSSMO) is crucial for agriculture and disaster preparedness in East and Southeast Asia. Prediction remains challenging under nonstationary climate variability because predictor-SCSSMO relationships vary with decadal modes such as the Pacific Decadal Oscillation (PDO). Conventional methods relying on fixed relationships may lose skill under shifting regimes. To address this, we develop an Adaptive Multi-Model Ensemble (AMME) that predicts SCSSMO one to 2 months in advance by selecting the model best suited to the prevailing decadal state from its recent performance. This approach reduces MAE by 39% and 21% and RMSE by 19% and 10% versus SM-17 and Hu-25 schemes. SHapley Additive exPlanations (SHAP) analyses reveal decadal shifts in El Niño–Southern Oscillation (ENSO) attribution and the increasing dominance of land-sea thermal contrast in recent decades. These results demonstrate that maintaining physical consistency with the evolving decadal climate state is essential to skillful seasonal prediction in a changing climate."
-    },
-    {
-      "id": "W7250264950",
-      "title": "Trends of Interannual Surface Air Temperature Variability across Antarctica Related to Climatic Modes and Downward Longwave Radiation",
-      "authors": [
-        "Lejiang Yu",
-        "Shiyuan Zhong",
-        "Hailun He",
-        "Timo Pekka Vihma",
-        "David H. Bromwich"
-      ],
-      "journal": "Preprint / Unknown source",
-      "publicationDate": "2026-12-10",
-      "doi": "https://doi.org/10.5194/egusphere-2026-7487",
-      "openAlexUrl": "https://openalex.org/W7250264950",
-      "topic": "polar",
-      "topicLabel": "极地气候",
-      "score": 59,
-      "matchedKeywords": [
-        "antarctic",
-        "southern annular mode"
-      ],
-      "whyRelevantZh": "归入“极地气候”：标题或摘要命中 antarctic、southern annular mode、climate、temperature、radiation，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Antarctica has also experienced several exceptional warming events in recent decades. Changes in Surface air temperature (SAT) variability can alter the frequency and magnitude of temperature extremes. Yet, long-term changes in Antarctic SAT variability remain poorly understood. Here, we investigate trends in Antarctic SAT interannual variability during 1958–2025 using an observation-constrained SAT reconstruction (RECON) and compare the results with the ERA5 reanalysis. We quantify interannual variability as wavelet power integrated over the 2–9-year period band, enabling long-term trends to be estimated directly at each grid point without relying on a moving-windows. RECON reveals pronounced seasonal and regional differences in trends in SAT interannual variance. Changes in the variability of major climate modes, including the Southern Annular Mode (SAM), Pacific–South American Pattern (PSA), North Tropical Atlantic (NTA) index, and Zonal Wave 3 (ZW3), are significantly associated with SAT variance trends across distinct regions and seasons. Although the magnitude and spatial distribution of trends differ between RECON and ERA5, both datasets show broadly consistent large-scale features. In ERA5, trends in the interannual variance of downward longwave radiation show substantial spatial correspondence with SAT variance trends, suggesting an important role for surface longwave radiation in modulating Antarctic SAT variability. These results demonstrate that Antarctic SAT variability has evolved heterogeneously across regions and seasons and cannot be inferred from changes in mean SAT alone. The results provide new insights into the evolving characteristics of Antarctic temperature variability and the large-scale climate and surface processes that may drive these changes."
     }
   ]
 }

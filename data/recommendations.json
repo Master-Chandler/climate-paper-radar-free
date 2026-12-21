@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:28:46.584Z",
+  "generatedAt": "2026-12-21T06:00:45.435Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -11,6 +11,37 @@
     ]
   },
   "papers": [
+    {
+      "id": "W7252553165",
+      "title": "A comparative and statistical evaluation of explainable machine learning, deep learning, and ensemble approaches for PM2.5 prediction in Bangladesh",
+      "authors": [
+        "Md. Soumik Hasan",
+        "Shofikul Islam",
+        "Halima Tuj Sadia",
+        "Nirjhorna Akter",
+        "Akash Chakroborty",
+        "Hafsa Sultana",
+        "Jahanur Biswas",
+        "Md. Nahid Hasan"
+      ],
+      "journal": "City and Environment Interactions",
+      "publicationDate": "2026-12-16",
+      "doi": "https://doi.org/10.1016/j.cacint.2026.100552",
+      "openAlexUrl": "https://openalex.org/W7252553165",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 92,
+      "matchedKeywords": [
+        "machine learning",
+        "deep learning",
+        "explainable",
+        "shap",
+        "causal",
+        "artificial intelligence"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、deep learning、explainable、shap、causal，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Fine particulate matter (PM2 . 5) is a major air pollutant and public health concern in Bangladesh, where exposure levels remain high. Reliable estimation of PM2 . 5 concentrations is important for air-quality assessment and environmental monitoring. This study aims to develop and systematically evaluate machine learning models for contemporaneous PM2 . 5 concentration estimation across Bangladesh while providing interpretable insights into the features influencing model predictions. Three years (2023–2025) of hourly air-quality and meteorological data were collected from nine monitoring sites across Bangladesh, yielding 106,453 observations. The dataset included NO, NO 2 , NO x , CO, temperature, wind speed, wind direction, and temporal and spatial information. A comprehensive preprocessing pipeline incorporating data cleaning, cyclical feature engineering, and multicollinearity assessment was applied. Classical regression, tree-based ensemble, deep learning, and hybrid ensemble models were developed and evaluated using MAE, RMSE, R 2 , and adjusted R 2 . Model performance was initially assessed using a random 80:20 train–test split. Additional chronological holdout and Leave-One-Station-Out (LOSO) evaluations were conducted to examine temporal and spatial generalization, respectively. Friedman and Nemenyi statistical tests were employed to assess differences among model performances. To enhance model transparency and interpretability, Explainable Artificial Intelligence (XAI) was incorporated using SHAP (SHapley Additive Explanations) to quantify feature contributions and identify influential predictive features. Under the random 80:20 evaluation, the Stacking Ensemble achieved an R 2 of 0.7109, RMSE of 39.53 μg/m 3 , and MAE of 22.69 μg/m 3 , while the proposed Hybrid Deep-Tree model performed comparably, achieving an R 2 of approximately 0.709 and RMSE of 39.68 μg/m 3 . Given the small performance difference, these results do not establish definitive statistical superiority of the Stacking Ensemble over the Hybrid Deep-Tree model. The Stacking Ensemble achieved R 2 values of 0.6859 and 0.6559 under chronological holdout and LOSO evaluations, respectively, indicating reduced performance under temporally and spatially independent evaluation settings. SHAP analysis identified month and monitoring-site information as influential predictive features, alongside environmental variables such as carbon monoxide and temperature. These findings describe feature contributions to model predictions rather than establish causal environmental relationships. Overall, this study provides a comparative benchmark for contemporaneous PM2 . 5 estimation across the investigated monitoring sites in Bangladesh. Future research should investigate operational forecasting at explicitly defined pre-diction horizons and evaluate the framework under real-world deployment conditions."
+    },
     {
       "id": "W7252750084",
       "title": "Disentangling the thermal and mechanical roles of the Tibetan Plateau in the East Asian summer monsoon",
@@ -26,7 +57,7 @@
       "openAlexUrl": "https://openalex.org/W7252750084",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 88,
+      "score": 86,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -56,7 +87,7 @@
       "openAlexUrl": "https://openalex.org/W7252552441",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 78,
+      "score": 77,
       "matchedKeywords": [
         "yangtze",
         "precipitation",
@@ -75,7 +106,7 @@
         "Paolo Frazzetto",
         "Gustau Camps-Valls",
         "Yang Tang",
-        "Juergen Kurths"
+        "Jürgen Kurths"
       ],
       "journal": "arXiv",
       "publicationDate": "2026-12-15",
@@ -83,7 +114,7 @@
       "openAlexUrl": "https://openalex.org/W7252596714",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 77,
+      "score": 76,
       "matchedKeywords": [
         "deep learning",
         "tibetan plateau",
@@ -92,34 +123,6 @@
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、climate、atmospher、teleconnection，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Climate teleconnections play a fundamental role even in shaping regional climate variability, yet identifying physically meaningful interactions between geographically distant regions remains a longstanding challenge. Conventional correlation-based approaches often overlook nonlinear and directional climate dependencies, whereas deep learning models provide a powerful alternative for learning complex spatiotemporal interactions from data. We propose ClimFlow, a graph-guided state-space framework that reformulates complementary physical graphs of geographic proximity and atmospheric moisture transport as topology-aware ordering policies for selective state-space models. Building upon a trained forecasting model, we further develop a directional counterfactual intervention framework to quantify directed regional influences and identify model-implied directional teleconnections. Experiments on 46 IPCC AR6 land regions demonstrate that ClimFlow consistently outperforms representative GNN- and Transformer-based forecasting baselines. Beyond forecasting, the proposed model-based counterfactual analysis recovers established teleconnection pathways linking the Amazon, Southern Africa, the Middle East, and the South Asia-Tibetan Plateau region, while revealing shared patterns of remote land-atmosphere feedback and potential cascading climate interactions. These findings highlight the potential of ClimFlow as a physically informed hypothesis-generation framework for exploring global climate interactions, bridging predictive modeling and scientific discovery."
-    },
-    {
-      "id": "W7250277737",
-      "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
-      "authors": [
-        "Philine Lou Bommer",
-        "Marlene Kretschmer",
-        "Anna Hedström",
-        "Emma Kasteleyn",
-        "Ana Lučić",
-        "Fiona R. Spuler",
-        "Fanny Lehmann",
-        "Marina Marie-Claire Höhne"
-      ],
-      "journal": "arXiv",
-      "publicationDate": "2026-12-10",
-      "doi": "https://doi.org/10.48550/arxiv.2612.16160",
-      "openAlexUrl": "https://openalex.org/W7250277737",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 71,
-      "matchedKeywords": [
-        "deep learning",
-        "explainable",
-        "teleconnection"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、explainable、climate、weather、teleconnection，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing, but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora, followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering, alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical response to interventions in the El~Niño-Southern Oscillation (ENSO) activations, and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive steering both intensifies and reverses predicted El~Niño and La~Niña phases across all studied events, eliciting canonical teleconnection patterns that validate Aurora's learned dynamics. For TC maximum sustained winds, Probe-LoRA reduces mean wind speed error by $24\\%$ pooled and up to $35\\%$ in individual basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions, it does not maintain physical consistency across forecast variables. To support broader use and further research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit for Intelligent Climate (MISTIC)."
     },
     {
       "id": "W7250362665",
@@ -135,7 +138,7 @@
       "openAlexUrl": "https://openalex.org/W7250362665",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 71,
+      "score": 70,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -164,36 +167,13 @@
       "openAlexUrl": "https://openalex.org/W7252611264",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 69,
+      "score": 68,
       "matchedKeywords": [
         "monsoon",
         "precipitation"
       ],
       "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 monsoon、precipitation、climate、rainfall，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Introduction Rainfall erosivity is a core indicator for assessing soil erosion risk. Clarifying its spatio-temporal evolution and driving mechanisms holds great significance for soil and water conservation. Methods Based on monthly precipitation from 139 meteorological stations in the north-south climate transitional zone of China from 1901 to 2023, rainfall erosivity was calculated using the Wischmeier empirical formula. The trend coefficient analysis, Mann-Kendall test, and spatial auto-correlation analysis were adopted to systematically investigate spatio-temporal evolution of rainfall erosivity in current study. Results The results indicated that rainfall erosivity during 1901 to 2023 in the north-south climate transitional zone of China showed an overall increasing trend with an annual average change rate of 0.11%. The multiyear average rainfall erosivity was 3154.44 MJ mm hm -2 h -1, and the rainfall erosivity presented regional variation with pattern of increasing in the west and decreasing in the east. Rainfall erosivity exhibited significant seasonal differences, with summer rainfall erosivity contributing the most to the annual total, reaching 63.73%. The multi-year average rainfall erosivity, as well as rainfall erosivity in spring, summer and winter, all presented a pattern of decreasing from southeast to northwest. The spatial pattern of autumn rainfall erosivity showed an inverse characteristic. The annual and seasonal rainfall erosivity exhibited significant positive spatial auto-correlation. High-value clusters were concentrated in the Dabie Mountains, while low-value clusters were distributed in the western Qinling Mountains. Discussion In the future study, the driving mechanism of rainfall erosivity under the coupling of monsoon and terrain should be investigated. The results provide scientific basis and guidance for soil erosion risk prevention, soil and water conservation planning and ecological management in the climate transitional zone."
-    },
-    {
-      "id": "W7252397703",
-      "title": "Seasonal heat storage, evaporation and CO 2 exchange of a deep monsoon reservoir observed by the eddy covariance method",
-      "authors": [
-        "Jinkyu Hong",
-        "Keunmin Lee",
-        "Je‐Woo Hong",
-        "Sungsoo Jo"
-      ],
-      "journal": "Preprint / Unknown source",
-      "publicationDate": "2026-12-15",
-      "doi": "https://doi.org/10.5194/egusphere-2026-7534",
-      "openAlexUrl": "https://openalex.org/W7252397703",
-      "topic": "east-asia",
-      "topicLabel": "东亚气候",
-      "score": 68,
-      "matchedKeywords": [
-        "east asia",
-        "monsoon"
-      ],
-      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 east asia、monsoon、atmospher、temperature、radiation，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Reservoirs differ from land surfaces and natural lakes in how they exchange heat, water and carbon with the atmosphere. Year-round direct flux measurements over deep reservoirs in monsoon Asia remain scarce. Using a year of buoy eddy-covariance measurements over Yongdam Reservoir, Korea, we examined how stratification and heat storage control the exchange of sensible heat (H), latent heat (LE) and CO2 (Fc) in a deep reservoir influenced by the East Asian monsoon. LE dominated the turbulent heat loss, with an annual evaporation of 1014 ± 4 mm. H (773 ± 4 MJ m−2 yr−1) was concentrated in November–January, when the water was on average 6.4 K warmer than the air. Five cold-air outbreaks accounted for 22 % of the November–February H during only 12.5 % of that period. Heat storage accounted for much of the seasonal imbalance between net radiation and the turbulent fluxes. In July–September, however, the upper water column gained more heat than could be explained by the surface energy balance, and the excess was equivalent to 21 % of the annual net radiation. This excess coincided with monsoon inflow and warming of the metalimnion, suggesting lateral heat transport not captured by the surface energy balance. Fc changed from uptake under strong stratification in August (−6.8 g C m−2) to emission during mixed-layer deepening in October–November (16.6 g C m−2). With the default inputs of analyzer time response and sensor separation, the spectral correction overestimated the high-frequency loss of the CO₂ signal and produced an apparent December–February uptake of −26.4 g C m⁻². We therefore fitted the transfer function to the ratio of the measured H₂O and sonic-temperature cospectra; with this in situ correction, the December–February flux was near neutral (−0.5 g C m⁻²). With this correction, the reservoir was a weak CO2 source of 16 ± 3 g C m−2 yr−1. Compared with other lakes and reservoirs, Yongdam evaporated nearly as much as subtropical water bodies and had a higher Bowen ratio (0.31) than the temperate and subtropical sites considered here. These findings highlight the role of the winter monsoon in the heat and water budgets of deep reservoirs in East Asia. They also show that estimates of winter CO2 fluxes from open-path analyzers over ice-free water depend critically on the spectral correction, which should be verified with in situ cospectra."
     },
     {
       "id": "W7250732868",
@@ -211,7 +191,7 @@
       "openAlexUrl": "https://openalex.org/W7250732868",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 68,
+      "score": 67,
       "matchedKeywords": [
         "yangtze",
         "tibetan plateau",
@@ -219,6 +199,29 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、temperature、circulation，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Compound low‐solar‐radiation and low‐wind events, hereafter referred to as wind–solar droughts, pose a growing threat to renewable energy reliability, yet their dynamical drivers remain poorly understood. Here we develop a multi‐variable density‐based clustering framework to objectively identify spatiotemporally coherent wind–solar drought events across China during boreal summer. Rather than relying on threshold‐based event definitions, our method preserves event continuity while capturing the joint variability of wind and solar radiation anomalies. We identify three physically distinct dynamical regimes governing summer wind–solar drought events. Over the northern Tibetan Plateau, anomalous southerlies interacting with strong climatological meridional temperature gradients generate intense warm advection and thermally driven ascent, enhancing cloud cover and suppressing solar radiation. Along the Taihang Mountains, orographic lifting and lee‐side thermodynamic modification lower the dynamical threshold for ascent, enabling even moderate easterly anomalies to trigger compound events. Over the Yangtze River Basin, interactions between monsoonal moisture transport and anomalous temperature gradients produce ascent reinforced by latent heat release, forming a positive thermodynamic feedback that sustains widespread radiation deficits. Across all regimes, temperature advection emerges as the dominant forcing of vertical motion, although its origin differs regionally. These findings reveal that compound wind–solar droughts are dynamically heterogeneous and strongly conditioned by background circulation and topography. Translating these meteorological anomalies into estimated generation responses further shows substantial renewable generation deficits, with the strongest relative compound losses over the Yangtze River Basin and enhanced wind‐power vulnerability under prospective capacity expansion. Our results provide a physical framework for understanding compound renewable energy droughts in a warming climate."
+    },
+    {
+      "id": "W7252397703",
+      "title": "Seasonal heat storage, evaporation and CO 2 exchange of a deep monsoon reservoir observed by the eddy covariance method",
+      "authors": [
+        "Jinkyu Hong",
+        "Keunmin Lee",
+        "Je‐Woo Hong",
+        "Sungsoo Jo"
+      ],
+      "journal": "Preprint / Unknown source",
+      "publicationDate": "2026-12-15",
+      "doi": "https://doi.org/10.5194/egusphere-2026-7534",
+      "openAlexUrl": "https://openalex.org/W7252397703",
+      "topic": "east-asia",
+      "topicLabel": "东亚气候",
+      "score": 66,
+      "matchedKeywords": [
+        "east asia",
+        "monsoon"
+      ],
+      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 east asia、monsoon、atmospher、temperature、radiation，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Reservoirs differ from land surfaces and natural lakes in how they exchange heat, water and carbon with the atmosphere. Year-round direct flux measurements over deep reservoirs in monsoon Asia remain scarce. Using a year of buoy eddy-covariance measurements over Yongdam Reservoir, Korea, we examined how stratification and heat storage control the exchange of sensible heat (H), latent heat (LE) and CO2 (Fc) in a deep reservoir influenced by the East Asian monsoon. LE dominated the turbulent heat loss, with an annual evaporation of 1014 ± 4 mm. H (773 ± 4 MJ m−2 yr−1) was concentrated in November–January, when the water was on average 6.4 K warmer than the air. Five cold-air outbreaks accounted for 22 % of the November–February H during only 12.5 % of that period. Heat storage accounted for much of the seasonal imbalance between net radiation and the turbulent fluxes. In July–September, however, the upper water column gained more heat than could be explained by the surface energy balance, and the excess was equivalent to 21 % of the annual net radiation. This excess coincided with monsoon inflow and warming of the metalimnion, suggesting lateral heat transport not captured by the surface energy balance. Fc changed from uptake under strong stratification in August (−6.8 g C m−2) to emission during mixed-layer deepening in October–November (16.6 g C m−2). With the default inputs of analyzer time response and sensor separation, the spectral correction overestimated the high-frequency loss of the CO₂ signal and produced an apparent December–February uptake of −26.4 g C m⁻². We therefore fitted the transfer function to the ratio of the measured H₂O and sonic-temperature cospectra; with this in situ correction, the December–February flux was near neutral (−0.5 g C m⁻²). With this correction, the reservoir was a weak CO2 source of 16 ± 3 g C m−2 yr−1. Compared with other lakes and reservoirs, Yongdam evaporated nearly as much as subtropical water bodies and had a higher Bowen ratio (0.31) than the temperate and subtropical sites considered here. These findings highlight the role of the winter monsoon in the heat and water budgets of deep reservoirs in East Asia. They also show that estimates of winter CO2 fluxes from open-path analyzers over ice-free water depend critically on the spectral correction, which should be verified with in situ cospectra."
     },
     {
       "id": "W7252708263",
@@ -236,7 +239,7 @@
       "openAlexUrl": "https://openalex.org/W7252708263",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 66,
+      "score": 65,
       "matchedKeywords": [
         "shap",
         "precipitation"
@@ -262,7 +265,7 @@
       "openAlexUrl": "https://openalex.org/W7251643993",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 61,
+      "score": 60,
       "matchedKeywords": [
         "machine learning",
         "shap"
@@ -285,7 +288,7 @@
       "openAlexUrl": "https://openalex.org/W7250361809",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 61,
+      "score": 60,
       "matchedKeywords": [
         "machine learning",
         "precipitation"
@@ -294,28 +297,26 @@
       "abstractEn": "Study Region: Denver Basin, southeastern Wyoming, USA. Study Focus: Groundwater recharge controls are difficult to determine for multilayered aquifer systems with complex connectivity to the land surface. This study analyzed ∼ 5.5 years of daily groundwater level (GWL) at 14 Denver Basin monitoring wells from four hydrostratigraphic units as response variables, using mountain-block hydraulic head and basin stream stages, precipitation, snowmelt, soil moisture (SM), soil temperature, and evapotranspiration as predictors. Interpretable machine learning (IML) compared contemporaneous vs. lagged relationships to investigate the relative influence and response timing of each predictor, with retrospective temporal validation assessing reproducibility of the inferred predictor–GWL associations. Lagged predictors increased median test R 2 at nine of the 14 wells. New Hydrological Insights: Groundwater responses varied across wells and hydrostratigraphic units, revealing heterogeneous associations with the predictors. Eight of the 14 wells met the validation criterion; at these wells, stream stage, SM, and mountain-block hydraulic head were recurrent dominant predictors. Along one stream, reproducible associations suggested spatially variable stream–aquifer connectivity (estimated statistical lag: 2–17 days) consistent with independent evidence of losing-stream recharge. For a multilayered aquifer system, these findings demonstrate how temporally validated IML can identify plausible recharge controls, while daily GWL measurement is important for resolving short-term responses to stream recharge."
     },
     {
-      "id": "W7250225453",
-      "title": "Predicting the South China Sea summer monsoon onset under nonstationary climate regimes using an Adaptive Multi-Model Ensemble approach",
+      "id": "W7155046241",
+      "title": "Atmospheric stability shapes neural network sensitivity across height and time in near surface wind prediction",
       "authors": [
-        "Qingfeng Feng",
-        "Yineng Li",
-        "Suan Hu",
-        "Shiqiu PENG"
+        "John Keithley Difuntorum",
+        "Marwan Katurji",
+        "Jiawei Zhang",
+        "Peyman Zawar‐Reza"
       ],
-      "journal": "npj Climate and Atmospheric Science",
-      "publicationDate": "2026-12-10",
-      "doi": "https://doi.org/10.1038/s41612-026-01607-1",
-      "openAlexUrl": "https://openalex.org/W7250225453",
+      "journal": "Communications Earth & Environment",
+      "publicationDate": "2026-12-19",
+      "doi": "https://doi.org/10.1038/s43247-026-04316-y",
+      "openAlexUrl": "https://openalex.org/W7155046241",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 61,
+      "score": 59,
       "matchedKeywords": [
-        "shap",
-        "monsoon",
-        "pacific decadal oscillation"
+        "neural network"
       ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 shap、climate、monsoon，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "The timing of the South China Sea summer monsoon onset (SCSSMO) is crucial for agriculture and disaster preparedness in East and Southeast Asia. Prediction remains challenging under nonstationary climate variability because predictor-SCSSMO relationships vary with decadal modes such as the Pacific Decadal Oscillation (PDO). Conventional methods relying on fixed relationships may lose skill under shifting regimes. To address this, we develop an Adaptive Multi-Model Ensemble (AMME) that predicts SCSSMO one to 2 months in advance by selecting the model best suited to the prevailing decadal state from its recent performance. This approach reduces MAE by 39% and 21% and RMSE by 19% and 10% versus SM-17 and Hu-25 schemes. SHapley Additive exPlanations (SHAP) analyses reveal decadal shifts in El Niño–Southern Oscillation (ENSO) attribution and the increasing dominance of land-sea thermal contrast in recent decades. These results demonstrate that maintaining physical consistency with the evolving decadal climate state is essential to skillful seasonal prediction in a changing climate."
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 neural network、atmospher，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Near-surface winds reflect turbulence across height and time, but how neural networks use this information remains unclear. Here we show how atmospheric stability shapes the heights, time lags and spatial patterns influencing near-surface wind predictions. We train models on turbulence-resolving simulations of near-neutral, weakly convective and convective boundary layers to predict wind speed at 4.5 m from fields at 50, 100 and 150 m. Attribution and input-replacement tests indicate that models rely most strongly on 50 m information across all regimes. Additional heights improve predictions most under weakly convective conditions. Near-neutral predictions emphasize earlier inputs, whereas convective predictions are more sensitive to recent inputs. Attribution in selected regions highlights elongated streak-like patterns under near-neutral conditions and more localized cellular patterns under convection. Prediction gains from longer input histories eventually saturate, with regime-dependent sampling preferences associated with turbulent flow decorrelation. These findings offer a way to assess neural network dependence on atmospheric information."
     }
   ]
 }

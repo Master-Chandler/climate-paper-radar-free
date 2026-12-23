@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T06:55:01.429Z",
+  "generatedAt": "2026-12-23T06:23:36.324Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -30,7 +30,7 @@
       "openAlexUrl": "https://openalex.org/W7252553165",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 91,
+      "score": 89,
       "matchedKeywords": [
         "machine learning",
         "deep learning",
@@ -41,6 +41,36 @@
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、deep learning、explainable、shap、causal，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Fine particulate matter (PM2 . 5) is a major air pollutant and public health concern in Bangladesh, where exposure levels remain high. Reliable estimation of PM2 . 5 concentrations is important for air-quality assessment and environmental monitoring. This study aims to develop and systematically evaluate machine learning models for contemporaneous PM2 . 5 concentration estimation across Bangladesh while providing interpretable insights into the features influencing model predictions. Three years (2023–2025) of hourly air-quality and meteorological data were collected from nine monitoring sites across Bangladesh, yielding 106,453 observations. The dataset included NO, NO 2 , NO x , CO, temperature, wind speed, wind direction, and temporal and spatial information. A comprehensive preprocessing pipeline incorporating data cleaning, cyclical feature engineering, and multicollinearity assessment was applied. Classical regression, tree-based ensemble, deep learning, and hybrid ensemble models were developed and evaluated using MAE, RMSE, R 2 , and adjusted R 2 . Model performance was initially assessed using a random 80:20 train–test split. Additional chronological holdout and Leave-One-Station-Out (LOSO) evaluations were conducted to examine temporal and spatial generalization, respectively. Friedman and Nemenyi statistical tests were employed to assess differences among model performances. To enhance model transparency and interpretability, Explainable Artificial Intelligence (XAI) was incorporated using SHAP (SHapley Additive Explanations) to quantify feature contributions and identify influential predictive features. Under the random 80:20 evaluation, the Stacking Ensemble achieved an R 2 of 0.7109, RMSE of 39.53 μg/m 3 , and MAE of 22.69 μg/m 3 , while the proposed Hybrid Deep-Tree model performed comparably, achieving an R 2 of approximately 0.709 and RMSE of 39.68 μg/m 3 . Given the small performance difference, these results do not establish definitive statistical superiority of the Stacking Ensemble over the Hybrid Deep-Tree model. The Stacking Ensemble achieved R 2 values of 0.6859 and 0.6559 under chronological holdout and LOSO evaluations, respectively, indicating reduced performance under temporally and spatially independent evaluation settings. SHAP analysis identified month and monitoring-site information as influential predictive features, alongside environmental variables such as carbon monoxide and temperature. These findings describe feature contributions to model predictions rather than establish causal environmental relationships. Overall, this study provides a comparative benchmark for contemporaneous PM2 . 5 estimation across the investigated monitoring sites in Bangladesh. Future research should investigate operational forecasting at explicitly defined pre-diction horizons and evaluate the framework under real-world deployment conditions."
+    },
+    {
+      "id": "W7253814553",
+      "title": "Seasonal and interannual area changes of glacial lakes in the Southeast Tibetan Plateau (2015–2024): a SAR-optical integration approach",
+      "authors": [
+        "Renzhe Wu",
+        "Shaoshuai Zhao",
+        "Rui Zhang",
+        "Shunqi Yuan",
+        "Songbo Wu",
+        "Haowei Zhang",
+        "Zhang Hang",
+        "Yong Wang"
+      ],
+      "journal": "GIScience & Remote Sensing",
+      "publicationDate": "2026-12-21",
+      "doi": "https://doi.org/10.1080/15481603.2026.2766659",
+      "openAlexUrl": "https://openalex.org/W7253814553",
+      "topic": "tibetan-plateau",
+      "topicLabel": "青藏高原",
+      "score": 88,
+      "matchedKeywords": [
+        "monsoon",
+        "precipitation",
+        "tibetan plateau",
+        "high mountain asia",
+        "plateau"
+      ],
+      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、high mountain asia、plateau、monsoon、precipitation，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Within High Mountain Asia, and particularly in the Southeast Tibetan Plateau (SETP), glacial lakes are critical indicators of cryospheric change and important potential hazard sources. However, most existing studies document annual changes over short periods rather than seasonal area fluctuations. Glacial lakes typically reach maximum extent in summer, when the risk of glacial lake outburst floods and related hazards is substantially elevated, yet summer glacial lake extents remain inadequately documented. The SETP combines one of the world’s fastest-changing cryospheric systems with monsoon-dominated precipitation and rapidly retreating maritime glaciers, making it especially vulnerable to glacial lake expansion and related hazards. This study therefore quantifies seasonal glacial lake changes across the SETP with a two-stage deep-learning method that integrates optical and synthetic aperture radar (SAR) imagery. The method overcomes cloud cover in mountains and supports consistent all-season, regional-scale monitoring of lake dynamics. In total, 10,358 glacial lakes exceeding 0.001 km2 in area were identified across the SETP. Across 40 epochs from 2015 to 2024, total glacial lake area grew at 0.52 ± 0.11 km2 yr−1, a cumulative gain of 1.1%. Superimposed on this trend, summer peaks exceeded winter troughs by 14.6 ± 2.2 km2 on average (mean ± 1 SD across years), which makes summer the most hazard-relevant season. This pattern is especially pronounced among smaller glacial lakes. The inventory turned over continuously, with 53 glacial lakes forming and 32 vanishing. The results suggest that, within the SETP, some glacial lakes may be approaching lateral expansion limits. With ongoing glacier mass loss, future glacial lake growth may occur increasingly through vertical deepening rather than horizontal expansion, with implications for both hazard assessment and water resource management."
     },
     {
       "id": "W7252750084",
@@ -57,7 +87,7 @@
       "openAlexUrl": "https://openalex.org/W7252750084",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 85,
+      "score": 83,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -87,7 +117,7 @@
       "openAlexUrl": "https://openalex.org/W7252552441",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 75,
+      "score": 74,
       "matchedKeywords": [
         "yangtze",
         "precipitation",
@@ -114,7 +144,7 @@
       "openAlexUrl": "https://openalex.org/W7252596714",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 74,
+      "score": 73,
       "matchedKeywords": [
         "deep learning",
         "tibetan plateau",
@@ -143,7 +173,7 @@
       "openAlexUrl": "https://openalex.org/W7252611264",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 66,
+      "score": 65,
       "matchedKeywords": [
         "monsoon",
         "precipitation"
@@ -166,38 +196,13 @@
       "openAlexUrl": "https://openalex.org/W7252397703",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 65,
+      "score": 63,
       "matchedKeywords": [
         "east asia",
         "monsoon"
       ],
       "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 east asia、monsoon、atmospher、temperature、radiation，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Reservoirs differ from land surfaces and natural lakes in how they exchange heat, water and carbon with the atmosphere. Year-round direct flux measurements over deep reservoirs in monsoon Asia remain scarce. Using a year of buoy eddy-covariance measurements over Yongdam Reservoir, Korea, we examined how stratification and heat storage control the exchange of sensible heat (H), latent heat (LE) and CO2 (Fc) in a deep reservoir influenced by the East Asian monsoon. LE dominated the turbulent heat loss, with an annual evaporation of 1014 ± 4 mm. H (773 ± 4 MJ m−2 yr−1) was concentrated in November–January, when the water was on average 6.4 K warmer than the air. Five cold-air outbreaks accounted for 22 % of the November–February H during only 12.5 % of that period. Heat storage accounted for much of the seasonal imbalance between net radiation and the turbulent fluxes. In July–September, however, the upper water column gained more heat than could be explained by the surface energy balance, and the excess was equivalent to 21 % of the annual net radiation. This excess coincided with monsoon inflow and warming of the metalimnion, suggesting lateral heat transport not captured by the surface energy balance. Fc changed from uptake under strong stratification in August (−6.8 g C m−2) to emission during mixed-layer deepening in October–November (16.6 g C m−2). With the default inputs of analyzer time response and sensor separation, the spectral correction overestimated the high-frequency loss of the CO₂ signal and produced an apparent December–February uptake of −26.4 g C m⁻². We therefore fitted the transfer function to the ratio of the measured H₂O and sonic-temperature cospectra; with this in situ correction, the December–February flux was near neutral (−0.5 g C m⁻²). With this correction, the reservoir was a weak CO2 source of 16 ± 3 g C m−2 yr−1. Compared with other lakes and reservoirs, Yongdam evaporated nearly as much as subtropical water bodies and had a higher Bowen ratio (0.31) than the temperate and subtropical sites considered here. These findings highlight the role of the winter monsoon in the heat and water budgets of deep reservoirs in East Asia. They also show that estimates of winter CO2 fluxes from open-path analyzers over ice-free water depend critically on the spectral correction, which should be verified with in situ cospectra."
-    },
-    {
-      "id": "W7250732868",
-      "title": "Distinct Dynamical Regimes Govern Summer Compound Wind–Solar Droughts Over China",
-      "authors": [
-        "Chuting Jiang",
-        "Ya Wang",
-        "Gang Huang",
-        "Fei Liu",
-        "Weichen Tao"
-      ],
-      "journal": "Journal of Geophysical Research Atmospheres",
-      "publicationDate": "2026-12-12",
-      "doi": "https://doi.org/10.1029/2026jd046930",
-      "openAlexUrl": "https://openalex.org/W7250732868",
-      "topic": "tibetan-plateau",
-      "topicLabel": "青藏高原",
-      "score": 65,
-      "matchedKeywords": [
-        "yangtze",
-        "tibetan plateau",
-        "plateau"
-      ],
-      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、temperature、circulation，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Compound low‐solar‐radiation and low‐wind events, hereafter referred to as wind–solar droughts, pose a growing threat to renewable energy reliability, yet their dynamical drivers remain poorly understood. Here we develop a multi‐variable density‐based clustering framework to objectively identify spatiotemporally coherent wind–solar drought events across China during boreal summer. Rather than relying on threshold‐based event definitions, our method preserves event continuity while capturing the joint variability of wind and solar radiation anomalies. We identify three physically distinct dynamical regimes governing summer wind–solar drought events. Over the northern Tibetan Plateau, anomalous southerlies interacting with strong climatological meridional temperature gradients generate intense warm advection and thermally driven ascent, enhancing cloud cover and suppressing solar radiation. Along the Taihang Mountains, orographic lifting and lee‐side thermodynamic modification lower the dynamical threshold for ascent, enabling even moderate easterly anomalies to trigger compound events. Over the Yangtze River Basin, interactions between monsoonal moisture transport and anomalous temperature gradients produce ascent reinforced by latent heat release, forming a positive thermodynamic feedback that sustains widespread radiation deficits. Across all regimes, temperature advection emerges as the dominant forcing of vertical motion, although its origin differs regionally. These findings reveal that compound wind–solar droughts are dynamically heterogeneous and strongly conditioned by background circulation and topography. Translating these meteorological anomalies into estimated generation responses further shows substantial renewable generation deficits, with the strongest relative compound losses over the Yangtze River Basin and enhanced wind‐power vulnerability under prospective capacity expansion. Our results provide a physical framework for understanding compound renewable energy droughts in a warming climate."
     },
     {
       "id": "W7252708263",
@@ -215,7 +220,7 @@
       "openAlexUrl": "https://openalex.org/W7252708263",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 63,
+      "score": 62,
       "matchedKeywords": [
         "shap",
         "precipitation"
@@ -238,38 +243,12 @@
       "openAlexUrl": "https://openalex.org/W7155046241",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 58,
+      "score": 56,
       "matchedKeywords": [
         "neural network"
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 neural network、atmospher，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Near-surface winds reflect turbulence across height and time, but how neural networks use this information remains unclear. Here we show how atmospheric stability shapes the heights, time lags and spatial patterns influencing near-surface wind predictions. We train models on turbulence-resolving simulations of near-neutral, weakly convective and convective boundary layers to predict wind speed at 4.5 m from fields at 50, 100 and 150 m. Attribution and input-replacement tests indicate that models rely most strongly on 50 m information across all regimes. Additional heights improve predictions most under weakly convective conditions. Near-neutral predictions emphasize earlier inputs, whereas convective predictions are more sensitive to recent inputs. Attribution in selected regions highlights elongated streak-like patterns under near-neutral conditions and more localized cellular patterns under convection. Prediction gains from longer input histories eventually saturate, with regime-dependent sampling preferences associated with turbulent flow decorrelation. These findings offer a way to assess neural network dependence on atmospheric information."
-    },
-    {
-      "id": "W7251643993",
-      "title": "Monitoring Delottococcus aberiae Outbreak Risk in Citrus Orchards Using Sentinel-2 and Machine Learning",
-      "authors": [
-        "Andreu Guillem-Valls",
-        "Belen Franch",
-        "Cesar José Guerrero Benavent",
-        "Fàtima Della-Bellver",
-        "Sandra Vacas",
-        "Vicente Navarro‐Llopis",
-        "Aitor Gavara"
-      ],
-      "journal": "Remote Sensing",
-      "publicationDate": "2026-12-12",
-      "doi": "https://doi.org/10.3390/rs18244294",
-      "openAlexUrl": "https://openalex.org/W7251643993",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 58,
-      "matchedKeywords": [
-        "machine learning",
-        "shap"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、shap、temperature，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "In recent years, the invasive mealybug Delottococcus aberiae has become a major agricultural pest causing severe economic damage on the west coast of the Mediterranean basin. By inducing severe fruit deformation and developmental stunting, this species causes substantial commercial yield losses. Thus, timely information on Delottococcus aberiae populations is needed to support surveillance and agricultural management in Mediterranean citrus orchards. This study evaluates whether multitemporal Sentinel-2 surface reflectances and ERA5-Land temperature variables can forecast monthly male-capture and infer pest risk categories. In addition, satellite–target–sun configuration affects satellite data, particularly in heterogeneous agricultural environments, such as orchard fields. We examined how orchard row orientation influenced reflectance sensitivity to solar geometry and whether the High-Resolution Adjusted BRDF Algorithm (HABA) reduced this sensitivity. The dataset comprised 75 citrus plots (167.04 ha) in the Region of València, Spain, monitored from 2020 to 2023. Visible, near-infrared, short-wave infrared (SWIR), NDVI, and 2 m air-temperature features were summarized monthly as absolute values and month-to-month differences. Models were trained with Random Forest, XGBoost, and support vector machine (SVM) under leave-one-year-out (LOYO) validation for forecasts issued from May to August and targeting subsequent months. HABA processing produced nadir BRDF-adjusted reflectance (NBAR), reducing angularly induced seasonal variability in the orchard time series. Random Forest achieved affected class recall of 0.978 for the June-to-August forecast and 0.989 for the July-to-August forecast. The latter achieved an affected class F1-score of 0.962 and overall accuracy of 0.930. Across all classifiers and forecast periods, temperature accounted for 60.5% of pooled absolute SHAP attribution. SWIR accounted for 18.4%, followed by visible reflectance (10.0%), narrow near-infrared reflectance (6.9%) and NDVI (4.2%). Monthly values contributed more than month-to-month differences (63.5% versus 36.5%). These results support the use of normalized satellite and temperature time series to flag elevated late-summer captures for field surveillance, although frequent false alerts limit their capacity to reduce orchard inspections."
     },
     {
       "id": "W7252720520",
@@ -289,12 +268,36 @@
       "openAlexUrl": "https://openalex.org/W7252720520",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 57,
+      "score": 56,
       "matchedKeywords": [
         "himalaya"
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 himalaya、climate、temperature、hydrolog，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Permafrost landscapes in the Himalaya play a critical role in regulating hydrological processes, carbon storage, and ecosystem stability. However, their spatial distribution and physicochemical characteristics remain poorly documented, limiting understanding of their sensitivity to climate change. This study presents an integrated assessment of temperature-based permafrost distribution, ground thermal conditions, and topsoil physicochemical properties in the Suru-Zanskar basin, Trans-Himalayan Ladakh. Land Surface Temperature (LST) observations derived from the Moderate Resolution Imaging Spectroradiometer (MODIS) for 2002–2024 were analyzed alongside in situ temperature measurements collected during 2021–2024. Five gridded climate datasets were also evaluated to estimate mean annual air temperature and delineate permafrost zones. The estimated permafrost extent varied among the six products, ranging from 391 km² to 1035 km² (29.4–77.8% of the study area), demonstrating considerable dataset-related uncertainty. The MODIS Terra–Aqua ensemble showed correlations of 0.83 and 0.9 with in situ observations at Drang Drung and Shafat, respectively, although the assessment was based on the same observations used for calibration. Ground temperature and soil moisture records exhibited pronounced seasonal variability and temporal association. Topsoil analyses revealed substantial spatial variability, with pH ranging from 3.75 to 7.88, organic carbon from 0.69 to 29.1%, and organic matter from 1.19 to 50.17%. Nitrogen and phosphorus concentrations also showed distinct spatial patterns. These findings highlight the sensitivity of permafrost extent estimates to the choice of temperature dataset and demonstrate the value of integrating satellite observations, gridded climate products, and field measurements for permafrost assessment in data-scarce mountain regions."
+    },
+    {
+      "id": "W7252589407",
+      "title": "Explainable models describe changing concentration of positive arrowtooth flounder catch density during eastern Bering Sea warming",
+      "authors": [
+        "Peng Lian",
+        "Xindong Pan",
+        "Zhanxian Cui",
+        "Hui Zhang",
+        "Qingpeng Han",
+        "Jing Zhao"
+      ],
+      "journal": "Frontiers in Ecology and Evolution",
+      "publicationDate": "2026-12-16",
+      "doi": "https://doi.org/10.3389/fevo.2026.2017826",
+      "openAlexUrl": "https://openalex.org/W7252589407",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 52,
+      "matchedKeywords": [
+        "explainable"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 explainable、temperature，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Introduction Warming can alter the spatial concentration of demersal fish catches without producing a uniform geographic shift. We examined positive arrowtooth flounder catch density in the eastern Bering Sea using explainable models. Methods The analysis used 3,795 positive survey records from 1993–2019; chronological model comparisons evaluated 1,136 observations in 2014–2019. Results A history-augmented hybrid achieved a pooled R² of 0.501, compared with 0.492 for a shared ExtraTrees anchor. This small gain was uncertain (paired whole-year 95% resampling interval for ΔR², −0.051 to 0.040). A separate physical-only random forest described relative concentration of predicted positive catch density across 118 recurrent stations. Mean bottom temperature increased by 1.64 °C between the 2007–2013 and 2014–2019 periods. Predicted enrichment at 60–85 m increased from 0.076 to 0.464, while enrichment at 140–175 m decreased from 1.649 to 1.227. The deep-minus-shallow predicted log-density contrast declined by 1.97 (conditional 95% year-resampling interval, −2.45 to −1.42). Its direction persisted under fixed reference models, broader station networks, and alternative period boundaries. On identical positive-record station-years at 106 stations, the observed depth contrast also decreased, although the model overestimated the mean temporal increase. Depth, bottom temperature, and preceding spring temperature accounted for 66.4% of mean absolute prediction attribution, not of temporal ecological change. Discussion The results support a weakening of depth concentration within the represented positive-catch observations and conditional predictions. Reduced cold limitation is one plausible explanation, alongside demographic, prey, catchability, and calibration effects. These findings do not estimate encounter probability, whole-shelf redistribution, or stock biomass."
     },
     {
       "id": "W7251739079",
@@ -308,7 +311,7 @@
       "openAlexUrl": "https://openalex.org/W7251739079",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 54,
+      "score": 52,
       "matchedKeywords": [
         "artificial intelligence"
       ],

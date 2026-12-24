@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:23:36.324Z",
+  "generatedAt": "2026-12-24T06:32:16.598Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -30,7 +30,7 @@
       "openAlexUrl": "https://openalex.org/W7252553165",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 89,
+      "score": 88,
       "matchedKeywords": [
         "machine learning",
         "deep learning",
@@ -61,7 +61,7 @@
       "openAlexUrl": "https://openalex.org/W7253814553",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 88,
+      "score": 86,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -87,7 +87,7 @@
       "openAlexUrl": "https://openalex.org/W7252750084",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 83,
+      "score": 82,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -97,6 +97,57 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、thermal forcing、plateau、climate、ocean，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "The Tibetan Plateau profoundly influences the Asian summer monsoon, but the relative roles of elevated heating and mechanical forcing remain debated. Here, we disentangle these effects in a fully coupled climate model by carefully calibrating surface sensible heat flux reductions to suppress Plateau-induced upper-tropospheric warming, alongside novel zonal wind-nudging experiments over and upstream of the Plateau. Thermal forcing strengthens the western North Pacific subtropical high, enhancing southerly moisture transport and rainfall over Northeast Asia. Conversely, mechanical forcing induces a downstream trough that intensifies precipitation over southern China and Japan. During May–June, the two effects act constructively, strengthening and maintaining the Meiyu–Baiu rainband. As summer progresses, the thermally driven rainband shifts northward while the mechanical response weakens with the poleward migration of the westerly jet, reducing their constructive overlap. Coupled ocean responses further modulate this pattern through cold-season SST persistence. These results provide a unified mechanistic framework for how Tibetan Plateau thermal, orographic, and oceanic pathways jointly shape East Asian summer rainfall."
+    },
+    {
+      "id": "W7253973129",
+      "title": "Decadal shifts in moisture sources and their potential imprint on precipitation isotope patterns over the Tibetan Plateau",
+      "authors": [
+        "Xiaoyu Guo",
+        "Lide Tian",
+        "Yuanwei Wang",
+        "Lin Zhang"
+      ],
+      "journal": "npj Climate and Atmospheric Science",
+      "publicationDate": "2026-12-22",
+      "doi": "https://doi.org/10.1038/s41612-026-01641-z",
+      "openAlexUrl": "https://openalex.org/W7253973129",
+      "topic": "tibetan-plateau",
+      "topicLabel": "青藏高原",
+      "score": 81,
+      "matchedKeywords": [
+        "monsoon",
+        "precipitation",
+        "tibetan plateau",
+        "plateau"
+      ],
+      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、atmospher、monsoon、precipitation，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "The Tibetan Plateau (TP) lies at the confluence of the Indian Summer Monsoon (ISM) and the mid-latitude Westerlies, making its precipitation isotope composition a sensitive recorder of atmospheric circulation. Yet the long-term evolution of moisture source contributions and their isotopic consequences across this ISM-Westerly region remain poorly quantified. Using 70-year (1951–2020) backward trajectory climatologies, we characterize moisture source proportions and transport distances at four stations (Nyalam, Lhasa, Naqu, and Tuotuo) and relate them to observed precipitation δ¹⁸O. A systematic south-to-north decline in ISM contributions accompanies progressive δ¹⁸O enrichment, consistent with orographic rainout, Rayleigh distillation, and increasing Westerly influence, while a near-complete seasonal reversal between ISM-dominated summer and Westerly-dominated winter sources is imprinted in the isotopic signal at all four stations. Decadal trends further reveal a northward migration of the ISM penetration boundary, shortened source transport distances, and intensifying local plateau-associated moisture, changes that plausibly reshape the plateau’s spatial δ¹⁸O gradient. Because the stations were not sampled isotopically over identical years, this decadal link is presented as a trajectory-motivated hypothesis. These findings indicate that moisture source dynamics, not monsoon intensity alone, shape the TP’s isotopic landscape, underscoring the need for moisture-source-aware frameworks and expanded, temporally overlapping isotope monitoring."
+    },
+    {
+      "id": "W7253979141",
+      "title": "Cross-month hydroclimatic linkage between the Tibetan Plateau and Southeast Asian low latitude highlands",
+      "authors": [
+        "Wei Dong",
+        "Shu Gui",
+        "Yifan Zhang",
+        "Ruowen Yang",
+        "Xiaojing Jia"
+      ],
+      "journal": "npj Climate and Atmospheric Science",
+      "publicationDate": "2026-12-22",
+      "doi": "https://doi.org/10.1038/s41612-026-01684-2",
+      "openAlexUrl": "https://openalex.org/W7253979141",
+      "topic": "tibetan-plateau",
+      "topicLabel": "青藏高原",
+      "score": 81,
+      "matchedKeywords": [
+        "monsoon",
+        "precipitation",
+        "tibetan plateau",
+        "plateau"
+      ],
+      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、atmospher、monsoon，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "The Tibetan Plateau (TP) and Southeast Asian low-latitude highlands (SEALLH) shape the Asian monsoon, yet their interaction across successive months remains unresolved. Here we integrate precipitation records, atmospheric diagnostics and model experiments to investigate their hydroclimatic connection. Enhanced May precipitation over the TP precedes June drying across the SEALLH and much of mainland Southeast Asia, with the inverse association strongest in recent decades. Rainfall-related diabatic heating persists into June, accompanied by downstream anticyclonic circulation, subsidence, moisture divergence and soil drying. Prescribed TP heating reproduces the descending response in a linear baroclinic model. Climate large ensembles suggest that external forcing contributes to TP wetting. Observational diagnostics and rainfall composites from the CESM2 members that best reproduce the observed linkage suggest that positive phases of the Interdecadal Pacific Oscillation amplify June drying over the SEALLH following wet Mays over the TP. These findings link rainfall across the two highlands through an atmospheric heating pathway whose downstream effects vary with the Pacific climate state."
     },
     {
       "id": "W7252552441",
@@ -117,7 +168,7 @@
       "openAlexUrl": "https://openalex.org/W7252552441",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 74,
+      "score": 73,
       "matchedKeywords": [
         "yangtze",
         "precipitation",
@@ -126,6 +177,30 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、precipitation、hydrolog、snow，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Hydroclimatic conditions differ between the Tibetan Plateau interior and its southeastern margin, but variation in snowmelt contributions to runoff with distance from the margin remains poorly quantified. Snowmelt contributions to locally generated runoff in the upper Yangtze River basin during 1980–2023 were estimated using the Variable Infiltration Capacity (VIC) model and a monthly input-ratio approach and were analyzed as a function of normalized hydrological distance from the southeastern outlet. Mean annual contributions increased from 15.59% near the margin (I4) to 31.64% in the interior (I1). For the March–September snowmelt-runoff timing centroid, the partial Spearman correlation with distance was 0.458 after adjustment for elevation and −0.023 (95% confidence interval −0.161 to 0.169) after additional geographic and hydroclimatic adjustment. The largest distance-bin means of grid-cell fractions occurred within normalized distances of 0–0.10 in January–February, 0.40–0.55 in March–May, and 0.95–1.00 in July–August. The contribution-weighted distance centroid shifted toward the interior in spring and early summer and returned toward the margin in autumn. Annual contributions declined significantly in I2–I4 across all tested temporal block lengths. Toward the interior, precipitation generally decreased, snowfall fraction increased, and simulated snowmelt peaks occurred later. Hydrological distance thus described seasonal redistribution along the drainage network."
+    },
+    {
+      "id": "W7147340318",
+      "title": "A hybrid model based on Boruta feature selection and neural network for forecasting hydrological drought",
+      "authors": [
+        "Min Li",
+        "Yuhang Yao",
+        "Ming Ou",
+        "Zhuoyue Peng",
+        "Changman Yin"
+      ],
+      "journal": "Natural hazards and earth system sciences",
+      "publicationDate": "2026-12-22",
+      "doi": "https://doi.org/10.5194/nhess-26-6665-2026",
+      "openAlexUrl": "https://openalex.org/W7147340318",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 72,
+      "matchedKeywords": [
+        "neural network",
+        "precipitation"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 neural network、precipitation、hydrolog、radiation、drought，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Accurate hydrological drought prediction is vital for water management. This study proposes a hybrid model combining Boruta feature selection, convolutional neural network (CNN), and bidirectional long short-term memory (BiLSTM) methods, to predict hydrological drought in the Huaihe River Basin of China. The Boruta algorithm selected key predictors from 31 potential drought-influencing factors. By comparing the established model Boruta-CNN-BiLSTM with other models, including Boruta-CNN-LSTM, Boruta-CNN-XGBoost, Boruta-BiLSTM, Boruta-LSTM, and Boruta-XGBoost, the results show Boruta significantly enhances all models. The Boruta-CNN-BiLSTM model has achieved the highest accuracy across 28 basin grid regions, exhibiting the largest performance gains. Furthermore, the prediction performance of the model is mainly influenced by precipitation, followed by volumetric soil water (0–7 cm), volumetric soil water (7–28 cm), and surface net solar radiation, which has the least impact. It provides enhanced support for basin-scale drought risk assessment and water resources management."
     },
     {
       "id": "W7252596714",
@@ -144,7 +219,7 @@
       "openAlexUrl": "https://openalex.org/W7252596714",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 73,
+      "score": 71,
       "matchedKeywords": [
         "deep learning",
         "tibetan plateau",
@@ -173,7 +248,7 @@
       "openAlexUrl": "https://openalex.org/W7252611264",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 65,
+      "score": 63,
       "matchedKeywords": [
         "monsoon",
         "precipitation"
@@ -196,7 +271,7 @@
       "openAlexUrl": "https://openalex.org/W7252397703",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 63,
+      "score": 62,
       "matchedKeywords": [
         "east asia",
         "monsoon"
@@ -220,7 +295,7 @@
       "openAlexUrl": "https://openalex.org/W7252708263",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 62,
+      "score": 60,
       "matchedKeywords": [
         "shap",
         "precipitation"
@@ -229,94 +304,31 @@
       "abstractEn": "Uninhabited island ecosystems are highly sensitive to environmental changes, and their vegetation phenology serves as an important indicator of their responses to climate change. However, long-term monitoring of vegetation phenology and characterization of its climatic responses on small islands are limited by the spatiotemporal resolution of remote sensing data and the spatial fragmentation of island landscapes. This study investigated uninhabited islands along the coast of Zhejiang Province, China, using an integrated analytical framework combining spatiotemporal fusion of multisource remote sensing data, phenological parameter extraction, spatiotemporal trend analysis, and nonlinear climate–phenology response assessment. The normalized difference vegetation index (NDVI) datasets with high spatial and temporal resolution were generated for 2004–2024, and a double logistic function was applied to extract the start of season (SOS), end of season (EOS), and length of season (LOS). Extreme gradient boosting (XGBoost) models coupled with SHapley Additive exPlanations (SHAP) were employed to investigate nonlinear relationships between vegetation phenology and climatic variables. These results showed that SOS advanced significantly by an average of 0.94 days per year, while EOS was significantly delayed by 1.15 days per year, resulting in an overall lengthening of LOS. Among vegetation types, shrubland exhibited the greatest SOS advancement (1.02 days per year), whereas forest vegetation showed the greatest EOS delay (1.27 days per year). Phenological responses varied across vegetation types due to differing sensitivities to hydrothermal and wind conditions. Higher spring temperatures advanced SOS, while precipitation showed nonlinear effects; locally, spring precipitation and wind speed strongly predicted SOS. Windier autumn–early winter conditions generally delayed EOS. Overall, island climate–phenology relationships are nonlinear, season-dependent, and spatially heterogeneous. The integrated framework developed in this study enables the fine-scale characterization of long-term phenological dynamics and heterogeneous climate–phenology relationships on small islands, providing a methodological foundation and scientific basis for island vegetation monitoring and adaptive management under climate change."
     },
     {
-      "id": "W7155046241",
-      "title": "Atmospheric stability shapes neural network sensitivity across height and time in near surface wind prediction",
+      "id": "W7252950254",
+      "title": "Remote sensing constraints on glacier retreat and downstream hydrology in High Mountain Asia: A critical review",
       "authors": [
-        "John Keithley Difuntorum",
-        "Marwan Katurji",
-        "Jiawei Zhang",
-        "Peyman Zawar‐Reza"
+        "Nadia jabeen",
+        "Mudassir Khushi",
+        "Syeda Saleha Fatim Ali",
+        "Sanna Ullah",
+        "Bilawal Raza",
+        "Sajawal Rehman",
+        "Sajid Ghuffar",
+        "Azka Ramzan"
       ],
-      "journal": "Communications Earth & Environment",
-      "publicationDate": "2026-12-19",
-      "doi": "https://doi.org/10.1038/s43247-026-04316-y",
-      "openAlexUrl": "https://openalex.org/W7155046241",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 56,
-      "matchedKeywords": [
-        "neural network"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 neural network、atmospher，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Near-surface winds reflect turbulence across height and time, but how neural networks use this information remains unclear. Here we show how atmospheric stability shapes the heights, time lags and spatial patterns influencing near-surface wind predictions. We train models on turbulence-resolving simulations of near-neutral, weakly convective and convective boundary layers to predict wind speed at 4.5 m from fields at 50, 100 and 150 m. Attribution and input-replacement tests indicate that models rely most strongly on 50 m information across all regimes. Additional heights improve predictions most under weakly convective conditions. Near-neutral predictions emphasize earlier inputs, whereas convective predictions are more sensitive to recent inputs. Attribution in selected regions highlights elongated streak-like patterns under near-neutral conditions and more localized cellular patterns under convection. Prediction gains from longer input histories eventually saturate, with regime-dependent sampling preferences associated with turbulent flow decorrelation. These findings offer a way to assess neural network dependence on atmospheric information."
-    },
-    {
-      "id": "W7252720520",
-      "title": "Permafrost characterization in Trans-Himalayan Ladakh, India using remote sensing, gridded climate products, and in situ observations",
-      "authors": [
-        "Irfan Rashid",
-        "Imtiyaz Ahmad Bhat",
-        "Shahid Younis Bhat",
-        "Arshid Jehangir",
-        "Ikhlaq Majeed",
-        "Burhan Mehraj Sofi",
-        "RAAJ Ramsankaran"
-      ],
-      "journal": "Environmental Earth Sciences",
-      "publicationDate": "2026-12-17",
-      "doi": "https://doi.org/10.1007/s12665-026-13232-5",
-      "openAlexUrl": "https://openalex.org/W7252720520",
+      "journal": "Sustainable Geosciences: People, Planet and Prosperity",
+      "publicationDate": "2026-12-18",
+      "doi": "https://doi.org/10.1016/j.susgeo.2026.100043",
+      "openAlexUrl": "https://openalex.org/W7252950254",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 56,
+      "score": 60,
       "matchedKeywords": [
-        "himalaya"
+        "precipitation",
+        "high mountain asia"
       ],
-      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 himalaya、climate、temperature、hydrolog，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Permafrost landscapes in the Himalaya play a critical role in regulating hydrological processes, carbon storage, and ecosystem stability. However, their spatial distribution and physicochemical characteristics remain poorly documented, limiting understanding of their sensitivity to climate change. This study presents an integrated assessment of temperature-based permafrost distribution, ground thermal conditions, and topsoil physicochemical properties in the Suru-Zanskar basin, Trans-Himalayan Ladakh. Land Surface Temperature (LST) observations derived from the Moderate Resolution Imaging Spectroradiometer (MODIS) for 2002–2024 were analyzed alongside in situ temperature measurements collected during 2021–2024. Five gridded climate datasets were also evaluated to estimate mean annual air temperature and delineate permafrost zones. The estimated permafrost extent varied among the six products, ranging from 391 km² to 1035 km² (29.4–77.8% of the study area), demonstrating considerable dataset-related uncertainty. The MODIS Terra–Aqua ensemble showed correlations of 0.83 and 0.9 with in situ observations at Drang Drung and Shafat, respectively, although the assessment was based on the same observations used for calibration. Ground temperature and soil moisture records exhibited pronounced seasonal variability and temporal association. Topsoil analyses revealed substantial spatial variability, with pH ranging from 3.75 to 7.88, organic carbon from 0.69 to 29.1%, and organic matter from 1.19 to 50.17%. Nitrogen and phosphorus concentrations also showed distinct spatial patterns. These findings highlight the sensitivity of permafrost extent estimates to the choice of temperature dataset and demonstrate the value of integrating satellite observations, gridded climate products, and field measurements for permafrost assessment in data-scarce mountain regions."
-    },
-    {
-      "id": "W7252589407",
-      "title": "Explainable models describe changing concentration of positive arrowtooth flounder catch density during eastern Bering Sea warming",
-      "authors": [
-        "Peng Lian",
-        "Xindong Pan",
-        "Zhanxian Cui",
-        "Hui Zhang",
-        "Qingpeng Han",
-        "Jing Zhao"
-      ],
-      "journal": "Frontiers in Ecology and Evolution",
-      "publicationDate": "2026-12-16",
-      "doi": "https://doi.org/10.3389/fevo.2026.2017826",
-      "openAlexUrl": "https://openalex.org/W7252589407",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 52,
-      "matchedKeywords": [
-        "explainable"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 explainable、temperature，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Introduction Warming can alter the spatial concentration of demersal fish catches without producing a uniform geographic shift. We examined positive arrowtooth flounder catch density in the eastern Bering Sea using explainable models. Methods The analysis used 3,795 positive survey records from 1993–2019; chronological model comparisons evaluated 1,136 observations in 2014–2019. Results A history-augmented hybrid achieved a pooled R² of 0.501, compared with 0.492 for a shared ExtraTrees anchor. This small gain was uncertain (paired whole-year 95% resampling interval for ΔR², −0.051 to 0.040). A separate physical-only random forest described relative concentration of predicted positive catch density across 118 recurrent stations. Mean bottom temperature increased by 1.64 °C between the 2007–2013 and 2014–2019 periods. Predicted enrichment at 60–85 m increased from 0.076 to 0.464, while enrichment at 140–175 m decreased from 1.649 to 1.227. The deep-minus-shallow predicted log-density contrast declined by 1.97 (conditional 95% year-resampling interval, −2.45 to −1.42). Its direction persisted under fixed reference models, broader station networks, and alternative period boundaries. On identical positive-record station-years at 106 stations, the observed depth contrast also decreased, although the model overestimated the mean temporal increase. Depth, bottom temperature, and preceding spring temperature accounted for 66.4% of mean absolute prediction attribution, not of temporal ecological change. Discussion The results support a weakening of depth concentration within the represented positive-catch observations and conditional predictions. Reduced cold limitation is one plausible explanation, alongside demographic, prey, catchability, and calibration effects. These findings do not estimate encounter probability, whole-shelf redistribution, or stock biomass."
-    },
-    {
-      "id": "W7251739079",
-      "title": "BOUNDARY Ω v10 — Universal Water Continuity, Women and Children's Rights, Disaster Protection, Environmental Governance and Recursive Closure of Closures",
-      "authors": [
-        "Noelia Sanchez"
-      ],
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publicationDate": "2026-12-14",
-      "doi": "https://doi.org/10.5281/zenodo.25173669",
-      "openAlexUrl": "https://openalex.org/W7251739079",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 52,
-      "matchedKeywords": [
-        "artificial intelligence"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 artificial intelligence、climate、weather，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "BOUNDARY Ω v10 constitutes a cumulative interdisciplinary consolidation of the Recoverability-Constrained Systems (RCS) and Continuity Science research programme, integrating foundational mathematics, constitutional governance, water security, environmental protection, women's and children's rights, disaster risk management, artificial intelligence, infrastructure continuity and recursive recoverability. The architecture encompasses foundational primitives, axioms, invariants, constitutional articles, operative clauses, legal interfaces, operational standards, conceptual completeness, adversarial verification, evidence preservation, accountability, restoration, succession and recursive closure of closures. Its scope includes water in its physical forms and ecological systems; oceans, rivers, reservoirs, dams, drainage, groundwater, sanitation, contamination, climate adaptation, weather-related risks, catastrophe prevention, early-warning systems, evacuation, emergency healthcare, humanitarian protection and equitable access to essential resources. The publication incorporates protections for women, children, vulnerable populations and future generations, including bodily autonomy, consent, dignity, equality, financial independence, safeguarding, education, healthcare and access to justice. It also includes an attributed author testimony concerning suspected unequal access to weather-control technologies and an international request for independent investigation, transparency, evidence preservation, lawful corrective action and scientifically feasible environmental restoration. The testimony is distinguished from independently verified scientific findings. The consolidated architecture applies recoverability-constrained admissibility to human, biological, ecological, technological, financial, governmental and future-developed systems, including the governance and verification mechanisms themselves. Its supreme objective is the preservation of existence, life, dignity, autonomy, peace, ecological integrity and recoverable future possibilities through every materially consequential transformation. Terminal closure is defined relative to distinguishable conditions, available evidence and the declared operational scope. Materially relevant new evidence requires reopening. This publication constitutes a research synthesis, proposed constitutional instrument and operational governance architecture. It does not independently establish legal adoption, empirical validation or absolute completeness. Foundational architecture: Zero-Distinction Boundary. Author: Noelia Sofía Sánchez. Organisation: Interval Studio Ltd. Research programme: Recoverability-Constrained Systems / Continuity Science. Edition: BOUNDARY Ω v10.Publication year: 2026."
+      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 high mountain asia、precipitation、hydrolog、snow，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "How much can a satellite observation of a glacier tell us about water reaching a downstream user? In High Mountain Asia, this question links glacier mass loss to dry season water supply and flood preparedness. Study reviewed 75 sources and mapped the endpoints of 163 records from an archived OpenAlex search. A separate, purposive appraisal of 32 cited studies examined how individual claims were supported. The map contained 89 studies ending at a derived physical variable, 52 reaching a hydrological or event process attribution, 15 examining exposure or a decision, and seven contextual records. For the appraisal, we checked the relevant full text methods or results in 24 studies and restricted eight to the information in their abstracts or publication records. For 2000–2018, a geodetic assessment covering nearly the entire regional glacier inventory estimated glacier mass change at −19.0 ± 2.5 Gt yr⁻¹. Translating that storage loss into seasonal discharge requires precipitation, snow and ice melt, storage, and routing at a specified outlet. At Shisper Glacier, satellite observations traced repeated lake drainage after a surge, while estimating the consequences for a bridge requires a release scenario and a flood path. These examples show how the evidence needed for a decision changes with scale. The counts describe a single search and a selected appraisal."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:32:16.598Z",
+  "generatedAt": "2026-12-25T06:43:01.460Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -30,7 +30,7 @@
       "openAlexUrl": "https://openalex.org/W7252553165",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 88,
+      "score": 86,
       "matchedKeywords": [
         "machine learning",
         "deep learning",
@@ -61,7 +61,7 @@
       "openAlexUrl": "https://openalex.org/W7253814553",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 86,
+      "score": 85,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -87,7 +87,7 @@
       "openAlexUrl": "https://openalex.org/W7252750084",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 82,
+      "score": 81,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -113,7 +113,7 @@
       "openAlexUrl": "https://openalex.org/W7253973129",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 81,
+      "score": 79,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -139,7 +139,7 @@
       "openAlexUrl": "https://openalex.org/W7253979141",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 81,
+      "score": 79,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -168,7 +168,7 @@
       "openAlexUrl": "https://openalex.org/W7252552441",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 73,
+      "score": 71,
       "matchedKeywords": [
         "yangtze",
         "precipitation",
@@ -194,7 +194,7 @@
       "openAlexUrl": "https://openalex.org/W7147340318",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 72,
+      "score": 70,
       "matchedKeywords": [
         "neural network",
         "precipitation"
@@ -219,7 +219,7 @@
       "openAlexUrl": "https://openalex.org/W7252596714",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 71,
+      "score": 70,
       "matchedKeywords": [
         "deep learning",
         "tibetan plateau",
@@ -248,13 +248,40 @@
       "openAlexUrl": "https://openalex.org/W7252611264",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 63,
+      "score": 62,
       "matchedKeywords": [
         "monsoon",
         "precipitation"
       ],
       "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 monsoon、precipitation、climate、rainfall，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Introduction Rainfall erosivity is a core indicator for assessing soil erosion risk. Clarifying its spatio-temporal evolution and driving mechanisms holds great significance for soil and water conservation. Methods Based on monthly precipitation from 139 meteorological stations in the north-south climate transitional zone of China from 1901 to 2023, rainfall erosivity was calculated using the Wischmeier empirical formula. The trend coefficient analysis, Mann-Kendall test, and spatial auto-correlation analysis were adopted to systematically investigate spatio-temporal evolution of rainfall erosivity in current study. Results The results indicated that rainfall erosivity during 1901 to 2023 in the north-south climate transitional zone of China showed an overall increasing trend with an annual average change rate of 0.11%. The multiyear average rainfall erosivity was 3154.44 MJ mm hm -2 h -1, and the rainfall erosivity presented regional variation with pattern of increasing in the west and decreasing in the east. Rainfall erosivity exhibited significant seasonal differences, with summer rainfall erosivity contributing the most to the annual total, reaching 63.73%. The multi-year average rainfall erosivity, as well as rainfall erosivity in spring, summer and winter, all presented a pattern of decreasing from southeast to northwest. The spatial pattern of autumn rainfall erosivity showed an inverse characteristic. The annual and seasonal rainfall erosivity exhibited significant positive spatial auto-correlation. High-value clusters were concentrated in the Dabie Mountains, while low-value clusters were distributed in the western Qinling Mountains. Discussion In the future study, the driving mechanism of rainfall erosivity under the coupling of monsoon and terrain should be investigated. The results provide scientific basis and guidance for soil erosion risk prevention, soil and water conservation planning and ecological management in the climate transitional zone."
+    },
+    {
+      "id": "W7253990627",
+      "title": "Vegetation-mediated hydrometeorological drivers of soil evaporation across the typical loess region of Loess Plateau",
+      "authors": [
+        "Yue Lu",
+        "Wei Dong Xiang",
+        "Cong Xie",
+        "Keke Ma",
+        "Weiwen Yi",
+        "Yu Zhang",
+        "Yuye Qin",
+        "Shengnan Zhang"
+      ],
+      "journal": "Journal of Hydrology: Regional Studies",
+      "publicationDate": "2026-12-22",
+      "doi": "https://doi.org/10.1016/j.ejrh.2026.104357",
+      "openAlexUrl": "https://openalex.org/W7253990627",
+      "topic": "east-asia",
+      "topicLabel": "东亚气候",
+      "score": 61,
+      "matchedKeywords": [
+        "precipitation",
+        "plateau"
+      ],
+      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 precipitation、hydrolog，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Study region The typical loess region of Loess Plateau, China Study focus This study investigated soil evaporation loss fraction ( f ) and its environmental controls under forestland (FV) and cropland (CV) in the typical loess region of the Loess Plateau (TLR). Regional-scale paired sampling was conducted by integrating soil water content (SWC), stable hydrogen and oxygen isotopes (δ 2 H and δ 18 O), lc-excess, and meteorological data. New hydrological insights for the region CV had higher SWC than FV, with regional mean values of 10.89% and 8.84%, respectively, and significant differences occurring mainly below the 0–20 cm surface layer. However, FV and CV exhibited comparable mean δ 18 O and f values (-7.38‰/17.12% and −7.30‰/17.40%, respectively), which showed no consistent FV-CV differences across sites or soil depths. The 7-day antecedent precipitation (P7d), surface wind speed (Ws), and aridity index (AI) were the main environmental factors associated with f . P7d and Ws were significant under both vegetation types, whereas AI was significant only under FV. The results suggest that forestland may have limited effects on reducing soil evaporation while increasing soil water consumption during sampling period in TLR. These findings improve understanding of vegetation-water interactions and provide insights for sustainable ecological restoration in water-limited regions."
     },
     {
       "id": "W7252397703",
@@ -271,7 +298,7 @@
       "openAlexUrl": "https://openalex.org/W7252397703",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 62,
+      "score": 61,
       "matchedKeywords": [
         "east asia",
         "monsoon"
@@ -295,40 +322,13 @@
       "openAlexUrl": "https://openalex.org/W7252708263",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 60,
+      "score": 59,
       "matchedKeywords": [
         "shap",
         "precipitation"
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 shap、climate、precipitation，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Uninhabited island ecosystems are highly sensitive to environmental changes, and their vegetation phenology serves as an important indicator of their responses to climate change. However, long-term monitoring of vegetation phenology and characterization of its climatic responses on small islands are limited by the spatiotemporal resolution of remote sensing data and the spatial fragmentation of island landscapes. This study investigated uninhabited islands along the coast of Zhejiang Province, China, using an integrated analytical framework combining spatiotemporal fusion of multisource remote sensing data, phenological parameter extraction, spatiotemporal trend analysis, and nonlinear climate–phenology response assessment. The normalized difference vegetation index (NDVI) datasets with high spatial and temporal resolution were generated for 2004–2024, and a double logistic function was applied to extract the start of season (SOS), end of season (EOS), and length of season (LOS). Extreme gradient boosting (XGBoost) models coupled with SHapley Additive exPlanations (SHAP) were employed to investigate nonlinear relationships between vegetation phenology and climatic variables. These results showed that SOS advanced significantly by an average of 0.94 days per year, while EOS was significantly delayed by 1.15 days per year, resulting in an overall lengthening of LOS. Among vegetation types, shrubland exhibited the greatest SOS advancement (1.02 days per year), whereas forest vegetation showed the greatest EOS delay (1.27 days per year). Phenological responses varied across vegetation types due to differing sensitivities to hydrothermal and wind conditions. Higher spring temperatures advanced SOS, while precipitation showed nonlinear effects; locally, spring precipitation and wind speed strongly predicted SOS. Windier autumn–early winter conditions generally delayed EOS. Overall, island climate–phenology relationships are nonlinear, season-dependent, and spatially heterogeneous. The integrated framework developed in this study enables the fine-scale characterization of long-term phenological dynamics and heterogeneous climate–phenology relationships on small islands, providing a methodological foundation and scientific basis for island vegetation monitoring and adaptive management under climate change."
-    },
-    {
-      "id": "W7252950254",
-      "title": "Remote sensing constraints on glacier retreat and downstream hydrology in High Mountain Asia: A critical review",
-      "authors": [
-        "Nadia jabeen",
-        "Mudassir Khushi",
-        "Syeda Saleha Fatim Ali",
-        "Sanna Ullah",
-        "Bilawal Raza",
-        "Sajawal Rehman",
-        "Sajid Ghuffar",
-        "Azka Ramzan"
-      ],
-      "journal": "Sustainable Geosciences: People, Planet and Prosperity",
-      "publicationDate": "2026-12-18",
-      "doi": "https://doi.org/10.1016/j.susgeo.2026.100043",
-      "openAlexUrl": "https://openalex.org/W7252950254",
-      "topic": "tibetan-plateau",
-      "topicLabel": "青藏高原",
-      "score": 60,
-      "matchedKeywords": [
-        "precipitation",
-        "high mountain asia"
-      ],
-      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 high mountain asia、precipitation、hydrolog、snow，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "How much can a satellite observation of a glacier tell us about water reaching a downstream user? In High Mountain Asia, this question links glacier mass loss to dry season water supply and flood preparedness. Study reviewed 75 sources and mapped the endpoints of 163 records from an archived OpenAlex search. A separate, purposive appraisal of 32 cited studies examined how individual claims were supported. The map contained 89 studies ending at a derived physical variable, 52 reaching a hydrological or event process attribution, 15 examining exposure or a decision, and seven contextual records. For the appraisal, we checked the relevant full text methods or results in 24 studies and restricted eight to the information in their abstracts or publication records. For 2000–2018, a geodetic assessment covering nearly the entire regional glacier inventory estimated glacier mass change at −19.0 ± 2.5 Gt yr⁻¹. Translating that storage loss into seasonal discharge requires precipitation, snow and ice melt, storage, and routing at a specified outlet. At Shisper Glacier, satellite observations traced repeated lake drainage after a surge, while estimating the consequences for a bridge requires a release scenario and a flood path. These examples show how the evidence needed for a decision changes with scale. The counts describe a single search and a selected appraisal."
     }
   ]
 }

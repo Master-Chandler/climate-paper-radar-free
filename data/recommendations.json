@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:43:01.460Z",
+  "generatedAt": "2026-12-26T06:25:37.918Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -30,7 +30,7 @@
       "openAlexUrl": "https://openalex.org/W7252553165",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 86,
+      "score": 85,
       "matchedKeywords": [
         "machine learning",
         "deep learning",
@@ -41,6 +41,37 @@
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、deep learning、explainable、shap、causal，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Fine particulate matter (PM2 . 5) is a major air pollutant and public health concern in Bangladesh, where exposure levels remain high. Reliable estimation of PM2 . 5 concentrations is important for air-quality assessment and environmental monitoring. This study aims to develop and systematically evaluate machine learning models for contemporaneous PM2 . 5 concentration estimation across Bangladesh while providing interpretable insights into the features influencing model predictions. Three years (2023–2025) of hourly air-quality and meteorological data were collected from nine monitoring sites across Bangladesh, yielding 106,453 observations. The dataset included NO, NO 2 , NO x , CO, temperature, wind speed, wind direction, and temporal and spatial information. A comprehensive preprocessing pipeline incorporating data cleaning, cyclical feature engineering, and multicollinearity assessment was applied. Classical regression, tree-based ensemble, deep learning, and hybrid ensemble models were developed and evaluated using MAE, RMSE, R 2 , and adjusted R 2 . Model performance was initially assessed using a random 80:20 train–test split. Additional chronological holdout and Leave-One-Station-Out (LOSO) evaluations were conducted to examine temporal and spatial generalization, respectively. Friedman and Nemenyi statistical tests were employed to assess differences among model performances. To enhance model transparency and interpretability, Explainable Artificial Intelligence (XAI) was incorporated using SHAP (SHapley Additive Explanations) to quantify feature contributions and identify influential predictive features. Under the random 80:20 evaluation, the Stacking Ensemble achieved an R 2 of 0.7109, RMSE of 39.53 μg/m 3 , and MAE of 22.69 μg/m 3 , while the proposed Hybrid Deep-Tree model performed comparably, achieving an R 2 of approximately 0.709 and RMSE of 39.68 μg/m 3 . Given the small performance difference, these results do not establish definitive statistical superiority of the Stacking Ensemble over the Hybrid Deep-Tree model. The Stacking Ensemble achieved R 2 values of 0.6859 and 0.6559 under chronological holdout and LOSO evaluations, respectively, indicating reduced performance under temporally and spatially independent evaluation settings. SHAP analysis identified month and monitoring-site information as influential predictive features, alongside environmental variables such as carbon monoxide and temperature. These findings describe feature contributions to model predictions rather than establish causal environmental relationships. Overall, this study provides a comparative benchmark for contemporaneous PM2 . 5 estimation across the investigated monitoring sites in Bangladesh. Future research should investigate operational forecasting at explicitly defined pre-diction horizons and evaluate the framework under real-world deployment conditions."
+    },
+    {
+      "id": "W7254318465",
+      "title": "Polar Ocean Heat in a Changing Climate: Symmetries and Asymmetries Between Earth's Hemispheres",
+      "authors": [
+        "Lu Zhou",
+        "Milena Veneziani",
+        "Wilma G. C. Huneke",
+        "Francisco Machín",
+        "Xiaoming Hu",
+        "Nathaniel Lee Bindoff",
+        "Hailong Liu",
+        "Qiang Wang"
+      ],
+      "journal": "Preprint / Unknown source",
+      "publicationDate": "2026-12-24",
+      "doi": "https://doi.org/10.5194/egusphere-2026-7933",
+      "openAlexUrl": "https://openalex.org/W7254318465",
+      "topic": "polar",
+      "topicLabel": "极地气候",
+      "score": 85,
+      "matchedKeywords": [
+        "antarctic",
+        "sea ice",
+        "polar",
+        "greenland",
+        "arctic",
+        "southern ocean"
+      ],
+      "whyRelevantZh": "归入“极地气候”：标题或摘要命中 antarctic、sea ice、polar、greenland、arctic，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "The polar oceans regulate Earth’s climate by absorbing, transporting and releasing heat, yet the Arctic and Southern Oceans are commonly studied separately. This review synthesizes the processes that govern poleward ocean heat transport and discusses how physical processes shared by both hemispheres lead to common as well as contrasting climatic consequences, depending on their geographic setting. We distinguish heat uptake through atmospheric forcing and coupled atmosphere–sea ice–ocean exchanges from heat redistribution through large-scale circulation, tracing heat transport from the global oceans to polar continental shelves, fjords and ice-shelf cavities. In the semi-enclosed, strongly stratified Arctic Ocean, Atlantic and Pacific inflows supply heat through well-identified gateways. That heat may be released along inflow pathways or retained beneath the halocline, while sea ice loss and Atlantification are impacting heat exchanges between the surface, ocean interior and continental shelves. In the circumpolar Southern Ocean, the Antarctic Circumpolar Current and continental-slope fronts regulate the poleward transfer of warm deep waters. Shelf-water transformation and dense-water export connect the Antarctic margins to the abyssal ocean. In both hemispheres, shelf troughs and local circulation control how ocean heat reaches the ice: through fjords to Greenland's marine-terminating glaciers, and through cavities beneath Antarctic ice shelves. Northern-southern hemisphere contrasts shape global impacts: Arctic changes are closely linked to freshwater export, subpolar North Atlantic convection and Atlantic Meridional Overturning Circulation (to which the Arctic Ocean may contribute more directly as dense-water formation shifts northward in a warming climate), whereas Antarctic changes strongly influence Antarctic Bottom Water formation, abyssal ventilation and long-term heat and carbon storage. In both polar regions, evolving heat pathways affect sea ice, ice-sheet mass loss, sea level, stratification, carbon uptake, ecosystems, and regional extremes. Major uncertainties arise from sparse year-round observations, poorly resolved boundary and shelf processes, and the challenge of separating forced trends from internal variability. We identify a coordinated cross-polar strategy that integrates sustained observations, process-resolving and coupled models, and common heat, freshwater and transformation diagnostics to improve understanding and projections of high-latitude climate change."
     },
     {
       "id": "W7253814553",
@@ -61,7 +92,7 @@
       "openAlexUrl": "https://openalex.org/W7253814553",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 85,
+      "score": 84,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -87,7 +118,7 @@
       "openAlexUrl": "https://openalex.org/W7252750084",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 81,
+      "score": 79,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -113,7 +144,7 @@
       "openAlexUrl": "https://openalex.org/W7253973129",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 79,
+      "score": 78,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -139,7 +170,7 @@
       "openAlexUrl": "https://openalex.org/W7253979141",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 79,
+      "score": 78,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -168,7 +199,7 @@
       "openAlexUrl": "https://openalex.org/W7252552441",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 71,
+      "score": 70,
       "matchedKeywords": [
         "yangtze",
         "precipitation",
@@ -194,40 +225,13 @@
       "openAlexUrl": "https://openalex.org/W7147340318",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 70,
+      "score": 69,
       "matchedKeywords": [
         "neural network",
         "precipitation"
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 neural network、precipitation、hydrolog、radiation、drought，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Accurate hydrological drought prediction is vital for water management. This study proposes a hybrid model combining Boruta feature selection, convolutional neural network (CNN), and bidirectional long short-term memory (BiLSTM) methods, to predict hydrological drought in the Huaihe River Basin of China. The Boruta algorithm selected key predictors from 31 potential drought-influencing factors. By comparing the established model Boruta-CNN-BiLSTM with other models, including Boruta-CNN-LSTM, Boruta-CNN-XGBoost, Boruta-BiLSTM, Boruta-LSTM, and Boruta-XGBoost, the results show Boruta significantly enhances all models. The Boruta-CNN-BiLSTM model has achieved the highest accuracy across 28 basin grid regions, exhibiting the largest performance gains. Furthermore, the prediction performance of the model is mainly influenced by precipitation, followed by volumetric soil water (0–7 cm), volumetric soil water (7–28 cm), and surface net solar radiation, which has the least impact. It provides enhanced support for basin-scale drought risk assessment and water resources management."
-    },
-    {
-      "id": "W7252596714",
-      "title": "From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models",
-      "authors": [
-        "Kexuan Zhang",
-        "Feini Huang",
-        "Paolo Frazzetto",
-        "Gustau Camps-Valls",
-        "Yang Tang",
-        "Jürgen Kurths"
-      ],
-      "journal": "arXiv",
-      "publicationDate": "2026-12-15",
-      "doi": "https://doi.org/10.48550/arxiv.2612.24319",
-      "openAlexUrl": "https://openalex.org/W7252596714",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 70,
-      "matchedKeywords": [
-        "deep learning",
-        "tibetan plateau",
-        "plateau",
-        "teleconnection"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、climate、atmospher、teleconnection，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Climate teleconnections play a fundamental role even in shaping regional climate variability, yet identifying physically meaningful interactions between geographically distant regions remains a longstanding challenge. Conventional correlation-based approaches often overlook nonlinear and directional climate dependencies, whereas deep learning models provide a powerful alternative for learning complex spatiotemporal interactions from data. We propose ClimFlow, a graph-guided state-space framework that reformulates complementary physical graphs of geographic proximity and atmospheric moisture transport as topology-aware ordering policies for selective state-space models. Building upon a trained forecasting model, we further develop a directional counterfactual intervention framework to quantify directed regional influences and identify model-implied directional teleconnections. Experiments on 46 IPCC AR6 land regions demonstrate that ClimFlow consistently outperforms representative GNN- and Transformer-based forecasting baselines. Beyond forecasting, the proposed model-based counterfactual analysis recovers established teleconnection pathways linking the Amazon, Southern Africa, the Middle East, and the South Asia-Tibetan Plateau region, while revealing shared patterns of remote land-atmosphere feedback and potential cascading climate interactions. These findings highlight the potential of ClimFlow as a physically informed hypothesis-generation framework for exploring global climate interactions, bridging predictive modeling and scientific discovery."
     },
     {
       "id": "W7252611264",
@@ -248,7 +252,7 @@
       "openAlexUrl": "https://openalex.org/W7252611264",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 62,
+      "score": 61,
       "matchedKeywords": [
         "monsoon",
         "precipitation"
@@ -275,7 +279,7 @@
       "openAlexUrl": "https://openalex.org/W7253990627",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 61,
+      "score": 60,
       "matchedKeywords": [
         "precipitation",
         "plateau"
@@ -284,27 +288,31 @@
       "abstractEn": "Study region The typical loess region of Loess Plateau, China Study focus This study investigated soil evaporation loss fraction ( f ) and its environmental controls under forestland (FV) and cropland (CV) in the typical loess region of the Loess Plateau (TLR). Regional-scale paired sampling was conducted by integrating soil water content (SWC), stable hydrogen and oxygen isotopes (δ 2 H and δ 18 O), lc-excess, and meteorological data. New hydrological insights for the region CV had higher SWC than FV, with regional mean values of 10.89% and 8.84%, respectively, and significant differences occurring mainly below the 0–20 cm surface layer. However, FV and CV exhibited comparable mean δ 18 O and f values (-7.38‰/17.12% and −7.30‰/17.40%, respectively), which showed no consistent FV-CV differences across sites or soil depths. The 7-day antecedent precipitation (P7d), surface wind speed (Ws), and aridity index (AI) were the main environmental factors associated with f . P7d and Ws were significant under both vegetation types, whereas AI was significant only under FV. The results suggest that forestland may have limited effects on reducing soil evaporation while increasing soil water consumption during sampling period in TLR. These findings improve understanding of vegetation-water interactions and provide insights for sustainable ecological restoration in water-limited regions."
     },
     {
-      "id": "W7252397703",
-      "title": "Seasonal heat storage, evaporation and CO 2 exchange of a deep monsoon reservoir observed by the eddy covariance method",
+      "id": "W7252950254",
+      "title": "Remote sensing constraints on glacier retreat and downstream hydrology in High Mountain Asia: A critical review",
       "authors": [
-        "Jinkyu Hong",
-        "Keunmin Lee",
-        "Je‐Woo Hong",
-        "Sungsoo Jo"
+        "Nadia jabeen",
+        "Mudassir Khushi",
+        "Syeda Saleha Fatim Ali",
+        "Sanna Ullah",
+        "Bilawal Raza",
+        "Sajawal Rehman",
+        "Sajid Ghuffar",
+        "Azka Ramzan"
       ],
-      "journal": "Preprint / Unknown source",
-      "publicationDate": "2026-12-15",
-      "doi": "https://doi.org/10.5194/egusphere-2026-7534",
-      "openAlexUrl": "https://openalex.org/W7252397703",
-      "topic": "east-asia",
-      "topicLabel": "东亚气候",
-      "score": 61,
+      "journal": "Sustainable Geosciences: People, Planet and Prosperity",
+      "publicationDate": "2026-12-18",
+      "doi": "https://doi.org/10.1016/j.susgeo.2026.100043",
+      "openAlexUrl": "https://openalex.org/W7252950254",
+      "topic": "tibetan-plateau",
+      "topicLabel": "青藏高原",
+      "score": 58,
       "matchedKeywords": [
-        "east asia",
-        "monsoon"
+        "precipitation",
+        "high mountain asia"
       ],
-      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 east asia、monsoon、atmospher、temperature、radiation，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Reservoirs differ from land surfaces and natural lakes in how they exchange heat, water and carbon with the atmosphere. Year-round direct flux measurements over deep reservoirs in monsoon Asia remain scarce. Using a year of buoy eddy-covariance measurements over Yongdam Reservoir, Korea, we examined how stratification and heat storage control the exchange of sensible heat (H), latent heat (LE) and CO2 (Fc) in a deep reservoir influenced by the East Asian monsoon. LE dominated the turbulent heat loss, with an annual evaporation of 1014 ± 4 mm. H (773 ± 4 MJ m−2 yr−1) was concentrated in November–January, when the water was on average 6.4 K warmer than the air. Five cold-air outbreaks accounted for 22 % of the November–February H during only 12.5 % of that period. Heat storage accounted for much of the seasonal imbalance between net radiation and the turbulent fluxes. In July–September, however, the upper water column gained more heat than could be explained by the surface energy balance, and the excess was equivalent to 21 % of the annual net radiation. This excess coincided with monsoon inflow and warming of the metalimnion, suggesting lateral heat transport not captured by the surface energy balance. Fc changed from uptake under strong stratification in August (−6.8 g C m−2) to emission during mixed-layer deepening in October–November (16.6 g C m−2). With the default inputs of analyzer time response and sensor separation, the spectral correction overestimated the high-frequency loss of the CO₂ signal and produced an apparent December–February uptake of −26.4 g C m⁻². We therefore fitted the transfer function to the ratio of the measured H₂O and sonic-temperature cospectra; with this in situ correction, the December–February flux was near neutral (−0.5 g C m⁻²). With this correction, the reservoir was a weak CO2 source of 16 ± 3 g C m−2 yr−1. Compared with other lakes and reservoirs, Yongdam evaporated nearly as much as subtropical water bodies and had a higher Bowen ratio (0.31) than the temperate and subtropical sites considered here. These findings highlight the role of the winter monsoon in the heat and water budgets of deep reservoirs in East Asia. They also show that estimates of winter CO2 fluxes from open-path analyzers over ice-free water depend critically on the spectral correction, which should be verified with in situ cospectra."
+      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 high mountain asia、precipitation、hydrolog、snow，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "How much can a satellite observation of a glacier tell us about water reaching a downstream user? In High Mountain Asia, this question links glacier mass loss to dry season water supply and flood preparedness. Study reviewed 75 sources and mapped the endpoints of 163 records from an archived OpenAlex search. A separate, purposive appraisal of 32 cited studies examined how individual claims were supported. The map contained 89 studies ending at a derived physical variable, 52 reaching a hydrological or event process attribution, 15 examining exposure or a decision, and seven contextual records. For the appraisal, we checked the relevant full text methods or results in 24 studies and restricted eight to the information in their abstracts or publication records. For 2000–2018, a geodetic assessment covering nearly the entire regional glacier inventory estimated glacier mass change at −19.0 ± 2.5 Gt yr⁻¹. Translating that storage loss into seasonal discharge requires precipitation, snow and ice melt, storage, and routing at a specified outlet. At Shisper Glacier, satellite observations traced repeated lake drainage after a surge, while estimating the consequences for a bridge requires a release scenario and a flood path. These examples show how the evidence needed for a decision changes with scale. The counts describe a single search and a selected appraisal."
     },
     {
       "id": "W7252708263",
@@ -322,7 +330,7 @@
       "openAlexUrl": "https://openalex.org/W7252708263",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 59,
+      "score": 57,
       "matchedKeywords": [
         "shap",
         "precipitation"

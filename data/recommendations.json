@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:10:54.074Z",
+  "generatedAt": "2026-12-29T07:31:32.654Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -30,7 +30,7 @@
       "openAlexUrl": "https://openalex.org/W7254318465",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 82,
+      "score": 81,
       "matchedKeywords": [
         "antarctic",
         "sea ice",
@@ -61,7 +61,7 @@
       "openAlexUrl": "https://openalex.org/W7253814553",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 81,
+      "score": 79,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -87,7 +87,7 @@
       "openAlexUrl": "https://openalex.org/W7253973129",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 75,
+      "score": 74,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -113,7 +113,7 @@
       "openAlexUrl": "https://openalex.org/W7253979141",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 75,
+      "score": 74,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -122,34 +122,6 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、atmospher、monsoon，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "The Tibetan Plateau (TP) and Southeast Asian low-latitude highlands (SEALLH) shape the Asian monsoon, yet their interaction across successive months remains unresolved. Here we integrate precipitation records, atmospheric diagnostics and model experiments to investigate their hydroclimatic connection. Enhanced May precipitation over the TP precedes June drying across the SEALLH and much of mainland Southeast Asia, with the inverse association strongest in recent decades. Rainfall-related diabatic heating persists into June, accompanied by downstream anticyclonic circulation, subsidence, moisture divergence and soil drying. Prescribed TP heating reproduces the descending response in a linear baroclinic model. Climate large ensembles suggest that external forcing contributes to TP wetting. Observational diagnostics and rainfall composites from the CESM2 members that best reproduce the observed linkage suggest that positive phases of the Interdecadal Pacific Oscillation amplify June drying over the SEALLH following wet Mays over the TP. These findings link rainfall across the two highlands through an atmospheric heating pathway whose downstream effects vary with the Pacific climate state."
-    },
-    {
-      "id": "W4410805922",
-      "title": "Global Ocean and Sea Ice Variability Simulated in Eddy‐Permitting Coupled Models: SINTEX‐F3 and CMIP6 HighResMIP",
-      "authors": [
-        "Yushi Morioka",
-        "Éric Maisonnave",
-        "Sébastien Masson",
-        "Clément Rousset",
-        "Luis Kornblueh",
-        "Marco A. Giorgetta",
-        "Masami Nonaka",
-        "Swadhin Kumar Behera"
-      ],
-      "journal": "Journal of Advances in Modeling Earth Systems",
-      "publicationDate": "2026-12-18",
-      "doi": "https://doi.org/10.1029/2025ms005632",
-      "openAlexUrl": "https://openalex.org/W4410805922",
-      "topic": "polar",
-      "topicLabel": "极地气候",
-      "score": 72,
-      "matchedKeywords": [
-        "antarctic",
-        "sea ice",
-        "arctic"
-      ],
-      "whyRelevantZh": "归入“极地气候”：标题或摘要命中 antarctic、sea ice、arctic、climate、ocean，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Most climate models cannot fully resolve ocean mesoscale eddies with a horizontal scale of approximately 100 km due to computational resource constraints. To mitigate this limitation, an eddy‐permitting climate model with an ocean resolution on the order of 25 km, SINTEX‐F3, was developed. Compared to other eddy‐permitting climate models from CMIP6 HighResMIP, SINTEX‐F3 demonstrates a cold bias in the mid‐high latitudes and a weaker El Niño‐Southern Oscillation (ENSO). Despite this, SINTEX‐F3 realistically reproduces other tropical climate phenomena such as the Atlantic Niño/Niña, indicating less dependence of the phenomena on ENSO in the model. SINTEX‐F3 captures the mesoscale sea surface temperature and surface heat flux variability in some western boundary current regions. SINTEX‐F3 also simulates the mean state and variability of sea ice in the Antarctic more accurately than those in the Arctic. Despite remaining challenges including the cold temperature bias and the underrepresentation of ENSO variability, the model shows strong potential as a tool for simulating and predicting global ocean and sea ice variability on an eddy‐permitting scale."
     },
     {
       "id": "W7147340318",
@@ -167,7 +139,7 @@
       "openAlexUrl": "https://openalex.org/W7147340318",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 66,
+      "score": 64,
       "matchedKeywords": [
         "neural network",
         "precipitation"
@@ -188,7 +160,7 @@
       "openAlexUrl": "https://openalex.org/W7254725747",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 61,
+      "score": 60,
       "matchedKeywords": [
         "causal"
       ],
@@ -207,7 +179,7 @@
       "openAlexUrl": "https://openalex.org/W7254432734",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 58,
+      "score": 56,
       "matchedKeywords": [
         "artificial intelligence"
       ],
@@ -233,40 +205,13 @@
       "openAlexUrl": "https://openalex.org/W7253990627",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 57,
+      "score": 55,
       "matchedKeywords": [
         "precipitation",
         "plateau"
       ],
       "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 precipitation、hydrolog，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Study region The typical loess region of Loess Plateau, China Study focus This study investigated soil evaporation loss fraction ( f ) and its environmental controls under forestland (FV) and cropland (CV) in the typical loess region of the Loess Plateau (TLR). Regional-scale paired sampling was conducted by integrating soil water content (SWC), stable hydrogen and oxygen isotopes (δ 2 H and δ 18 O), lc-excess, and meteorological data. New hydrological insights for the region CV had higher SWC than FV, with regional mean values of 10.89% and 8.84%, respectively, and significant differences occurring mainly below the 0–20 cm surface layer. However, FV and CV exhibited comparable mean δ 18 O and f values (-7.38‰/17.12% and −7.30‰/17.40%, respectively), which showed no consistent FV-CV differences across sites or soil depths. The 7-day antecedent precipitation (P7d), surface wind speed (Ws), and aridity index (AI) were the main environmental factors associated with f . P7d and Ws were significant under both vegetation types, whereas AI was significant only under FV. The results suggest that forestland may have limited effects on reducing soil evaporation while increasing soil water consumption during sampling period in TLR. These findings improve understanding of vegetation-water interactions and provide insights for sustainable ecological restoration in water-limited regions."
-    },
-    {
-      "id": "W7252950254",
-      "title": "Remote sensing constraints on glacier retreat and downstream hydrology in High Mountain Asia: A critical review",
-      "authors": [
-        "Nadia jabeen",
-        "Mudassir Khushi",
-        "Syeda Saleha Fatim Ali",
-        "Sanna Ullah",
-        "Bilawal Raza",
-        "Sajawal Rehman",
-        "Sajid Ghuffar",
-        "Azka Ramzan"
-      ],
-      "journal": "Sustainable Geosciences: People, Planet and Prosperity",
-      "publicationDate": "2026-12-18",
-      "doi": "https://doi.org/10.1016/j.susgeo.2026.100043",
-      "openAlexUrl": "https://openalex.org/W7252950254",
-      "topic": "tibetan-plateau",
-      "topicLabel": "青藏高原",
-      "score": 55,
-      "matchedKeywords": [
-        "precipitation",
-        "high mountain asia"
-      ],
-      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 high mountain asia、precipitation、hydrolog、snow，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "How much can a satellite observation of a glacier tell us about water reaching a downstream user? In High Mountain Asia, this question links glacier mass loss to dry season water supply and flood preparedness. Study reviewed 75 sources and mapped the endpoints of 163 records from an archived OpenAlex search. A separate, purposive appraisal of 32 cited studies examined how individual claims were supported. The map contained 89 studies ending at a derived physical variable, 52 reaching a hydrological or event process attribution, 15 examining exposure or a decision, and seven contextual records. For the appraisal, we checked the relevant full text methods or results in 24 studies and restricted eight to the information in their abstracts or publication records. For 2000–2018, a geodetic assessment covering nearly the entire regional glacier inventory estimated glacier mass change at −19.0 ± 2.5 Gt yr⁻¹. Translating that storage loss into seasonal discharge requires precipitation, snow and ice melt, storage, and routing at a specified outlet. At Shisper Glacier, satellite observations traced repeated lake drainage after a surge, while estimating the consequences for a bridge requires a release scenario and a flood path. These examples show how the evidence needed for a decision changes with scale. The counts describe a single search and a selected appraisal."
     },
     {
       "id": "W7254171739",
@@ -281,34 +226,12 @@
       "openAlexUrl": "https://openalex.org/W7254171739",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 52,
+      "score": 51,
       "matchedKeywords": [
         "precipitation"
       ],
       "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 precipitation、climate，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "The megafossil plant flora of the Minato Formation in northeastern Honshu, Japan, provides an important window to the early Paleocene vegetation and climate of eastern Asia and has been featured in previous treatments of gymnosperms including Ginkgo, Pseudotorellia, and Dioonopsis. The age of the flora is constrained by radiometric dates as 63.4 ± 0.9 Ma. Here we describe the broader systematic composition of plant fossil assemblage from the formation collected at the Yachinaka and Oashizawa localities. The leaf types include three ferns, two Ginkgoales, seven conifers, and 35 angiosperms. Additionally, we recognized 30 reproductive structures. Dominant elements include leaves of Taxodium, Platanus, Trochodendroides, Betulaceae and fruits or seeds of Nordenskioeldia, Deviacer and Bignoniaceae. The florule includes various elements known from other east Asian floras, and some that were widespread in the Paleocene of the Northern Hemisphere. The climate, assessed using the Climate Leaf Analysis Multivariate Program (CLAMP), the Coexistence Approach (CA), and other methods, is inferred as cool temperate conditions with possible winter frost and considerable precipitation without any dry period."
-    },
-    {
-      "id": "W7155046241",
-      "title": "Atmospheric stability shapes neural network sensitivity across height and time in near surface wind prediction",
-      "authors": [
-        "John Keithley Difuntorum",
-        "Marwan Katurji",
-        "Jiawei Zhang",
-        "Peyman Zawar‐Reza"
-      ],
-      "journal": "Communications Earth & Environment",
-      "publicationDate": "2026-12-19",
-      "doi": "https://doi.org/10.1038/s43247-026-04316-y",
-      "openAlexUrl": "https://openalex.org/W7155046241",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 49,
-      "matchedKeywords": [
-        "neural network"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 neural network、atmospher，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Near-surface winds reflect turbulence across height and time, but how neural networks use this information remains unclear. Here we show how atmospheric stability shapes the heights, time lags and spatial patterns influencing near-surface wind predictions. We train models on turbulence-resolving simulations of near-neutral, weakly convective and convective boundary layers to predict wind speed at 4.5 m from fields at 50, 100 and 150 m. Attribution and input-replacement tests indicate that models rely most strongly on 50 m information across all regimes. Additional heights improve predictions most under weakly convective conditions. Near-neutral predictions emphasize earlier inputs, whereas convective predictions are more sensitive to recent inputs. Attribution in selected regions highlights elongated streak-like patterns under near-neutral conditions and more localized cellular patterns under convection. Prediction gains from longer input histories eventually saturate, with regime-dependent sampling preferences associated with turbulent flow decorrelation. These findings offer a way to assess neural network dependence on atmospheric information."
     }
   ]
 }

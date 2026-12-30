@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:31:32.654Z",
+  "generatedAt": "2026-12-30T06:58:27.875Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -30,7 +30,7 @@
       "openAlexUrl": "https://openalex.org/W7254318465",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 81,
+      "score": 80,
       "matchedKeywords": [
         "antarctic",
         "sea ice",
@@ -61,7 +61,7 @@
       "openAlexUrl": "https://openalex.org/W7253814553",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 79,
+      "score": 78,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -71,6 +71,30 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、high mountain asia、plateau、monsoon、precipitation，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Within High Mountain Asia, and particularly in the Southeast Tibetan Plateau (SETP), glacial lakes are critical indicators of cryospheric change and important potential hazard sources. However, most existing studies document annual changes over short periods rather than seasonal area fluctuations. Glacial lakes typically reach maximum extent in summer, when the risk of glacial lake outburst floods and related hazards is substantially elevated, yet summer glacial lake extents remain inadequately documented. The SETP combines one of the world’s fastest-changing cryospheric systems with monsoon-dominated precipitation and rapidly retreating maritime glaciers, making it especially vulnerable to glacial lake expansion and related hazards. This study therefore quantifies seasonal glacial lake changes across the SETP with a two-stage deep-learning method that integrates optical and synthetic aperture radar (SAR) imagery. The method overcomes cloud cover in mountains and supports consistent all-season, regional-scale monitoring of lake dynamics. In total, 10,358 glacial lakes exceeding 0.001 km2 in area were identified across the SETP. Across 40 epochs from 2015 to 2024, total glacial lake area grew at 0.52 ± 0.11 km2 yr−1, a cumulative gain of 1.1%. Superimposed on this trend, summer peaks exceeded winter troughs by 14.6 ± 2.2 km2 on average (mean ± 1 SD across years), which makes summer the most hazard-relevant season. This pattern is especially pronounced among smaller glacial lakes. The inventory turned over continuously, with 53 glacial lakes forming and 32 vanishing. The results suggest that, within the SETP, some glacial lakes may be approaching lateral expansion limits. With ongoing glacier mass loss, future glacial lake growth may occur increasingly through vertical deepening rather than horizontal expansion, with implications for both hazard assessment and water resource management."
+    },
+    {
+      "id": "W7254912404",
+      "title": "Agricultural Vulnerability and Sustainable Adaptation Under Compound Climate Hazards: A Village-Scale Explainable AI Framework for Northeast Thailand",
+      "authors": [
+        "Kaveepoj Banluewong",
+        "Patiwat Littidej",
+        "Jatuphum Juanchaiyaphum",
+        "Witchaya Rattanametawee",
+        "D. C. Slack"
+      ],
+      "journal": "Sustainability",
+      "publicationDate": "2026-12-28",
+      "doi": "https://doi.org/10.3390/su0004728255",
+      "openAlexUrl": "https://openalex.org/W7254912404",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 74,
+      "matchedKeywords": [
+        "explainable",
+        "shap"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 explainable、shap、climate、drought，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Compound climate hazards, particularly the combined occurrence of drought and flood, pose growing challenges to agricultural sustainability in Northeast Thailand. However, most vulnerability assessments treat agricultural land as a homogeneous category and rarely consider the influence of agricultural intensity and landscape composition. This study developed an Agricultural Vulnerability Index (AVI) for 747 villages located in four high-exposure districts of Maha Sarakham Province, Thailand, by integrating agricultural intensity (AII), land-use diversity (LDI), and compound hazard exposure. Villages were classified into AVI quartiles and Critical Vulnerability Zones (CVZs), while XGBoost and SHAP analyses were applied as surrogate modeling tools to examine the relative sensitivity of AVI classifications to their constituent variables. Results identified 101 CVZ villages, with Kosum Phisai District accounting for 61.4% of all CVZs. Correlation analysis indicated that AVI was most strongly associated with agricultural intensity (r = 0.655), followed by land-use diversity (r = −0.523) and hazard exposure (r = 0.477). SHAP analysis similarly indicated that agricultural intensity contributed most strongly to AVI quartile differentiation within the surrogate-model framework. Sensitivity analysis demonstrated that a flood-exposure threshold of 0.05 provided a balanced classification of compound hazards, resulting in the identification of 266 villages (35.6% of the 747 villages) as preliminary candidate locations, compared with more permissive (0.01) and restrictive (0.10) thresholds. The resulting AVI and CVZ framework provides a practical decision-support tool for identifying agricultural vulnerability hotspots and prioritizing adaptation interventions in hazard-prone agricultural landscapes. The proposed AVI–CVZ framework contributes to sustainable agricultural planning by supporting evidence-based allocation of adaptation resources and enhancing the long-term resilience of rural communities exposed to compound climate hazards. The framework also provides a scalable sustainability-monitoring tool that can be adapted to other hazard-prone agricultural regions."
     },
     {
       "id": "W7253973129",
@@ -87,7 +111,7 @@
       "openAlexUrl": "https://openalex.org/W7253973129",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 74,
+      "score": 73,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -113,7 +137,7 @@
       "openAlexUrl": "https://openalex.org/W7253979141",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 74,
+      "score": 73,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -139,7 +163,7 @@
       "openAlexUrl": "https://openalex.org/W7147340318",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 64,
+      "score": 63,
       "matchedKeywords": [
         "neural network",
         "precipitation"
@@ -160,7 +184,7 @@
       "openAlexUrl": "https://openalex.org/W7254725747",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 60,
+      "score": 58,
       "matchedKeywords": [
         "causal"
       ],
@@ -179,7 +203,7 @@
       "openAlexUrl": "https://openalex.org/W7254432734",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 56,
+      "score": 55,
       "matchedKeywords": [
         "artificial intelligence"
       ],
@@ -205,13 +229,36 @@
       "openAlexUrl": "https://openalex.org/W7253990627",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 55,
+      "score": 54,
       "matchedKeywords": [
         "precipitation",
         "plateau"
       ],
       "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 precipitation、hydrolog，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Study region The typical loess region of Loess Plateau, China Study focus This study investigated soil evaporation loss fraction ( f ) and its environmental controls under forestland (FV) and cropland (CV) in the typical loess region of the Loess Plateau (TLR). Regional-scale paired sampling was conducted by integrating soil water content (SWC), stable hydrogen and oxygen isotopes (δ 2 H and δ 18 O), lc-excess, and meteorological data. New hydrological insights for the region CV had higher SWC than FV, with regional mean values of 10.89% and 8.84%, respectively, and significant differences occurring mainly below the 0–20 cm surface layer. However, FV and CV exhibited comparable mean δ 18 O and f values (-7.38‰/17.12% and −7.30‰/17.40%, respectively), which showed no consistent FV-CV differences across sites or soil depths. The 7-day antecedent precipitation (P7d), surface wind speed (Ws), and aridity index (AI) were the main environmental factors associated with f . P7d and Ws were significant under both vegetation types, whereas AI was significant only under FV. The results suggest that forestland may have limited effects on reducing soil evaporation while increasing soil water consumption during sampling period in TLR. These findings improve understanding of vegetation-water interactions and provide insights for sustainable ecological restoration in water-limited regions."
+    },
+    {
+      "id": "W7253821504",
+      "title": "Sub-daily precipitation extremes sharpen with stronger cooling and calmer winds under warming",
+      "authors": [
+        "Haoyu Jin",
+        "Jianfeng Li",
+        "Yongqin David Chen",
+        "Faith Ka Shun Chan",
+        "Haiyun Shi"
+      ],
+      "journal": "Journal of Hydrology",
+      "publicationDate": "2026-12-21",
+      "doi": "https://doi.org/10.1016/j.jhydrol.2026.137067",
+      "openAlexUrl": "https://openalex.org/W7253821504",
+      "topic": "east-asia",
+      "topicLabel": "东亚气候",
+      "score": 52,
+      "matchedKeywords": [
+        "precipitation"
+      ],
+      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 precipitation、atmospher、temperature、rainfall，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Unlike daily-scale or longer-duration events, sub-daily extremes cause highly localized and abrupt water hazards, such as urban waterlogging, due to their greater spatial and temporal heterogeneity. Using the 3-hour high-resolution China Meteorological Forcing Dataset (CMFD) from 1979 to 2018, this study investigates the spatiotemporal evolution of sub-daily extreme precipitation events and their interactions with temperature and wind speed (WS) across three phases: 3 h before, during, and after the storm peak (i.e., annual maximum 3-hour precipitation). Our results reveal that the temporal structure of these events has become increasingly concentrated around the peak. Specifically, storm peak intensity has increased significantly, while pre- and post-peak precipitation shows no significant trends or even suppression. This temporal concentration is driven by thermodynamic constraints: rising temperatures enhance the atmosphere’s moisture-holding capacity (following the Clausius-Clapeyron relation), thereby amplifying peak precipitation, while simultaneously suppressing moisture convergence before and after the peak. Furthermore, we find that extreme precipitation induces significant surface cooling, an effect that has strengthened over the decades. This intensification is primarily attributed to enhanced evaporative cooling associated with more intense rainfall. Consequently, this pronounced cooling stabilizes the lower atmosphere, which suppresses subsequent wind conditions and leads to an intensifying weakening effect on post-peak WS over time. These findings highlight the complex thermodynamic and dynamic feedbacks between extreme rainfall, temperature, and wind, providing crucial insights for improving compound disaster risk assessment."
     },
     {
       "id": "W7254171739",
@@ -226,7 +273,7 @@
       "openAlexUrl": "https://openalex.org/W7254171739",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 51,
+      "score": 50,
       "matchedKeywords": [
         "precipitation"
       ],

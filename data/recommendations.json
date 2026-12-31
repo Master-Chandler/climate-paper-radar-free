@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:58:27.875Z",
+  "generatedAt": "2026-12-31T07:02:12.653Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -30,7 +30,7 @@
       "openAlexUrl": "https://openalex.org/W7254318465",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 80,
+      "score": 78,
       "matchedKeywords": [
         "antarctic",
         "sea ice",
@@ -61,7 +61,7 @@
       "openAlexUrl": "https://openalex.org/W7253814553",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 78,
+      "score": 77,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -88,7 +88,7 @@
       "openAlexUrl": "https://openalex.org/W7254912404",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 74,
+      "score": 73,
       "matchedKeywords": [
         "explainable",
         "shap"
@@ -111,7 +111,7 @@
       "openAlexUrl": "https://openalex.org/W7253973129",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 73,
+      "score": 71,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -137,7 +137,7 @@
       "openAlexUrl": "https://openalex.org/W7253979141",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 73,
+      "score": 71,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -146,6 +146,32 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、atmospher、monsoon，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "The Tibetan Plateau (TP) and Southeast Asian low-latitude highlands (SEALLH) shape the Asian monsoon, yet their interaction across successive months remains unresolved. Here we integrate precipitation records, atmospheric diagnostics and model experiments to investigate their hydroclimatic connection. Enhanced May precipitation over the TP precedes June drying across the SEALLH and much of mainland Southeast Asia, with the inverse association strongest in recent decades. Rainfall-related diabatic heating persists into June, accompanied by downstream anticyclonic circulation, subsidence, moisture divergence and soil drying. Prescribed TP heating reproduces the descending response in a linear baroclinic model. Climate large ensembles suggest that external forcing contributes to TP wetting. Observational diagnostics and rainfall composites from the CESM2 members that best reproduce the observed linkage suggest that positive phases of the Interdecadal Pacific Oscillation amplify June drying over the SEALLH following wet Mays over the TP. These findings link rainfall across the two highlands through an atmospheric heating pathway whose downstream effects vary with the Pacific climate state."
+    },
+    {
+      "id": "W7221111350",
+      "title": "A monthly 250 m Vegetation Drought Resistance Index (VDRI) dataset for China from 2000 to 2022",
+      "authors": [
+        "Jinyang Wang",
+        "Zhenfeng Shao",
+        "Peng Fu",
+        "Jiahui Chang",
+        "Menghao Du",
+        "Shuzhe Huang",
+        "Zhuohong Li",
+        "Fei Yang"
+      ],
+      "journal": "Scientific Data",
+      "publicationDate": "2026-12-30",
+      "doi": "https://doi.org/10.1038/s41597-026-08403-9",
+      "openAlexUrl": "https://openalex.org/W7221111350",
+      "topic": "east-asia",
+      "topicLabel": "东亚气候",
+      "score": 63,
+      "matchedKeywords": [
+        "precipitation"
+      ],
+      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 precipitation、atmospher、temperature、drought，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Global warming is increasing the frequency and intensity of extreme droughts, threatening terrestrial ecosystem structure and function. However, existing indices often fail to provide a comprehensive representation of the water cycle, and high-resolution datasets for characterizing vegetation responses to drought remain limited. To address this gap, we first developed a monthly Vertical Composite Drought Index (VCDI) by integrating precipitation, surface runoff, soil moisture, and groundwater storage anomalies. This index summarizes multidimensional water constraints across the “atmosphere-surface-subsurface” continuum and captures cumulative effects of drought across multiple timescales. Furthermore, VCDI, land surface temperature, and vegetation greenness were combined to produce a monthly Vegetation Drought Resistance Index (VDRI) dataset for China at 250 m resolution from 2000 to 2022. Multi-source evaluations indicate that VDRI provides spatially detailed and temporally consistent information on vegetation conditions under concurrent hydroclimatic and thermal stress. The datasets support ecosystem assessment, ecological drought monitoring, wildfire risk analysis, and benchmarking for drought-impact studies and related ecological models."
     },
     {
       "id": "W7147340318",
@@ -163,7 +189,7 @@
       "openAlexUrl": "https://openalex.org/W7147340318",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 63,
+      "score": 61,
       "matchedKeywords": [
         "neural network",
         "precipitation"
@@ -184,7 +210,7 @@
       "openAlexUrl": "https://openalex.org/W7254725747",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 58,
+      "score": 57,
       "matchedKeywords": [
         "causal"
       ],
@@ -203,7 +229,7 @@
       "openAlexUrl": "https://openalex.org/W7254432734",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 55,
+      "score": 53,
       "matchedKeywords": [
         "artificial intelligence"
       ],
@@ -229,7 +255,7 @@
       "openAlexUrl": "https://openalex.org/W7253990627",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 54,
+      "score": 53,
       "matchedKeywords": [
         "precipitation",
         "plateau"
@@ -253,7 +279,7 @@
       "openAlexUrl": "https://openalex.org/W7253821504",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 52,
+      "score": 50,
       "matchedKeywords": [
         "precipitation"
       ],
@@ -273,7 +299,7 @@
       "openAlexUrl": "https://openalex.org/W7254171739",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 50,
+      "score": 48,
       "matchedKeywords": [
         "precipitation"
       ],

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:02:12.653Z",
+  "generatedAt": "2027-01-01T07:26:37.690Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -11,6 +11,82 @@
     ]
   },
   "papers": [
+    {
+      "id": "W7220363664",
+      "title": "Explainable Deep Learning Reveals Future Changes in East Asian Extreme Winter Predictability",
+      "authors": [
+        "Seo‐Young Jo",
+        "Jeong-Hwan Kim",
+        "Daehyun Kang",
+        "Jae-Heung Park",
+        "Seung‐Ki Min",
+        "Minju Kim",
+        "Mi‐Kyung Sung"
+      ],
+      "journal": "npj Climate and Atmospheric Science",
+      "publicationDate": "2026-12-30",
+      "doi": "https://doi.org/10.1038/s41612-026-01564-9",
+      "openAlexUrl": "https://openalex.org/W7220363664",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 90,
+      "matchedKeywords": [
+        "deep learning",
+        "explainable",
+        "neural network",
+        "tropical pacific"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 deep learning、explainable、neural network、climate、circulation，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Deep learning-based approaches have emerged as powerful tools for seasonal prediction, yet their skill remains limited for extreme anomalies, and warming climates may alter predictability sources. Here we present a convolutional neural network (CNN)-based framework to assess how seasonal predictability changes in a future climate, focusing on East Asian extreme winters. Our CNN, trained on CESM2-LENS simulations for historical and SSP3-7.0 scenarios and optimized with Amplitude Focal Loss, reliably captures seasonal mean and extreme temperatures. Overall prediction skill increases in the future climate, with warm winter extremes becoming more predictable while cold extremes show little change. Using Integrated Gradients, an explainable AI method, we show this future asymmetry is linked to enhanced sensitivity of East Asian winter temperatures to tropical Pacific SST under background warming, where warm-phase SST more effectively drives extratropical circulation changes. Our framework provides a useful tool for exploring how seasonal predictability mechanisms evolve under climate change."
+    },
+    {
+      "id": "W7223134167",
+      "title": "A snow-jet bridging mechanism driving the Afro-Asian summer monsoon precipitation dipole",
+      "authors": [
+        "Chao Zhang",
+        "Anmin Duan"
+      ],
+      "journal": "npj Climate and Atmospheric Science",
+      "publicationDate": "2026-12-30",
+      "doi": "https://doi.org/10.1038/s41612-026-01582-7",
+      "openAlexUrl": "https://openalex.org/W7223134167",
+      "topic": "tibetan-plateau",
+      "topicLabel": "青藏高原",
+      "score": 85,
+      "matchedKeywords": [
+        "causal",
+        "monsoon",
+        "precipitation",
+        "tibetan plateau",
+        "plateau"
+      ],
+      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、monsoon、precipitation、drought，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "The Afro-Asian summer monsoon precipitation sustains billions of people across the two continents, and its variability strongly affects water supply, irrigation, and drought-flood risks. While this variability has been linked to air-sea interactions, its connection with land-surface signals remains unclear. Using large-ensemble snow perturbation experiments and information flow causal analysis, we show that reduced Tibetan Plateau snow cover (TPS) contributes to a dipole pattern in Afro-Asian summer monsoon precipitation: positive anomalies over tropical Africa and negative anomalies over South Asia. This relationship is modulated by an accelerated tropical easterly jet (TEJ). Reduced TPS enhances thermal heating, exciting an upper-level anticyclonic anomaly. The easterly flow along its southern flank intensifies the TEJ, enhancing moisture transport toward tropical Africa and reinforcing the low-level anticyclonic anomaly over South Asia, resulting in a dipole precipitation pattern. Since 2006, TPS extent has stayed below 9% (a transition after which the TPS-TEJ coupling substantially weakens), raising uncertainty in future projections of Afro-Asian monsoon under continued warming and TPS loss."
+    },
+    {
+      "id": "W4392739690",
+      "title": "Groundwater regulates the spatial pattern of photosynthesis in the contiguous United States",
+      "authors": [
+        "Francesco Giardina",
+        "Jiangong Liu",
+        "Sonia Isabelle Seneviratne",
+        "Benjamin David Stocker",
+        "Pierre Gentine"
+      ],
+      "journal": "Communications Earth & Environment",
+      "publicationDate": "2026-12-30",
+      "doi": "https://doi.org/10.1038/s43247-026-04067-w",
+      "openAlexUrl": "https://openalex.org/W4392739690",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 79,
+      "matchedKeywords": [
+        "machine learning",
+        "explainable"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 machine learning、explainable、atmospher、drought，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Plants can access water stored in aquifers to sustain their activity, releasing moisture into the atmosphere—a critical survival mechanism during drought. Understanding the role of groundwater in regulating photosynthesis is thus key for modelling land-atmosphere interactions. However, the contribution of groundwater to spatial variation in mean annual photosynthesis remains poorly quantified, particularly relative to well-known factors like climatic aridity. Here, we use satellite observations of solar-induced fluorescence together with model estimates of water table depth and aridity to investigate the relative role of groundwater and aridity in determining the spatial pattern of photosynthesis in the contiguous United States. Using causality-guided explainable machine learning, we show that the relative importance of groundwater accounts for 48 to 101% of the effect attributed to aridity in modulating forest photosynthesis across the contiguous United States. The relative importance of groundwater compared to aridity remains substantial in savannahs and shrublands (30-58%), grasslands (22-42%), and croplands (15-32%). Our findings reflect the role of water tables in regulating the water available in the rooting zone, with an effect comparable in magnitude to climatic aridity."
+    },
     {
       "id": "W7254318465",
       "title": "Polar Ocean Heat in a Changing Climate: Symmetries and Asymmetries Between Earth's Hemispheres",
@@ -30,7 +106,7 @@
       "openAlexUrl": "https://openalex.org/W7254318465",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 78,
+      "score": 77,
       "matchedKeywords": [
         "antarctic",
         "sea ice",
@@ -43,34 +119,56 @@
       "abstractEn": "The polar oceans regulate Earth’s climate by absorbing, transporting and releasing heat, yet the Arctic and Southern Oceans are commonly studied separately. This review synthesizes the processes that govern poleward ocean heat transport and discusses how physical processes shared by both hemispheres lead to common as well as contrasting climatic consequences, depending on their geographic setting. We distinguish heat uptake through atmospheric forcing and coupled atmosphere–sea ice–ocean exchanges from heat redistribution through large-scale circulation, tracing heat transport from the global oceans to polar continental shelves, fjords and ice-shelf cavities. In the semi-enclosed, strongly stratified Arctic Ocean, Atlantic and Pacific inflows supply heat through well-identified gateways. That heat may be released along inflow pathways or retained beneath the halocline, while sea ice loss and Atlantification are impacting heat exchanges between the surface, ocean interior and continental shelves. In the circumpolar Southern Ocean, the Antarctic Circumpolar Current and continental-slope fronts regulate the poleward transfer of warm deep waters. Shelf-water transformation and dense-water export connect the Antarctic margins to the abyssal ocean. In both hemispheres, shelf troughs and local circulation control how ocean heat reaches the ice: through fjords to Greenland's marine-terminating glaciers, and through cavities beneath Antarctic ice shelves. Northern-southern hemisphere contrasts shape global impacts: Arctic changes are closely linked to freshwater export, subpolar North Atlantic convection and Atlantic Meridional Overturning Circulation (to which the Arctic Ocean may contribute more directly as dense-water formation shifts northward in a warming climate), whereas Antarctic changes strongly influence Antarctic Bottom Water formation, abyssal ventilation and long-term heat and carbon storage. In both polar regions, evolving heat pathways affect sea ice, ice-sheet mass loss, sea level, stratification, carbon uptake, ecosystems, and regional extremes. Major uncertainties arise from sparse year-round observations, poorly resolved boundary and shelf processes, and the challenge of separating forced trends from internal variability. We identify a coordinated cross-polar strategy that integrates sustained observations, process-resolving and coupled models, and common heat, freshwater and transformation diagnostics to improve understanding and projections of high-latitude climate change."
     },
     {
-      "id": "W7253814553",
-      "title": "Seasonal and interannual area changes of glacial lakes in the Southeast Tibetan Plateau (2015–2024): a SAR-optical integration approach",
+      "id": "W7203765652",
+      "title": "Persistent influx of atmospheric microplastics and nanoplastics to Mount Everest driven by large scale circulation",
       "authors": [
-        "Renzhe Wu",
-        "Shaoshuai Zhao",
-        "Rui Zhang",
-        "Shunqi Yuan",
-        "Songbo Wu",
-        "Haowei Zhang",
-        "Zhang Hang",
-        "Yong Wang"
+        "Yanhua Wang",
+        "Qing Guo",
+        "Jiayan Wu",
+        "Zhenhua Xi",
+        "Xinqi Xu",
+        "Quanyun Ye",
+        "Xin Long",
+        "Hanzhong Jia"
       ],
-      "journal": "GIScience & Remote Sensing",
-      "publicationDate": "2026-12-21",
-      "doi": "https://doi.org/10.1080/15481603.2026.2766659",
-      "openAlexUrl": "https://openalex.org/W7253814553",
+      "journal": "Communications Earth & Environment",
+      "publicationDate": "2026-12-30",
+      "doi": "https://doi.org/10.1038/s43247-026-04206-3",
+      "openAlexUrl": "https://openalex.org/W7203765652",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 77,
+      "score": 76,
       "matchedKeywords": [
         "monsoon",
-        "precipitation",
         "tibetan plateau",
-        "high mountain asia",
         "plateau"
       ],
-      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、high mountain asia、plateau、monsoon、precipitation，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Within High Mountain Asia, and particularly in the Southeast Tibetan Plateau (SETP), glacial lakes are critical indicators of cryospheric change and important potential hazard sources. However, most existing studies document annual changes over short periods rather than seasonal area fluctuations. Glacial lakes typically reach maximum extent in summer, when the risk of glacial lake outburst floods and related hazards is substantially elevated, yet summer glacial lake extents remain inadequately documented. The SETP combines one of the world’s fastest-changing cryospheric systems with monsoon-dominated precipitation and rapidly retreating maritime glaciers, making it especially vulnerable to glacial lake expansion and related hazards. This study therefore quantifies seasonal glacial lake changes across the SETP with a two-stage deep-learning method that integrates optical and synthetic aperture radar (SAR) imagery. The method overcomes cloud cover in mountains and supports consistent all-season, regional-scale monitoring of lake dynamics. In total, 10,358 glacial lakes exceeding 0.001 km2 in area were identified across the SETP. Across 40 epochs from 2015 to 2024, total glacial lake area grew at 0.52 ± 0.11 km2 yr−1, a cumulative gain of 1.1%. Superimposed on this trend, summer peaks exceeded winter troughs by 14.6 ± 2.2 km2 on average (mean ± 1 SD across years), which makes summer the most hazard-relevant season. This pattern is especially pronounced among smaller glacial lakes. The inventory turned over continuously, with 53 glacial lakes forming and 32 vanishing. The results suggest that, within the SETP, some glacial lakes may be approaching lateral expansion limits. With ongoing glacier mass loss, future glacial lake growth may occur increasingly through vertical deepening rather than horizontal expansion, with implications for both hazard assessment and water resource management."
+      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、atmospher、monsoon、circulation，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "The Third Pole receives long-range transported pollutants, yet atmospheric micro- and nanoplastics inputs remain poorly constrained. Here we report year-long monitoring on the northern slope of Mount Everest using dry, wet, and total deposition sampling. Microplastic deposition fluxes at Qomolangma Station (64.0 n m −2 d −1 ) significantly exceed those at Everest Base Camp (23.0 n m −2 d −1 ), reflecting topographic and anthropogenic differences. Deposited microplastics are dominated by fragments, mainly polyamide, polyethylene terephthalate, and polyethylene. Nanoplastic concentrations across five representative months are higher at Qomolangma Station than at Everest Base Camp and include polyethylene, polyethylene terephthalate, polyvinyl chloride, and polypropylene. Monsoon periods enhance wet deposition via short-range transport, whereas non-monsoon periods receive long-range continental inputs. Upscaling suggests an annual atmospheric input of 56.4 tons of microplastic to the Tibetan Plateau above 4000 m. These results identify the atmosphere as an efficient pathway for plastic delivery to the Third Pole, with potential ecological risks despite low ambient concentrations."
+    },
+    {
+      "id": "W7250225453",
+      "title": "Predicting the South China Sea summer monsoon onset under nonstationary climate regimes using an Adaptive Multi-Model Ensemble approach",
+      "authors": [
+        "Qingfeng Feng",
+        "Yineng Li",
+        "Suan Hu",
+        "Shiqiu Peng"
+      ],
+      "journal": "npj Climate and Atmospheric Science",
+      "publicationDate": "2026-12-30",
+      "doi": "https://doi.org/10.1038/s41612-026-01607-1",
+      "openAlexUrl": "https://openalex.org/W7250225453",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 73,
+      "matchedKeywords": [
+        "shap",
+        "monsoon",
+        "pacific decadal oscillation"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 shap、climate、monsoon，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "The timing of the South China Sea summer monsoon onset (SCSSMO) is crucial for agriculture and disaster preparedness in East and Southeast Asia. Prediction remains challenging under nonstationary climate variability because predictor-SCSSMO relationships vary with decadal modes such as the Pacific Decadal Oscillation (PDO). Conventional methods relying on fixed relationships may lose skill under shifting regimes. To address this, we develop an Adaptive Multi-Model Ensemble (AMME) that predicts SCSSMO one to 2 months in advance by selecting the model best suited to the prevailing decadal state from its recent performance. This approach reduces MAE by 39% and 21% and RMSE by 19% and 10% versus SM-17 and Hu-25 schemes. SHapley Additive exPlanations (SHAP) analyses reveal decadal shifts in El Niño–Southern Oscillation (ENSO) attribution and the increasing dominance of land-sea thermal contrast in recent decades. These results demonstrate that maintaining physical consistency with the evolving decadal climate state is essential to skillful seasonal prediction in a changing climate."
     },
     {
       "id": "W7254912404",
@@ -88,13 +186,38 @@
       "openAlexUrl": "https://openalex.org/W7254912404",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 73,
+      "score": 71,
       "matchedKeywords": [
         "explainable",
         "shap"
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 explainable、shap、climate、drought，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Compound climate hazards, particularly the combined occurrence of drought and flood, pose growing challenges to agricultural sustainability in Northeast Thailand. However, most vulnerability assessments treat agricultural land as a homogeneous category and rarely consider the influence of agricultural intensity and landscape composition. This study developed an Agricultural Vulnerability Index (AVI) for 747 villages located in four high-exposure districts of Maha Sarakham Province, Thailand, by integrating agricultural intensity (AII), land-use diversity (LDI), and compound hazard exposure. Villages were classified into AVI quartiles and Critical Vulnerability Zones (CVZs), while XGBoost and SHAP analyses were applied as surrogate modeling tools to examine the relative sensitivity of AVI classifications to their constituent variables. Results identified 101 CVZ villages, with Kosum Phisai District accounting for 61.4% of all CVZs. Correlation analysis indicated that AVI was most strongly associated with agricultural intensity (r = 0.655), followed by land-use diversity (r = −0.523) and hazard exposure (r = 0.477). SHAP analysis similarly indicated that agricultural intensity contributed most strongly to AVI quartile differentiation within the surrogate-model framework. Sensitivity analysis demonstrated that a flood-exposure threshold of 0.05 provided a balanced classification of compound hazards, resulting in the identification of 266 villages (35.6% of the 747 villages) as preliminary candidate locations, compared with more permissive (0.01) and restrictive (0.10) thresholds. The resulting AVI and CVZ framework provides a practical decision-support tool for identifying agricultural vulnerability hotspots and prioritizing adaptation interventions in hazard-prone agricultural landscapes. The proposed AVI–CVZ framework contributes to sustainable agricultural planning by supporting evidence-based allocation of adaptation resources and enhancing the long-term resilience of rural communities exposed to compound climate hazards. The framework also provides a scalable sustainability-monitoring tool that can be adapted to other hazard-prone agricultural regions."
+    },
+    {
+      "id": "W7255039275",
+      "title": "Impacts of the QBO on August Temperature in the Yangtze River Basin and Adjacent Regions to Its North Since the 2000s",
+      "authors": [
+        "Shupeng Jiang",
+        "Jiali Luo",
+        "Xinglin Bao",
+        "Boyan Chen",
+        "Lin Shang",
+        "Lijuan Wang"
+      ],
+      "journal": "Atmospheric Science Letters",
+      "publicationDate": "2026-12-29",
+      "doi": "https://doi.org/10.1002/asl2.70083",
+      "openAlexUrl": "https://openalex.org/W7255039275",
+      "topic": "east-asia",
+      "topicLabel": "东亚气候",
+      "score": 70,
+      "matchedKeywords": [
+        "yangtze",
+        "precipitation"
+      ],
+      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 yangtze、precipitation、climate、atmospher、temperature，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Previous studies of the influence of quasi‐biennial oscillation (QBO) on summer climate in China have mainly focused on precipitation, with little attention paid to temperature. This study investigates the modulation of summer temperature by the QBO. The results reveal a pronounced interdecadal change in the relationship between the QBO phase and surface air temperature (SAT) anomaly in August over the Yangtze River Basin and adjacent regions to its north. Since the 2000s, the SAT has been significantly higher during the easterly QBO (EQBO) phase than during the westerly QBO (WQBO) phase, with heatwaves also occurring more frequently and intensely in the EQBO phase. By contrast, the relationship between the QBO and August SAT is weak before 2000. This interdecadal shift is associated with changes in the modulation of large‐scale atmospheric circulation by the QBO. Compared to the WQBO phase, the subtropical westerly jet moves northward during the EQBO phase after 2000. The South Asian High (SAH) also extends eastward, accompanied by the westward extension of western Pacific subtropical high (WPSH). These circulation anomalies induce anomalous descending motion over the Yangtze River Basin and suppress the formation of low clouds, thereby increasing the downward shortwave radiation reaching the surface. The resulting increase in surface heating leads to higher SAT."
     },
     {
       "id": "W7253973129",
@@ -111,7 +234,7 @@
       "openAlexUrl": "https://openalex.org/W7253973129",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 71,
+      "score": 70,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -137,7 +260,7 @@
       "openAlexUrl": "https://openalex.org/W7253979141",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 71,
+      "score": 70,
       "matchedKeywords": [
         "monsoon",
         "precipitation",
@@ -146,6 +269,32 @@
       ],
       "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、atmospher、monsoon，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "The Tibetan Plateau (TP) and Southeast Asian low-latitude highlands (SEALLH) shape the Asian monsoon, yet their interaction across successive months remains unresolved. Here we integrate precipitation records, atmospheric diagnostics and model experiments to investigate their hydroclimatic connection. Enhanced May precipitation over the TP precedes June drying across the SEALLH and much of mainland Southeast Asia, with the inverse association strongest in recent decades. Rainfall-related diabatic heating persists into June, accompanied by downstream anticyclonic circulation, subsidence, moisture divergence and soil drying. Prescribed TP heating reproduces the descending response in a linear baroclinic model. Climate large ensembles suggest that external forcing contributes to TP wetting. Observational diagnostics and rainfall composites from the CESM2 members that best reproduce the observed linkage suggest that positive phases of the Interdecadal Pacific Oscillation amplify June drying over the SEALLH following wet Mays over the TP. These findings link rainfall across the two highlands through an atmospheric heating pathway whose downstream effects vary with the Pacific climate state."
+    },
+    {
+      "id": "W7240232918",
+      "title": "Foundation models in weather forecasting and the emerging role of LLM-based decision support: a critical review",
+      "authors": [
+        "Abdellah Ben Yahia",
+        "Iman Kadir",
+        "El Fadil El Harrak",
+        "Sharon Chisembe",
+        "Abdelaziz Abdallaoui",
+        "Abdellah El Hmaidi",
+        "Ali Dehbi"
+      ],
+      "journal": "npj Climate and Atmospheric Science",
+      "publicationDate": "2026-12-30",
+      "doi": "https://doi.org/10.1038/s41612-026-01595-2",
+      "openAlexUrl": "https://openalex.org/W7240232918",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 68,
+      "matchedKeywords": [
+        "artificial intelligence",
+        "precipitation"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 artificial intelligence、precipitation、weather，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Artificial intelligence is reshaping weather prediction, but numerical forecasting systems and large language models (LLMs) serve distinct functions and require different evaluation frameworks. This critical review synthesizes evidence on weather foundation models, LLMs systems, and their integration with numerical weather prediction (NWP). Four databases were searched for studies published from January 2020 to May 2026, with dual independent screening and evidence grading based on peer review, benchmark identifiability, independent evaluation, code availability, and baseline adequacy. Across four architectural paradigms and five task classes, data-driven models match or exceed IFS-HRES for several upper-air variables at 3–7-day leads and outperform operational ensembles on CRPS for many variables and lead times. However, their advantages are conditional: physics-based NWP retains advantages for record-breaking and out-of-distribution extremes, medium-range precipitation, and data assimilation. Generative models show strong performance in precipitation nowcasting, whereas LLM systems contribute primarily to forecast interpretation and hazard communication, with no established forecast skill on standard meteorological metrics. Reported gains remain subject to limited independent verification, reanalysis-anchored evaluation, and metric sensitivity. These findings support rigorous standards for forecast interpretation, hazard communication, data assimilation, and reproducible evaluation of artificial intelligence in global weather forecasting."
     },
     {
       "id": "W7221111350",
@@ -166,145 +315,12 @@
       "openAlexUrl": "https://openalex.org/W7221111350",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 63,
+      "score": 61,
       "matchedKeywords": [
         "precipitation"
       ],
       "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 precipitation、atmospher、temperature、drought，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Global warming is increasing the frequency and intensity of extreme droughts, threatening terrestrial ecosystem structure and function. However, existing indices often fail to provide a comprehensive representation of the water cycle, and high-resolution datasets for characterizing vegetation responses to drought remain limited. To address this gap, we first developed a monthly Vertical Composite Drought Index (VCDI) by integrating precipitation, surface runoff, soil moisture, and groundwater storage anomalies. This index summarizes multidimensional water constraints across the “atmosphere-surface-subsurface” continuum and captures cumulative effects of drought across multiple timescales. Furthermore, VCDI, land surface temperature, and vegetation greenness were combined to produce a monthly Vegetation Drought Resistance Index (VDRI) dataset for China at 250 m resolution from 2000 to 2022. Multi-source evaluations indicate that VDRI provides spatially detailed and temporally consistent information on vegetation conditions under concurrent hydroclimatic and thermal stress. The datasets support ecosystem assessment, ecological drought monitoring, wildfire risk analysis, and benchmarking for drought-impact studies and related ecological models."
-    },
-    {
-      "id": "W7147340318",
-      "title": "A hybrid model based on Boruta feature selection and neural network for forecasting hydrological drought",
-      "authors": [
-        "Min Li",
-        "Yuhang Yao",
-        "Ming Ou",
-        "Zhuoyue Peng",
-        "Changman Yin"
-      ],
-      "journal": "Natural hazards and earth system sciences",
-      "publicationDate": "2026-12-22",
-      "doi": "https://doi.org/10.5194/nhess-26-6665-2026",
-      "openAlexUrl": "https://openalex.org/W7147340318",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 61,
-      "matchedKeywords": [
-        "neural network",
-        "precipitation"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 neural network、precipitation、hydrolog、radiation、drought，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Accurate hydrological drought prediction is vital for water management. This study proposes a hybrid model combining Boruta feature selection, convolutional neural network (CNN), and bidirectional long short-term memory (BiLSTM) methods, to predict hydrological drought in the Huaihe River Basin of China. The Boruta algorithm selected key predictors from 31 potential drought-influencing factors. By comparing the established model Boruta-CNN-BiLSTM with other models, including Boruta-CNN-LSTM, Boruta-CNN-XGBoost, Boruta-BiLSTM, Boruta-LSTM, and Boruta-XGBoost, the results show Boruta significantly enhances all models. The Boruta-CNN-BiLSTM model has achieved the highest accuracy across 28 basin grid regions, exhibiting the largest performance gains. Furthermore, the prediction performance of the model is mainly influenced by precipitation, followed by volumetric soil water (0–7 cm), volumetric soil water (7–28 cm), and surface net solar radiation, which has the least impact. It provides enhanced support for basin-scale drought risk assessment and water resources management."
-    },
-    {
-      "id": "W7254725747",
-      "title": "Predicting Summer Rangeland Greenness from Antecedent Vegetation and Winter–Spring Climate: A Sentinel-2/ERA5-Land Workflow for Monitoring in Mongolia",
-      "authors": [
-        "Felix Jose",
-        "Suvdantsetseg Balt"
-      ],
-      "journal": "Land",
-      "publicationDate": "2026-12-25",
-      "doi": "https://doi.org/10.3390/land0004754720",
-      "openAlexUrl": "https://openalex.org/W7254725747",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 57,
-      "matchedKeywords": [
-        "causal"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 causal、climate、weather，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Estimating summer pasture greenness after a Mongolian winter requires linking prior-year vegetation condition with winter–spring weather and local landscape features. Here we rebuilt a traceable Sentinel-2 and ERA5-Land workflow for Bogd Khan South in Töv Province at 250 m resolution across nine ecological-year cycles (2016–2026). We paired antecedent August Enhanced Vegetation Index (EVI) and Normalized Difference Moisture Index (NDMI) with period-matched 1991–2020 ERA5-Land anomalies, Copernicus GLO-30 terrain, and ISRIC SoilGrids v2.0 topsoil layers in a unified 159-predictor matrix. Spatially blocked XGBoost models were tested across all pixels and within a pure-rangeland subset (≥90% ESA WorldCover grass cover). In 10-fold spatial block cross-validation, XGBoost predicted pure-rangeland summer NDVI reliably (fold-mean R2 = 0.77; pooled out-of-fold R2 = 0.83; RMSE = 0.039 NDVI). In shared-year spatial holdouts, adding winter–spring climate reduced RMSE by 37% beyond antecedent vegetation and terrain–soil inputs alone (unified locked G4/Ref0 Pure90 R2 = 0.76, RMSE = 0.038 NDVI). In retrospective 9-fold leave-one-cycle-out and forward chronological hindcasts (predictors through May 31), however, year-to-year mean bias caused negative raw R2 values during extreme winters and caused simple pixel climatology and prior-cycle persistence benchmarks to outperform the 159-feature model on unseen-year absolute levels and fixed-threshold low-vigor alerts—warranting cautious conclusions regarding standalone operational seasonal forecasting—while within-season spatial ranking stayed positive (LOCO median r = 0.69–0.70). Exact TreeSHAP (quantifying conditional model-internal predictor attribution rather than causal ecological effects) attributed 62% of model influence to climate, 24% to antecedent vegetation, 8% to soils, and 6% to terrain, while regional Sentinel-2 and MODIS comparisons showed consistent seasonal greenness tracking."
-    },
-    {
-      "id": "W7254432734",
-      "title": "ARTIFICIAL INTELLIGENCE AS A COMPUTATIONAL PARADIGM FOR FUNDAMENTAL SCIENCE",
-      "authors": [
-        "G. Mizamova"
-      ],
-      "journal": "Journal of Intelligent Digital Systems",
-      "publicationDate": "2026-12-25",
-      "doi": "https://doi.org/10.52578/3135-0771-2026-4-27-35",
-      "openAlexUrl": "https://openalex.org/W7254432734",
-      "topic": "ai-climate",
-      "topicLabel": "AI × 气候",
-      "score": 53,
-      "matchedKeywords": [
-        "artificial intelligence"
-      ],
-      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 artificial intelligence、weather，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Artificial intelligence is now used across fundamental science: for numerical simulation, property prediction, inverse design and the generation of candidate scientific objects. A model that predicts well, however, is not necessarily physically correct, and its results may be hard to explain or reproduce. In this work, we compared twenty-five studies published in recent years that focus on the application of artificial intelligence (AI) in fields such as mathematical modeling, physics, chemistry, materials science, and geography. Each study was analyzed based on the type of scientific task, the class of model, its role within the research cycle, the validation method, and the limitations identified by the authors themselves. Five levels of AI integration were identified: analytical, predictive, surrogate-modelling, generative and autonomous research. Neural operators and physics-informed networks speed up the solution of differential equations. Graph neural networks and transformers predict molecular and material properties, diffusion models support inverse materials design, and weather foundation models deliver global forecasts in a fraction of the time a numerical model needs. In all the domains we examined, the most reliable systems combined domain constraints, curated data, uncertainty estimates and external validation, whether experimental or numerical. Purely data-driven models stay vulnerable to distribution shift and spurious correlations, and they can return physically impossible results. AI does not replace scientific theory. It works best as one component of a hybrid research architecture that links data, domain laws, simulation, experiment and expert interpretation. The proposed five-level model separates routine data processing from systems that take part in hypothesis formation and closed-loop experimentation. Benchmark protocols are still needed for out-of-distribution testing, uncertainty calibration, energy and computing costs, reproducibility and human oversight. The framework may help universities and laboratories plan and assess their own AI-enabled research infrastructure."
-    },
-    {
-      "id": "W7253990627",
-      "title": "Vegetation-mediated hydrometeorological drivers of soil evaporation across the typical loess region of Loess Plateau",
-      "authors": [
-        "Yue Lu",
-        "Wei Dong Xiang",
-        "Cong Xie",
-        "Keke Ma",
-        "Weiwen Yi",
-        "Yu Zhang",
-        "Yuye Qin",
-        "Shengnan Zhang"
-      ],
-      "journal": "Journal of Hydrology: Regional Studies",
-      "publicationDate": "2026-12-22",
-      "doi": "https://doi.org/10.1016/j.ejrh.2026.104357",
-      "openAlexUrl": "https://openalex.org/W7253990627",
-      "topic": "east-asia",
-      "topicLabel": "东亚气候",
-      "score": 53,
-      "matchedKeywords": [
-        "precipitation",
-        "plateau"
-      ],
-      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 precipitation、hydrolog，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Study region The typical loess region of Loess Plateau, China Study focus This study investigated soil evaporation loss fraction ( f ) and its environmental controls under forestland (FV) and cropland (CV) in the typical loess region of the Loess Plateau (TLR). Regional-scale paired sampling was conducted by integrating soil water content (SWC), stable hydrogen and oxygen isotopes (δ 2 H and δ 18 O), lc-excess, and meteorological data. New hydrological insights for the region CV had higher SWC than FV, with regional mean values of 10.89% and 8.84%, respectively, and significant differences occurring mainly below the 0–20 cm surface layer. However, FV and CV exhibited comparable mean δ 18 O and f values (-7.38‰/17.12% and −7.30‰/17.40%, respectively), which showed no consistent FV-CV differences across sites or soil depths. The 7-day antecedent precipitation (P7d), surface wind speed (Ws), and aridity index (AI) were the main environmental factors associated with f . P7d and Ws were significant under both vegetation types, whereas AI was significant only under FV. The results suggest that forestland may have limited effects on reducing soil evaporation while increasing soil water consumption during sampling period in TLR. These findings improve understanding of vegetation-water interactions and provide insights for sustainable ecological restoration in water-limited regions."
-    },
-    {
-      "id": "W7253821504",
-      "title": "Sub-daily precipitation extremes sharpen with stronger cooling and calmer winds under warming",
-      "authors": [
-        "Haoyu Jin",
-        "Jianfeng Li",
-        "Yongqin David Chen",
-        "Faith Ka Shun Chan",
-        "Haiyun Shi"
-      ],
-      "journal": "Journal of Hydrology",
-      "publicationDate": "2026-12-21",
-      "doi": "https://doi.org/10.1016/j.jhydrol.2026.137067",
-      "openAlexUrl": "https://openalex.org/W7253821504",
-      "topic": "east-asia",
-      "topicLabel": "东亚气候",
-      "score": 50,
-      "matchedKeywords": [
-        "precipitation"
-      ],
-      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 precipitation、atmospher、temperature、rainfall，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "Unlike daily-scale or longer-duration events, sub-daily extremes cause highly localized and abrupt water hazards, such as urban waterlogging, due to their greater spatial and temporal heterogeneity. Using the 3-hour high-resolution China Meteorological Forcing Dataset (CMFD) from 1979 to 2018, this study investigates the spatiotemporal evolution of sub-daily extreme precipitation events and their interactions with temperature and wind speed (WS) across three phases: 3 h before, during, and after the storm peak (i.e., annual maximum 3-hour precipitation). Our results reveal that the temporal structure of these events has become increasingly concentrated around the peak. Specifically, storm peak intensity has increased significantly, while pre- and post-peak precipitation shows no significant trends or even suppression. This temporal concentration is driven by thermodynamic constraints: rising temperatures enhance the atmosphere’s moisture-holding capacity (following the Clausius-Clapeyron relation), thereby amplifying peak precipitation, while simultaneously suppressing moisture convergence before and after the peak. Furthermore, we find that extreme precipitation induces significant surface cooling, an effect that has strengthened over the decades. This intensification is primarily attributed to enhanced evaporative cooling associated with more intense rainfall. Consequently, this pronounced cooling stabilizes the lower atmosphere, which suppresses subsequent wind conditions and leads to an intensifying weakening effect on post-peak WS over time. These findings highlight the complex thermodynamic and dynamic feedbacks between extreme rainfall, temperature, and wind, providing crucial insights for improving compound disaster risk assessment."
-    },
-    {
-      "id": "W7254171739",
-      "title": "The Paleocene Yachinaka florule of the Minato Formation, Noda Group, northeastern Honshu, Japan",
-      "authors": [
-        "Junji Horuchi",
-        "Steven R. Manchester"
-      ],
-      "journal": "Fossil Imprint",
-      "publicationDate": "2026-12-22",
-      "doi": "https://doi.org/10.37520/fi.2026.010",
-      "openAlexUrl": "https://openalex.org/W7254171739",
-      "topic": "east-asia",
-      "topicLabel": "东亚气候",
-      "score": 48,
-      "matchedKeywords": [
-        "precipitation"
-      ],
-      "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 precipitation、climate，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "The megafossil plant flora of the Minato Formation in northeastern Honshu, Japan, provides an important window to the early Paleocene vegetation and climate of eastern Asia and has been featured in previous treatments of gymnosperms including Ginkgo, Pseudotorellia, and Dioonopsis. The age of the flora is constrained by radiometric dates as 63.4 ± 0.9 Ma. Here we describe the broader systematic composition of plant fossil assemblage from the formation collected at the Yachinaka and Oashizawa localities. The leaf types include three ferns, two Ginkgoales, seven conifers, and 35 angiosperms. Additionally, we recognized 30 reproductive structures. Dominant elements include leaves of Taxodium, Platanus, Trochodendroides, Betulaceae and fruits or seeds of Nordenskioeldia, Deviacer and Bignoniaceae. The florule includes various elements known from other east Asian floras, and some that were widespread in the Paleocene of the Northern Hemisphere. The climate, assessed using the Climate Leaf Analysis Multivariate Program (CLAMP), the Coexistence Approach (CA), and other methods, is inferred as cool temperate conditions with possible winter frost and considerable precipitation without any dry period."
     }
   ]
 }

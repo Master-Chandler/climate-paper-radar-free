@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:26:37.690Z",
+  "generatedAt": "2027-01-02T06:54:58.623Z",
   "source": "OpenAlex（免费 API Key）",
   "profile": {
     "name": "Yuheng Tang",
@@ -29,7 +29,7 @@
       "openAlexUrl": "https://openalex.org/W7220363664",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 90,
+      "score": 89,
       "matchedKeywords": [
         "deep learning",
         "explainable",
@@ -52,7 +52,7 @@
       "openAlexUrl": "https://openalex.org/W7223134167",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 85,
+      "score": 84,
       "matchedKeywords": [
         "causal",
         "monsoon",
@@ -79,7 +79,7 @@
       "openAlexUrl": "https://openalex.org/W4392739690",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 79,
+      "score": 78,
       "matchedKeywords": [
         "machine learning",
         "explainable"
@@ -106,7 +106,7 @@
       "openAlexUrl": "https://openalex.org/W7254318465",
       "topic": "polar",
       "topicLabel": "极地气候",
-      "score": 77,
+      "score": 76,
       "matchedKeywords": [
         "antarctic",
         "sea ice",
@@ -137,7 +137,7 @@
       "openAlexUrl": "https://openalex.org/W7203765652",
       "topic": "tibetan-plateau",
       "topicLabel": "青藏高原",
-      "score": 76,
+      "score": 75,
       "matchedKeywords": [
         "monsoon",
         "tibetan plateau",
@@ -161,7 +161,7 @@
       "openAlexUrl": "https://openalex.org/W7250225453",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 73,
+      "score": 71,
       "matchedKeywords": [
         "shap",
         "monsoon",
@@ -186,7 +186,7 @@
       "openAlexUrl": "https://openalex.org/W7254912404",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 71,
+      "score": 70,
       "matchedKeywords": [
         "explainable",
         "shap"
@@ -211,64 +211,13 @@
       "openAlexUrl": "https://openalex.org/W7255039275",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 70,
+      "score": 69,
       "matchedKeywords": [
         "yangtze",
         "precipitation"
       ],
       "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 yangtze、precipitation、climate、atmospher、temperature，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Previous studies of the influence of quasi‐biennial oscillation (QBO) on summer climate in China have mainly focused on precipitation, with little attention paid to temperature. This study investigates the modulation of summer temperature by the QBO. The results reveal a pronounced interdecadal change in the relationship between the QBO phase and surface air temperature (SAT) anomaly in August over the Yangtze River Basin and adjacent regions to its north. Since the 2000s, the SAT has been significantly higher during the easterly QBO (EQBO) phase than during the westerly QBO (WQBO) phase, with heatwaves also occurring more frequently and intensely in the EQBO phase. By contrast, the relationship between the QBO and August SAT is weak before 2000. This interdecadal shift is associated with changes in the modulation of large‐scale atmospheric circulation by the QBO. Compared to the WQBO phase, the subtropical westerly jet moves northward during the EQBO phase after 2000. The South Asian High (SAH) also extends eastward, accompanied by the westward extension of western Pacific subtropical high (WPSH). These circulation anomalies induce anomalous descending motion over the Yangtze River Basin and suppress the formation of low clouds, thereby increasing the downward shortwave radiation reaching the surface. The resulting increase in surface heating leads to higher SAT."
-    },
-    {
-      "id": "W7253973129",
-      "title": "Decadal shifts in moisture sources and their potential imprint on precipitation isotope patterns over the Tibetan Plateau",
-      "authors": [
-        "Xiaoyu Guo",
-        "Lide Tian",
-        "Yuanwei Wang",
-        "Lin Zhang"
-      ],
-      "journal": "npj Climate and Atmospheric Science",
-      "publicationDate": "2026-12-22",
-      "doi": "https://doi.org/10.1038/s41612-026-01641-z",
-      "openAlexUrl": "https://openalex.org/W7253973129",
-      "topic": "tibetan-plateau",
-      "topicLabel": "青藏高原",
-      "score": 70,
-      "matchedKeywords": [
-        "monsoon",
-        "precipitation",
-        "tibetan plateau",
-        "plateau"
-      ],
-      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、atmospher、monsoon、precipitation，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "The Tibetan Plateau (TP) lies at the confluence of the Indian Summer Monsoon (ISM) and the mid-latitude Westerlies, making its precipitation isotope composition a sensitive recorder of atmospheric circulation. Yet the long-term evolution of moisture source contributions and their isotopic consequences across this ISM-Westerly region remain poorly quantified. Using 70-year (1951–2020) backward trajectory climatologies, we characterize moisture source proportions and transport distances at four stations (Nyalam, Lhasa, Naqu, and Tuotuo) and relate them to observed precipitation δ¹⁸O. A systematic south-to-north decline in ISM contributions accompanies progressive δ¹⁸O enrichment, consistent with orographic rainout, Rayleigh distillation, and increasing Westerly influence, while a near-complete seasonal reversal between ISM-dominated summer and Westerly-dominated winter sources is imprinted in the isotopic signal at all four stations. Decadal trends further reveal a northward migration of the ISM penetration boundary, shortened source transport distances, and intensifying local plateau-associated moisture, changes that plausibly reshape the plateau’s spatial δ¹⁸O gradient. Because the stations were not sampled isotopically over identical years, this decadal link is presented as a trajectory-motivated hypothesis. These findings indicate that moisture source dynamics, not monsoon intensity alone, shape the TP’s isotopic landscape, underscoring the need for moisture-source-aware frameworks and expanded, temporally overlapping isotope monitoring."
-    },
-    {
-      "id": "W7253979141",
-      "title": "Cross-month hydroclimatic linkage between the Tibetan Plateau and Southeast Asian low latitude highlands",
-      "authors": [
-        "Wei Dong",
-        "Shu Gui",
-        "Yifan Zhang",
-        "Ruowen Yang",
-        "Xiaojing Jia"
-      ],
-      "journal": "npj Climate and Atmospheric Science",
-      "publicationDate": "2026-12-22",
-      "doi": "https://doi.org/10.1038/s41612-026-01684-2",
-      "openAlexUrl": "https://openalex.org/W7253979141",
-      "topic": "tibetan-plateau",
-      "topicLabel": "青藏高原",
-      "score": 70,
-      "matchedKeywords": [
-        "monsoon",
-        "precipitation",
-        "tibetan plateau",
-        "plateau"
-      ],
-      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 tibetan plateau、plateau、climate、atmospher、monsoon，并通过气候领域与主题关键词双重筛选。",
-      "abstractEn": "The Tibetan Plateau (TP) and Southeast Asian low-latitude highlands (SEALLH) shape the Asian monsoon, yet their interaction across successive months remains unresolved. Here we integrate precipitation records, atmospheric diagnostics and model experiments to investigate their hydroclimatic connection. Enhanced May precipitation over the TP precedes June drying across the SEALLH and much of mainland Southeast Asia, with the inverse association strongest in recent decades. Rainfall-related diabatic heating persists into June, accompanied by downstream anticyclonic circulation, subsidence, moisture divergence and soil drying. Prescribed TP heating reproduces the descending response in a linear baroclinic model. Climate large ensembles suggest that external forcing contributes to TP wetting. Observational diagnostics and rainfall composites from the CESM2 members that best reproduce the observed linkage suggest that positive phases of the Interdecadal Pacific Oscillation amplify June drying over the SEALLH following wet Mays over the TP. These findings link rainfall across the two highlands through an atmospheric heating pathway whose downstream effects vary with the Pacific climate state."
     },
     {
       "id": "W7240232918",
@@ -288,13 +237,40 @@
       "openAlexUrl": "https://openalex.org/W7240232918",
       "topic": "ai-climate",
       "topicLabel": "AI × 气候",
-      "score": 68,
+      "score": 66,
       "matchedKeywords": [
         "artificial intelligence",
         "precipitation"
       ],
       "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 artificial intelligence、precipitation、weather，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Artificial intelligence is reshaping weather prediction, but numerical forecasting systems and large language models (LLMs) serve distinct functions and require different evaluation frameworks. This critical review synthesizes evidence on weather foundation models, LLMs systems, and their integration with numerical weather prediction (NWP). Four databases were searched for studies published from January 2020 to May 2026, with dual independent screening and evidence grading based on peer review, benchmark identifiability, independent evaluation, code availability, and baseline adequacy. Across four architectural paradigms and five task classes, data-driven models match or exceed IFS-HRES for several upper-air variables at 3–7-day leads and outperform operational ensembles on CRPS for many variables and lead times. However, their advantages are conditional: physics-based NWP retains advantages for record-breaking and out-of-distribution extremes, medium-range precipitation, and data assimilation. Generative models show strong performance in precipitation nowcasting, whereas LLM systems contribute primarily to forecast interpretation and hazard communication, with no established forecast skill on standard meteorological metrics. Reported gains remain subject to limited independent verification, reanalysis-anchored evaluation, and metric sensitivity. These findings support rigorous standards for forecast interpretation, hazard communication, data assimilation, and reproducible evaluation of artificial intelligence in global weather forecasting."
+    },
+    {
+      "id": "W7255187958",
+      "title": "Glacier Change and GLOF Hazards in the Indus Basin Under 21st-Century Climate Scenarios: Satellite Evidence, Observational Gaps, and Implications for Water Resources",
+      "authors": [
+        "Asim Qayyum Butt",
+        "Donghui Shangguan",
+        "Jinkui Wu",
+        "Samrana Afzal",
+        "Muhammad Waseem",
+        "Ijaz Ahmad",
+        "Muhammad Kaleem Sarwar",
+        "Mustajab Ali"
+      ],
+      "journal": "Remote Sensing",
+      "publicationDate": "2026-12-30",
+      "doi": "https://doi.org/10.3390/rs0004735264",
+      "openAlexUrl": "https://openalex.org/W7255187958",
+      "topic": "tibetan-plateau",
+      "topicLabel": "青藏高原",
+      "score": 64,
+      "matchedKeywords": [
+        "precipitation",
+        "himalaya"
+      ],
+      "whyRelevantZh": "归入“青藏高原”：标题或摘要命中 himalaya、climate、precipitation、snow、cryosphere，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "The Indus Basin headwaters in the Hindu Kush-Karakoram-Himalaya hold large reserves of ice and snow that sustain more than 300 million people, yet the high, steep, and sparsely instrumented terrain means that much of what is known about this cryosphere comes from satellite remote sensing. This review synthesizes current understanding of glacier change, snow cover, and glacial lake outburst flood (GLOF) hazards in the basin under 21st-century climate scenarios, examines which conclusions rest on satellite observations, and identifies where the observational gaps lie. It combines a reproducible OpenAlex search (2643 records) and bibliometric mapping with a structured synthesis of scenario-conditioned glacier, runoff, and hazard estimates. Remote sensing terms appear in 31% of the mapped records, and in 59% of the glacier mass balance records and 40% of the hazard records. Optical imagery and elevation models dominate. Many of these elevation models (SRTM, TanDEM-X, Copernicus DEM) are themselves derived from radar interferometry, whereas the direct use of SAR backscatter, offset tracking, and gravimetry remains limited. Satellite geodesy established the Karakoram Anomaly and the regional pattern of ice loss, optical inventories document expanding glacial lakes, and feature tracking captured recent surges and ice-dammed lakes. Snow and glacier melt supply about 60–80% of annual flow at the Upper Indus outlet (Besham Qila/Tarbela). Most models project glacier-melt runoff to rise at least until mid-century, but the timing of its peak differs among studies, and projections of total flow diverge mainly because of precipitation. Key gaps are precipitation and snow water equivalent at altitude, debris-covered ice, ice thickness, revisit intervals longer than hazard timescales, and limited field validation. We outline priorities that link new missions, such as NISAR, with in-situ monitoring and early warning."
     },
     {
       "id": "W7221111350",
@@ -315,12 +291,34 @@
       "openAlexUrl": "https://openalex.org/W7221111350",
       "topic": "east-asia",
       "topicLabel": "东亚气候",
-      "score": 61,
+      "score": 60,
       "matchedKeywords": [
         "precipitation"
       ],
       "whyRelevantZh": "归入“东亚气候”：标题或摘要命中 precipitation、atmospher、temperature、drought，并通过气候领域与主题关键词双重筛选。",
       "abstractEn": "Global warming is increasing the frequency and intensity of extreme droughts, threatening terrestrial ecosystem structure and function. However, existing indices often fail to provide a comprehensive representation of the water cycle, and high-resolution datasets for characterizing vegetation responses to drought remain limited. To address this gap, we first developed a monthly Vertical Composite Drought Index (VCDI) by integrating precipitation, surface runoff, soil moisture, and groundwater storage anomalies. This index summarizes multidimensional water constraints across the “atmosphere-surface-subsurface” continuum and captures cumulative effects of drought across multiple timescales. Furthermore, VCDI, land surface temperature, and vegetation greenness were combined to produce a monthly Vegetation Drought Resistance Index (VDRI) dataset for China at 250 m resolution from 2000 to 2022. Multi-source evaluations indicate that VDRI provides spatially detailed and temporally consistent information on vegetation conditions under concurrent hydroclimatic and thermal stress. The datasets support ecosystem assessment, ecological drought monitoring, wildfire risk analysis, and benchmarking for drought-impact studies and related ecological models."
+    },
+    {
+      "id": "W7155046241",
+      "title": "Atmospheric stability shapes neural network sensitivity across height and time in near surface wind prediction",
+      "authors": [
+        "John Keithley Difuntorum",
+        "Marwan Katurji",
+        "Jiawei Zhang",
+        "Peyman Zawar‐Reza"
+      ],
+      "journal": "Communications Earth & Environment",
+      "publicationDate": "2026-12-30",
+      "doi": "https://doi.org/10.1038/s43247-026-04316-y",
+      "openAlexUrl": "https://openalex.org/W7155046241",
+      "topic": "ai-climate",
+      "topicLabel": "AI × 气候",
+      "score": 58,
+      "matchedKeywords": [
+        "neural network"
+      ],
+      "whyRelevantZh": "归入“AI × 气候”：标题或摘要命中 neural network、atmospher，并通过气候领域与主题关键词双重筛选。",
+      "abstractEn": "Near-surface winds reflect turbulence across height and time, but how neural networks use this information remains unclear. Here we show how atmospheric stability shapes the heights, time lags and spatial patterns influencing near-surface wind predictions. We train models on turbulence-resolving simulations of near-neutral, weakly convective and convective boundary layers to predict wind speed at 4.5 m from fields at 50, 100 and 150 m. Attribution and input-replacement tests indicate that models rely most strongly on 50 m information across all regimes. Additional heights improve predictions most under weakly convective conditions. Near-neutral predictions emphasize earlier inputs, whereas convective predictions are more sensitive to recent inputs. Attribution in selected regions highlights elongated streak-like patterns under near-neutral conditions and more localized cellular patterns under convection. Prediction gains from longer input histories eventually saturate, with regime-dependent sampling preferences associated with turbulent flow decorrelation. These findings offer a way to assess neural network dependence on atmospheric information."
     }
   ]
 }
